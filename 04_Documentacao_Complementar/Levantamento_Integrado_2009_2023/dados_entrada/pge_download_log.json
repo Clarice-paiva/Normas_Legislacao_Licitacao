@@ -1,0 +1,2392 @@
+[
+ {
+  "pagina": "https://pge.rj.gov.br/01-editais-modalidades-comuns",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/CONCORRENCIA%20ALIENA%C3%87%C3%83O%20IMOVEL_%20NOV_18.doc",
+  "bloco": "Concorrência - Alienação de imóvel Download",
+  "arquivo": "pge_raw/001_CONCORRENCIA ALIENAÇÃO IMOVEL_ NOV_18.doc",
+  "http": "200",
+  "sha256": "f8a3f9baef41a0930c15760c84ac31df85be69c3713e87f3962f69c72c2b5a1d",
+  "bytes": 84992,
+  "acesso": "2026-12-19 01:01"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/01-editais-modalidades-comuns",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolucao_PGE.zip",
+  "bloco": "Concorrência - Alienação de imóvel Download Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/002_Resolucao_PGE.zip",
+  "http": "200",
+  "sha256": "419184df0c7db88a77b57be7bcd423fe44ff6e54a143494f22d3aa6648a4ac30",
+  "bytes": 1101142,
+  "acesso": "2026-12-19 01:01"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/01-editais-modalidades-comuns",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/CONCORRENCIA%20COMPRAS_SET_19.doc",
+  "bloco": "Concorrência – Compras Download Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/003_CONCORRENCIA COMPRAS_SET_19.doc",
+  "http": "200",
+  "sha256": "2724e5f44cd99546546df0aef47591bf008030899864907d52be45a35e7815ee",
+  "bytes": 134656,
+  "acesso": "2026-12-19 01:01"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/01-editais-modalidades-comuns",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolucao_PGE_1.zip",
+  "bloco": "Concorrência – Compras Download Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/004_Resolucao_PGE_1.zip",
+  "http": "200",
+  "sha256": "df496c423fc31ed1886c25aeea885d9162b885edeb49ca0e13f6a8d646bb6c97",
+  "bytes": 3631935,
+  "acesso": "2026-12-19 01:01"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/01-editais-modalidades-comuns",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/CONCORRENCIA%20OBRAS_JAN_22.doc",
+  "bloco": "Concorrência – Obras Download Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/005_CONCORRENCIA OBRAS_JAN_22.doc",
+  "http": "200",
+  "sha256": "c6785e6bca6fa14f5d4e3017c89d84b4ccbb40f4e53b343dbf27d42da0f51c1b",
+  "bytes": 312320,
+  "acesso": "2026-12-19 01:01"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/01-editais-modalidades-comuns",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolucao_PGE_2.zip",
+  "bloco": "Concorrência – Obras Download Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/006_Resolucao_PGE_2.zip",
+  "http": "200",
+  "sha256": "cb74326e981a6423d1eda714037c7c8f6357f3f7307ef447d57c7dca34bdd1a3",
+  "bytes": 5180862,
+  "acesso": "2026-12-19 01:01"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/01-editais-modalidades-comuns",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/CONCORRENCIA%20SERVICOS_SET_19.doc",
+  "bloco": "Concorrência – Serviços Download Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/007_CONCORRENCIA SERVICOS_SET_19.doc",
+  "http": "200",
+  "sha256": "3bdd80fd3229c1a30c67a7b6fff9ee566c7e6f1f6509e960452bcdc72d6a0a3b",
+  "bytes": 162304,
+  "acesso": "2026-12-19 01:01"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/01-editais-modalidades-comuns",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolucao_PGE_3.zip",
+  "bloco": "Concorrência – Serviços Download Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/008_Resolucao_PGE_3.zip",
+  "http": "200",
+  "sha256": "988b5a3a42133ecbda5bb5035ffe2b56ed58127145eef0e76d9376dc08e5345d",
+  "bytes": 4693452,
+  "acesso": "2026-12-19 01:01"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/01-editais-modalidades-comuns",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/CONCORR%C3%8ANCIA%20%20TEC%20DE%20ADV_%20SET_19.doc",
+  "bloco": "Concorrência - Técnico de advocacia Download",
+  "arquivo": "pge_raw/009_CONCORRÊNCIA  TEC DE ADV_ SET_19.doc",
+  "http": "200",
+  "sha256": "d65d28c9e95e88bb1e99ac3dcf832146007102af6bd139cf15c40c3bec8e593d",
+  "bytes": 207360,
+  "acesso": "2026-12-19 01:01"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/01-editais-modalidades-comuns",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolucao_PGE_4.zip",
+  "bloco": "Concorrência - Técnico de advocacia Download Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/010_Resolucao_PGE_4.zip",
+  "http": "200",
+  "sha256": "5423f9160b8cb1331a56ffaa11483e392db80d7bbd43835ddb8bb0bf2a55246c",
+  "bytes": 2161468,
+  "acesso": "2026-12-19 01:01"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/01-editais-modalidades-comuns",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/TOMADA%20DE%20PRE%C3%87OS%20COMPRAS_%20SET_19.doc",
+  "bloco": "Tomada de preços – Compras Download Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/011_TOMADA DE PREÇOS COMPRAS_ SET_19.doc",
+  "http": "200",
+  "sha256": "742e053c9dce315f6e837157d098d76b751ec6db18f2319e7901b83022e23434",
+  "bytes": 120320,
+  "acesso": "2026-12-19 01:01"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/01-editais-modalidades-comuns",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolu%C3%A7%C3%A3o_PGE.zip",
+  "bloco": "Tomada de preços – Compras Download Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/012_Resolução_PGE.zip",
+  "http": "200",
+  "sha256": "dd5ac5b05d15b712c48fa42886a20f555b643ec73d8207a3add810bd6af6fd74",
+  "bytes": 3392895,
+  "acesso": "2026-12-19 01:01"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/01-editais-modalidades-comuns",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/TOMADA%20DE%20PRECOS%20SERVICOS_JAN_22.doc",
+  "bloco": "Tomada de preços – Serviços Download Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/013_TOMADA DE PRECOS SERVICOS_JAN_22.doc",
+  "http": "200",
+  "sha256": "e4fba7a3e8f7059a2d3472981994da8f18637e1169b450925266c9bed82a2394",
+  "bytes": 194048,
+  "acesso": "2026-12-19 01:01"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/01-editais-modalidades-comuns",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolucao_PGE_5.zip",
+  "bloco": "Tomada de preços – Serviços Download Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/014_Resolucao_PGE_5.zip",
+  "http": "200",
+  "sha256": "c095a360193af744cb73cf2fab71102e4b40dc8f6d8914b79e0aa6fae6e009d6",
+  "bytes": 5307433,
+  "acesso": "2026-12-19 01:01"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/01-editais-modalidades-comuns",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/CARTA%20CONVITE%20COMPRAS_SET_19.doc",
+  "bloco": "Convite – Compras Download Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/015_CARTA CONVITE COMPRAS_SET_19.doc",
+  "http": "200",
+  "sha256": "e2734375625df78175602ac2349d891e15e633c5add6113a783ccc63e9a66955",
+  "bytes": 122368,
+  "acesso": "2026-12-19 01:01"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/01-editais-modalidades-comuns",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolucao_PGE_6.zip",
+  "bloco": "Convite – Compras Download Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/016_Resolucao_PGE_6.zip",
+  "http": "200",
+  "sha256": "71374acb4e63efb8612198cc768431677469b8343476be1f58696fb0c4386a9f",
+  "bytes": 3556044,
+  "acesso": "2026-12-19 01:01"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/01-editais-modalidades-comuns",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/CARTA%20CONVITE%20SERVI%C3%87OS_SET_19.doc",
+  "bloco": "Convite – Serviços Download Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/017_CARTA CONVITE SERVIÇOS_SET_19.doc",
+  "http": "200",
+  "sha256": "3300220c2c157bc9d48d6179949dce007daf05ad8ce904d7bf604b95a19ab99e",
+  "bytes": 154112,
+  "acesso": "2026-12-19 01:01"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/01-editais-modalidades-comuns",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolucao_PGE_7.zip",
+  "bloco": "Convite – Serviços Download Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/018_Resolucao_PGE_7.zip",
+  "http": "200",
+  "sha256": "850c1c6d5ecbca0eb2683af97c1d70c6e4c76fab37e78039d8c5ee7ae55cac9d",
+  "bytes": 4057303,
+  "acesso": "2026-12-19 01:01"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/02-editais-modalidade-pregao",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/PREG%C3%83O%20ELETRONICO%20AQUIS%20DE%20BENS%20SIGA_MAR_2021.doc",
+  "bloco": "Pregão eletrônico - aquisição de bens para utilização do SIGA Download",
+  "arquivo": "pge_raw/019_PREGÃO ELETRONICO AQUIS DE BENS SIGA_MAR_2021.doc",
+  "http": "200",
+  "sha256": "337f691432079b8aa9c07ad4c16980f4688fcba6de0b9bb15dbe651b4e0c7165",
+  "bytes": 171008,
+  "acesso": "2026-12-19 01:01"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/02-editais-modalidade-pregao",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolu%C3%A7%C3%A3o_PGE_1.zip",
+  "bloco": "Pregão eletrônico - aquisição de bens para utilização do SIGA Download Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/020_Resolução_PGE_1.zip",
+  "http": "200",
+  "sha256": "40622a8cd2fc2757e3863a13e3c1067d557337c05f783b49fe1fb4db0495d23c",
+  "bytes": 4094432,
+  "acesso": "2026-12-19 01:02"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/02-editais-modalidade-pregao",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/PREG%C3%83O%20ELETRONICO%20CONTRAT%20SERVI%C3%87OS%20SIGA_MAR_2021.doc",
+  "bloco": "Pregão eletrônico - contratação de serviços para utilização do SIGA Download",
+  "arquivo": "pge_raw/021_PREGÃO ELETRONICO CONTRAT SERVIÇOS SIGA_MAR_2021.doc",
+  "http": "200",
+  "sha256": "c310e170ade1aac0582f28542691a5eeaa3df0c29e8eb3e26ab6251d4667c9b3",
+  "bytes": 196608,
+  "acesso": "2026-12-19 01:02"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/02-editais-modalidade-pregao",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolucao_PGE_8.zip",
+  "bloco": "Pregão eletrônico - contratação de serviços para utilização do SIGA Download Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/022_Resolucao_PGE_8.zip",
+  "http": "200",
+  "sha256": "ed9b5555aac35cfb3bce03bdd30f71afd3100504207250031263e7015320c0d9",
+  "bytes": 4781631,
+  "acesso": "2026-12-19 01:02"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/02-editais-modalidade-pregao",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/PREGAO%20PRESENCIAL%20COMPRAS_MAR_2021.doc",
+  "bloco": "Pregão presencial - compras Download Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/023_PREGAO PRESENCIAL COMPRAS_MAR_2021.doc",
+  "http": "200",
+  "sha256": "4cff612a1410faac94707d13cba33fac5ff07b0c7ebc0be07751c7058dd5693f",
+  "bytes": 139264,
+  "acesso": "2026-12-19 01:02"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/02-editais-modalidade-pregao",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolucao_PGE_.zip",
+  "bloco": "Pregão presencial - compras Download Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/024_Resolucao_PGE_.zip",
+  "http": "200",
+  "sha256": "cf0645e675000b82a508ebda9090541689837cd6225552b5d17b06a3c839fa1b",
+  "bytes": 3718454,
+  "acesso": "2026-12-19 01:02"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/02-editais-modalidade-pregao",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/PREG%C3%83O%20PRESENCIAL%20SERVI%C3%87OS_MAR_2021.doc",
+  "bloco": "Pregão presencial - serviços Download Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/025_PREGÃO PRESENCIAL SERVIÇOS_MAR_2021.doc",
+  "http": "200",
+  "sha256": "714cb0a64568ee2d03679c4881f2d95b0ee179c2387194b98c6aa20f4dbdb645",
+  "bytes": 164352,
+  "acesso": "2026-12-19 01:02"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/02-editais-modalidade-pregao",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolucao_PGE_9.zip",
+  "bloco": "Pregão presencial - serviços Download Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/026_Resolucao_PGE_9.zip",
+  "http": "200",
+  "sha256": "1225f05f79e2b93d097a7bfd784b829a12f07e238bf2dd120fbccd2d9cb147ad",
+  "bytes": 4480952,
+  "acesso": "2026-12-19 01:02"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/03-editais-exclusivos-para-me-eep",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/AQUISI%C3%87%C3%83O-%20EDITAL%20PREG%C3%83O%20ELETR%C3%94NICO-SET-19.doc",
+  "bloco": "Aquisição - edital de pregão eletrônico exclusivo para microempresas, empresas de pequeno porte, empresário individual e cooperativas enquadradas no art. 34, da Lei nº 11.488, de 2007 Download",
+  "arquivo": "pge_raw/027_AQUISIÇÃO- EDITAL PREGÃO ELETRÔNICO-SET-19.doc",
+  "http": "200",
+  "sha256": "ff8ea3133527dc9f895e441fbc2701de891f043f21a7cb4e4ff56c5c1d61bf54",
+  "bytes": 155648,
+  "acesso": "2026-12-19 01:02"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/03-editais-exclusivos-para-me-eep",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolucao_PGE_10.zip",
+  "bloco": "Aquisição - edital de pregão eletrônico exclusivo para microempresas, empresas de pequeno porte, empresário individual e cooperativas enquadradas no art. 34, da Lei nº 11.488, de 2007 Download Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/028_Resolucao_PGE_10.zip",
+  "http": "200",
+  "sha256": "61a8df05f47bd2efa4e799fa0360064635ae03648a1631b82be785a87c2c7440",
+  "bytes": 2632038,
+  "acesso": "2026-12-19 01:02"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/03-editais-exclusivos-para-me-eep",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/PRESTA%C3%87%C3%83O%20DE%20SERVI%C3%87OS%20-%20EDITAL%20PREG%C3%83O%20ELETR%C3%94NICO-JAN-19.docx",
+  "bloco": "Prestação de serviços - edital de pregão eletrônico exclusivo para microempresas, empresas de pequeno porte, empresário individual e cooperativas enquadradas no art. 34, da Lei nº 11.488, de 2007. Download",
+  "arquivo": "pge_raw/029_PRESTAÇÃO DE SERVIÇOS - EDITAL PREGÃO ELETRÔNICO-JAN-19.docx",
+  "http": "200",
+  "sha256": "541510a47e3b265ced0977a2841f7868a1354b8e34a479ddaa64c8c92c73234a",
+  "bytes": 76588,
+  "acesso": "2026-12-19 01:02"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/03-editais-exclusivos-para-me-eep",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolucao_PGE__1.zip",
+  "bloco": "Prestação de serviços - edital de pregão eletrônico exclusivo para microempresas, empresas de pequeno porte, empresário individual e cooperativas enquadradas no art. 34, da Lei nº 11.488, de 2007. Download Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/030_Resolucao_PGE__1.zip",
+  "http": "200",
+  "sha256": "2ca2e292f1e6a2baee9961233118a5d6eb11ccbf820cab283806ee700abc99c8",
+  "bytes": 3062379,
+  "acesso": "2026-12-19 01:02"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/04-registros-de-precos",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/EDITAL%20REGISTRO%20DE%20PRE%C3%87OS%20%28P%20-8-15%29%20AQUISI%C3%87%C3%83O_FEV_2020.docx",
+  "bloco": "Edital de registro de preços para aquisição pregão / SIGA Download",
+  "arquivo": "pge_raw/031_EDITAL REGISTRO DE PREÇOS (P -8-15) AQUISIÇÃO_FEV_2020.docx",
+  "http": "200",
+  "sha256": "fdd86d611c5e3ac5beafdc47b439f73fad18113e90d6615e5860863b58d0272a",
+  "bytes": 106382,
+  "acesso": "2026-12-19 01:02"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/04-registros-de-precos",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolu%C3%A7ao_PGE.zip",
+  "bloco": "Edital de registro de preços para aquisição pregão / SIGA Download Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/032_Resoluçao_PGE.zip",
+  "http": "200",
+  "sha256": "24ccdf636c1bbc764c843619043c7ba012bb439e1f1e0523fcfe7e0e44249306",
+  "bytes": 3519803,
+  "acesso": "2026-12-19 01:02"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/04-registros-de-precos",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/ATA%20REGISTRO%20DE%20PRE%C3%87O-%20AQUISI%C3%87%C3%83O_FEV_2020.docx",
+  "bloco": "Ata de registro de preços para aquisição Download",
+  "arquivo": "pge_raw/033_ATA REGISTRO DE PREÇO- AQUISIÇÃO_FEV_2020.docx",
+  "http": "200",
+  "sha256": "2bcfa578126bc3ef96e69509a5e1c237429c55cedc5770922677d639deb3bedd",
+  "bytes": 62582,
+  "acesso": "2026-12-19 01:02"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/04-registros-de-precos",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolu%C3%A7%C3%A3o_PGE_2.zip",
+  "bloco": "Ata de registro de preços para aquisição Download Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/034_Resolução_PGE_2.zip",
+  "http": "200",
+  "sha256": "4026b3eec60edfd4ae307a3fc88089d783a23eccc63ce54ac38668350d9d0a03",
+  "bytes": 2141920,
+  "acesso": "2026-12-19 01:02"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/04-registros-de-precos",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Anexo%20I%20Cons.%20das%20Inf.%20da%20Ata%20%20Registro%20de%20Pre%C3%A7os%20-%20aquisi%C3%A7%C3%A3o_MAR_17.docx",
+  "bloco": "Anexo I – consolidação das informações da ata de registro de preços (aquisição) Download",
+  "arquivo": "pge_raw/035_Anexo I Cons. das Inf. da Ata  Registro de Preços - aquisição_MAR_17.docx",
+  "http": "200",
+  "sha256": "0081597bc72915624a57c719d19853efc23d28a24fcc8602caa1e69a963f166f",
+  "bytes": 16657,
+  "acesso": "2026-12-19 01:02"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/04-registros-de-precos",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolu%C3%A7%C3%A3o_PGE_3.zip",
+  "bloco": "Anexo I – consolidação das informações da ata de registro de preços (aquisição) Download Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/036_Resolução_PGE_3.zip",
+  "http": "200",
+  "sha256": "c31291d12aa77b6879bc816e296add458c86d92f91f94e8349ca2f31316e00ab",
+  "bytes": 433849,
+  "acesso": "2026-12-19 01:02"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/04-registros-de-precos",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Anexo%20II%20Cadastro%20dos%20Fornecedores%20-%20aquisi%C3%A7%C3%A3o%20MAR_17.docx",
+  "bloco": "Anexo II – cadastro de reserva / fornecedores (aquisição) Download",
+  "arquivo": "pge_raw/037_Anexo II Cadastro dos Fornecedores - aquisição MAR_17.docx",
+  "http": "200",
+  "sha256": "f04d0c5cc5d6953628c989d8d616d3831dc87f4a6de6a164a9f8a6124f9a177e",
+  "bytes": 15830,
+  "acesso": "2026-12-19 01:02"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/04-registros-de-precos",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolu%C3%A7%C3%A3o_PGE_4.zip",
+  "bloco": "Anexo II – cadastro de reserva / fornecedores (aquisição) Download Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/038_Resolução_PGE_4.zip",
+  "http": "200",
+  "sha256": "c31291d12aa77b6879bc816e296add458c86d92f91f94e8349ca2f31316e00ab",
+  "bytes": 433849,
+  "acesso": "2026-12-19 01:02"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/04-registros-de-precos",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/EDITAL%20REGISTRO%20DE%20PRE%C3%87OS%20%28P-10-15%29%20SERVI%C3%87OS%20_FEV_2020.docx",
+  "bloco": "Edital de registro de preços para prestação de serviços pregão / SIGA Download",
+  "arquivo": "pge_raw/039_EDITAL REGISTRO DE PREÇOS (P-10-15) SERVIÇOS _FEV_2020.docx",
+  "http": "200",
+  "sha256": "8dd8af19d85fdb4823e1cedc1db487fe3c35b020e6ea321719fd5b1b4bad4aea",
+  "bytes": 109580,
+  "acesso": "2026-12-19 01:02"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/04-registros-de-precos",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolucao_PGE__2.zip",
+  "bloco": "Edital de registro de preços para prestação de serviços pregão / SIGA Download Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/040_Resolucao_PGE__2.zip",
+  "http": "200",
+  "sha256": "1b0144fd06e352c724ead12ec4d8ea75620a5734cec870fa2fbbcabae6c7b16c",
+  "bytes": 4005771,
+  "acesso": "2026-12-19 01:02"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/04-registros-de-precos",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/ATA%20REGISTRO%20DE%20PRE%C3%87OS%20%28P-11-15%29%20-%20SERVI%C3%87OS_FEV_2020.docx",
+  "bloco": "Ata de registro de preços para prestação de serviços Download",
+  "arquivo": "pge_raw/041_ATA REGISTRO DE PREÇOS (P-11-15) - SERVIÇOS_FEV_2020.docx",
+  "http": "200",
+  "sha256": "739d2cbf501e6f5d42771336f9155a5eb9355a181b7e1579b04a7447e041b664",
+  "bytes": 68003,
+  "acesso": "2026-12-19 01:02"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/04-registros-de-precos",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolu%C3%A7%C3%A3o_PGE_.zip",
+  "bloco": "Ata de registro de preços para prestação de serviços Download Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/042_Resolução_PGE_.zip",
+  "http": "200",
+  "sha256": "cffbd031c2a0dc1f28f5f957ab20d7e61db92681e43d56e9c668719e45196c9c",
+  "bytes": 2141920,
+  "acesso": "2026-12-19 01:02"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/04-registros-de-precos",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Anexo%20I%20Cons.%20das%20Inf.%20da%20Ata%20de%20Registro%20de%20Pre%C3%A7os_MAR_17.docx",
+  "bloco": "Anexo I – consolidação das informações da ata de registro de preços (prestação de serviços) Download",
+  "arquivo": "pge_raw/043_Anexo I Cons. das Inf. da Ata de Registro de Preços_MAR_17.docx",
+  "http": "200",
+  "sha256": "0bc8c810dc1c726e9a73dfc1be47dc6fa5f28290ef38f45ec1dc530ae5b7b9fe",
+  "bytes": 16616,
+  "acesso": "2026-12-19 01:02"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/04-registros-de-precos",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolu%C3%A7%C3%A3o_PGE_5.zip",
+  "bloco": "Anexo I – consolidação das informações da ata de registro de preços (prestação de serviços) Download Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/044_Resolução_PGE_5.zip",
+  "http": "200",
+  "sha256": "c31291d12aa77b6879bc816e296add458c86d92f91f94e8349ca2f31316e00ab",
+  "bytes": 433849,
+  "acesso": "2026-12-19 01:02"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/04-registros-de-precos",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Anexo%20II%20Cadastro%20dos%20Fornecedores%20-%20servi%C3%A7os_MAR_17.docx",
+  "bloco": "Anexo II – cadastro de reserva / fornecedores (prestação de serviços) Download",
+  "arquivo": "pge_raw/045_Anexo II Cadastro dos Fornecedores - serviços_MAR_17.docx",
+  "http": "200",
+  "sha256": "5a580dbcbb1ee1ea5ac9477b1c663a940cc3cb045b4959826a296666e1619132",
+  "bytes": 15834,
+  "acesso": "2026-12-19 01:02"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/04-registros-de-precos",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolu%C3%A7%C3%A3o_PGE_6.zip",
+  "bloco": "Anexo II – cadastro de reserva / fornecedores (prestação de serviços) Download Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/046_Resolução_PGE_6.zip",
+  "http": "200",
+  "sha256": "c31291d12aa77b6879bc816e296add458c86d92f91f94e8349ca2f31316e00ab",
+  "bytes": 433849,
+  "acesso": "2026-12-19 01:02"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/05-contratos",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/CONTRATO%20COMPRAS_SET_19_1.doc",
+  "bloco": "Compras Download Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/047_CONTRATO COMPRAS_SET_19_1.doc",
+  "http": "200",
+  "sha256": "af316594f8ef13dffc8abb654cf7f6240f329c62c0841af7cf349760a399cc4b",
+  "bytes": 93184,
+  "acesso": "2026-12-19 01:02"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/05-contratos",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolu%C3%A7%C3%A3o_PGE_8.zip",
+  "bloco": "Compras Download Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/048_Resolução_PGE_8.zip",
+  "http": "200",
+  "sha256": "5cb05a2cfa0f7654a529e9f88729e01674fa66940af4ff96270d9c0c7dce77e6",
+  "bytes": 1687301,
+  "acesso": "2026-12-19 01:02"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/05-contratos",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/CONTRATO%20OBRAS_SET_19.doc",
+  "bloco": "Obras Download Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/049_CONTRATO OBRAS_SET_19.doc",
+  "http": "200",
+  "sha256": "0d4032687807dfc91b63cc75900325d2ba12623f537ec394b978f29742cf52cf",
+  "bytes": 125952,
+  "acesso": "2026-12-19 01:02"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/05-contratos",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolucao_PGE_11.zip",
+  "bloco": "Obras Download Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/050_Resolucao_PGE_11.zip",
+  "http": "200",
+  "sha256": "f90fafe230124b857946c6c4c103ec90fd48297137035b110f83657de9fd2e3f",
+  "bytes": 1834562,
+  "acesso": "2026-12-19 01:02"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/05-contratos",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/PRESTA%C3%87%C3%83O%20DE%20SERVI%C3%87OS_SET_19.doc",
+  "bloco": "Prestação de serviços Download Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/051_PRESTAÇÃO DE SERVIÇOS_SET_19.doc",
+  "http": "200",
+  "sha256": "971dbaff807ccd567e8a914b5ff10d68416cd2305b9b0b6cbc1973bb0ff10031",
+  "bytes": 124928,
+  "acesso": "2026-12-19 01:02"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/05-contratos",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolucao_PGE__3.zip",
+  "bloco": "Prestação de serviços Download Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/052_Resolucao_PGE__3.zip",
+  "http": "200",
+  "sha256": "75650cfbfb0d63f726d00be9f5c430903419304947cfe93ace60d3bb49d60dda",
+  "bytes": 2674958,
+  "acesso": "2026-12-19 01:02"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/05-contratos",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/CONTRATO%20T%C3%89CNICO%20DE%20ADVOCACIA_SET_19.doc",
+  "bloco": "Técnico de advocacia Download Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/053_CONTRATO TÉCNICO DE ADVOCACIA_SET_19.doc",
+  "http": "200",
+  "sha256": "e9690e07d75f6edb4e05e0f30014f466a1b5580868eb82f88721f7ab5ea3493e",
+  "bytes": 134656,
+  "acesso": "2026-12-19 01:02"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/05-contratos",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolucao_PGE_12.zip",
+  "bloco": "Técnico de advocacia Download Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/054_Resolucao_PGE_12.zip",
+  "http": "200",
+  "sha256": "c282af83827aff5772f9bca620cab621b08525c11f2d5347963c6f7ca040437c",
+  "bytes": 1333701,
+  "acesso": "2026-12-19 01:02"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/051-contratos-compras-lei-no-139792020-covid-19",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/CONTRATOS%20COMPRAS%20-%20LEI%20N%C2%BA%2013.979-2020%20%20E%20%20RESOLU%C3%87%C3%83O%20PGE%20N%C2%BA%204.516%20DE%2020.02.2020.docx",
+  "bloco": "Contratos compras - Lei nº 13.979-2020 e Resolução PGE nº 4.516 de 20.02.2020 Download",
+  "arquivo": "pge_raw/055_CONTRATOS COMPRAS - LEI Nº 13.979-2020  E  RESOLUÇÃO PGE Nº 4.516 DE 20.02.2020.docx",
+  "http": "200",
+  "sha256": "a27df7ac4749ce32baa44202c4457d8da35d3cd5c11186819f7d483a7ebdc80f",
+  "bytes": 33194,
+  "acesso": "2026-12-19 01:02"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/051-contratos-compras-lei-no-139792020-covid-19",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Lei%20n%C2%BA%2013.979-2020%20e%20Resolu%C3%A7%C3%A3o%20PGE%20n%C2%BA%204.516-2020.pdf",
+  "bloco": "Contratos compras - Lei nº 13.979-2020 e Resolução PGE nº 4.516 de 20.02.2020 Download Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/056_Lei nº 13.979-2020 e Resolução PGE nº 4.516-2020.pdf",
+  "http": "200",
+  "sha256": "4abf9effb40d47d3b7878370866d3c1d240b0f6bfc8433b4e43499c6e7eeba94",
+  "bytes": 724045,
+  "acesso": "2026-12-19 01:02"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/06-termos-aditivos",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/MP%20ACRESCIMO%20QUALITATIVA%20E%20QUANTITATIVA_JAN_7.doc",
+  "bloco": "Termo aditivo de alteração unilateral para acréscimo do objeto quantitativa e / ou quantitativa Download",
+  "arquivo": "pge_raw/057_MP ACRESCIMO QUALITATIVA E QUANTITATIVA_JAN_7.doc",
+  "http": "200",
+  "sha256": "cdf6dc28d4601686c7646b7a0c483efba980eb77724efdc692ce6a91bb6c5c8e",
+  "bytes": 44032,
+  "acesso": "2026-12-19 01:02"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/06-termos-aditivos",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolu%C3%A7%C3%A3o_PGE_10.zip",
+  "bloco": "Termo aditivo de alteração unilateral para acréscimo do objeto quantitativa e / ou quantitativa Download Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/058_Resolução_PGE_10.zip",
+  "http": "200",
+  "sha256": "8239013152380b3cf6dc0f82a7ca391a23835f548a88b4a51de8d042179cac97",
+  "bytes": 123510,
+  "acesso": "2026-12-19 01:02"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/06-termos-aditivos",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/MP%20SUPRESS%C3%83O%20DO%20OBJETO%20QUANTITATIVA%20E%20OU%20QUALITATIVA_JAN_7.doc",
+  "bloco": "Termo aditivo de alteração unilateral para supressão do objeto quantitativa e / ou qualitativa anexo - notificação contratado - supressão superior a 25% Download",
+  "arquivo": "pge_raw/059_MP SUPRESSÃO DO OBJETO QUANTITATIVA E OU QUALITATIVA_JAN_7.doc",
+  "http": "200",
+  "sha256": "c6dbba06c368dbe20cbeb5e7bbb233b9b8fe94e126150d50e42996de9399baa5",
+  "bytes": 40960,
+  "acesso": "2026-12-19 01:02"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/06-termos-aditivos",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolu%C3%A7%C3%A3o_PGE_11.zip",
+  "bloco": "Termo aditivo de alteração unilateral para supressão do objeto quantitativa e / ou qualitativa anexo - notificação contratado - supressão superior a 25% Download Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/060_Resolução_PGE_11.zip",
+  "http": "200",
+  "sha256": "8239013152380b3cf6dc0f82a7ca391a23835f548a88b4a51de8d042179cac97",
+  "bytes": 123510,
+  "acesso": "2026-12-19 01:02"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/06-termos-aditivos",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/ANEXO%20I%20-%20SUPRESS%C3%83O%20N%C3%83O%20SUPERIOR%20A%2025%25_%20JAN_17.doc",
+  "bloco": "Anexo - notificação contratado - supressão não superior a 25% Download",
+  "arquivo": "pge_raw/061_ANEXO I - SUPRESSÃO NÃO SUPERIOR A 25%_ JAN_17.doc",
+  "http": "200",
+  "sha256": "88e46bb8b71371163872f5626b52169e20eeb3ec4ce53bf4641153ba9c36635a",
+  "bytes": 36352,
+  "acesso": "2026-12-19 01:02"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/06-termos-aditivos",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolu%C3%A7%C3%A3o_PGE_12.zip",
+  "bloco": "Anexo - notificação contratado - supressão não superior a 25% Download Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/062_Resolução_PGE_12.zip",
+  "http": "200",
+  "sha256": "8239013152380b3cf6dc0f82a7ca391a23835f548a88b4a51de8d042179cac97",
+  "bytes": 123510,
+  "acesso": "2026-12-19 01:02"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/06-termos-aditivos",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/ANEXO%20II%20%E2%80%93%20SUPRESS%C3%83O%20SUPERIOR%20A%2025%25%20_JAN_%2017.doc",
+  "bloco": "Anexo - notificação contratado - supressão superior a 25% Download",
+  "arquivo": "pge_raw/063_ANEXO II – SUPRESSÃO SUPERIOR A 25% _JAN_ 17.doc",
+  "http": "200",
+  "sha256": "4880497ae8799058ca2726bce9f7f43e3e8c1b48b323ab11feb42c23bf858215",
+  "bytes": 36352,
+  "acesso": "2026-12-19 01:02"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/06-termos-aditivos",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolu%C3%A7%C3%A3o_PGE_13.zip",
+  "bloco": "Anexo - notificação contratado - supressão superior a 25% Download Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/064_Resolução_PGE_13.zip",
+  "http": "200",
+  "sha256": "8239013152380b3cf6dc0f82a7ca391a23835f548a88b4a51de8d042179cac97",
+  "bytes": 123510,
+  "acesso": "2026-12-19 01:02"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/06-termos-aditivos",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/ALTERA%C3%87%C3%83O%20OBJETO%20CONC%20PARTES%20%20SUPRESS%C3%83O%20QUANTITATIVA_JAN_17.doc",
+  "bloco": "Termo aditivo de alteração do objeto com a concordância das partes para a supressão quantitativa e / ou qualitativa Download",
+  "arquivo": "pge_raw/065_ALTERAÇÃO OBJETO CONC PARTES  SUPRESSÃO QUANTITATIVA_JAN_17.doc",
+  "http": "200",
+  "sha256": "e7ef14ab0982e70a036fe8ec66e35043a848cc3a8c609d0835635de902900dfd",
+  "bytes": 42496,
+  "acesso": "2026-12-19 01:02"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/06-termos-aditivos",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolu%C3%A7%C3%A3o_PGE_14.zip",
+  "bloco": "Termo aditivo de alteração do objeto com a concordância das partes para a supressão quantitativa e / ou qualitativa Download Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/066_Resolução_PGE_14.zip",
+  "http": "200",
+  "sha256": "8239013152380b3cf6dc0f82a7ca391a23835f548a88b4a51de8d042179cac97",
+  "bytes": 123510,
+  "acesso": "2026-12-19 01:02"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/06-termos-aditivos",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/MP%20COM%20APLICA%C3%87AO%20REAJUSTE_JAN_17.doc",
+  "bloco": "Termo aditivo para prorrogação de prazo nos contratos de prestação de serviços contínuos com aplicação de reajuste Download",
+  "arquivo": "pge_raw/067_MP COM APLICAÇAO REAJUSTE_JAN_17.doc",
+  "http": "200",
+  "sha256": "fbb187dbb65388a01717208ff7ea72bc87fa9f9d1bd7d2e23f98718d38c0b905",
+  "bytes": 45056,
+  "acesso": "2026-12-19 01:02"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/06-termos-aditivos",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolu%C3%A7%C3%A3o_PGE_15.zip",
+  "bloco": "Termo aditivo para prorrogação de prazo nos contratos de prestação de serviços contínuos com aplicação de reajuste Download Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/068_Resolução_PGE_15.zip",
+  "http": "200",
+  "sha256": "a32ed092240e8b6b5aa107d664b1b0e2a815face696e801c881dd15a9caadbb6",
+  "bytes": 84827,
+  "acesso": "2026-12-19 01:02"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/06-termos-aditivos",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/MP%20APLICA%C3%87AO%20PARCIAL%20DE%20REASJUTE_JAN_17.docx",
+  "bloco": "Termo aditivo para prorrogação de prazo nos contratos de prestação de serviços contínuos com aplicação parcial de reajuste Download",
+  "arquivo": "pge_raw/069_MP APLICAÇAO PARCIAL DE REASJUTE_JAN_17.docx",
+  "http": "200",
+  "sha256": "b862874e9cc0edb3253b7798e5a84176727ef3828f6a9b836714365a65a46fef",
+  "bytes": 29516,
+  "acesso": "2026-12-19 01:02"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/06-termos-aditivos",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolu%C3%A7%C3%A3o_PGE_16.zip",
+  "bloco": "Termo aditivo para prorrogação de prazo nos contratos de prestação de serviços contínuos com aplicação parcial de reajuste Download Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/070_Resolução_PGE_16.zip",
+  "http": "200",
+  "sha256": "1cbb8a99ecd82d24dbb282fb9aca5456600bb12640ae9484e1b8af7e883646e6",
+  "bytes": 84827,
+  "acesso": "2026-12-19 01:02"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/06-termos-aditivos",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/TA%20PRORROGA%C3%87%C3%83O%20COM%20RENUNCIA%20REAJUSTE_%20JAN_17.doc",
+  "bloco": "Termo aditivo para prorrogação de prazo nos contratos de prestação de serviços contínuos com renúncia de reajuste Download",
+  "arquivo": "pge_raw/071_TA PRORROGAÇÃO COM RENUNCIA REAJUSTE_ JAN_17.doc",
+  "http": "200",
+  "sha256": "056a1985510e0c9156106bc6719e37537c3bbe97e6b5e9576a64236d86e53a4d",
+  "bytes": 42496,
+  "acesso": "2026-12-19 01:02"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/06-termos-aditivos",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolu%C3%A7%C3%A3o_PGE_17.zip",
+  "bloco": "Termo aditivo para prorrogação de prazo nos contratos de prestação de serviços contínuos com renúncia de reajuste Download Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/072_Resolução_PGE_17.zip",
+  "http": "200",
+  "sha256": "aa22ee0f7dc03765f85a6765f2e29e7906a244627d6f4f83fe5afb8f1d91db57",
+  "bytes": 84654,
+  "acesso": "2026-12-19 01:02"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/06-termos-aditivos",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/MP%20CONT%20PREST%20SERV%20SEM%20RENUNCIA%20DE%20REAJUSTE%20%20P-01-17_XVII%20JAN%2017.doc",
+  "bloco": "Termo aditivo para prorrogação de prazo nos contratos de prestação de serviço contínuos sem renúncia de reajuste Download",
+  "arquivo": "pge_raw/073_MP CONT PREST SERV SEM RENUNCIA DE REAJUSTE  P-01-17_XVII JAN 17.doc",
+  "http": "200",
+  "sha256": "f9eeabbe29ac980331292add879662bfc3677a62fd332ded530eaec77e013fbc",
+  "bytes": 38400,
+  "acesso": "2026-12-19 01:02"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/06-termos-aditivos",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolu%C3%A7%C3%A3o_PGE_4.009_DE_17.01.17.pdf",
+  "bloco": "Termo aditivo para prorrogação de prazo nos contratos de prestação de serviço contínuos sem renúncia de reajuste Download Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/074_Resolução_PGE_4.009_DE_17.01.17.pdf",
+  "http": "200",
+  "sha256": "5a07b960d9c5eff81ef62959628e5a67063fa8bd71c81a8d4f45272266bacc08",
+  "bytes": 12810,
+  "acesso": "2026-12-19 01:02"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/07-termo-de-distrato",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/TERMO%20DE%20DISTRATO_JAN_15.doc",
+  "bloco": "Termo de distrato Download Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/075_TERMO DE DISTRATO_JAN_15.doc",
+  "http": "200",
+  "sha256": "c7d39da776854c43f1e0e83812ca4f4eecb1f22d1012e819ed1af19abca1564b",
+  "bytes": 43008,
+  "acesso": "2026-12-19 01:02"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/07-termo-de-distrato",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolucao_PGE_3.701_DE_23.01.15-%28P-01-2015%29.pdf",
+  "bloco": "Termo de distrato Download Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/076_Resolucao_PGE_3.701_DE_23.01.15-(P-01-2015).pdf",
+  "http": "200",
+  "sha256": "c56e381617b932d9c2401fee852907d5a4500617c9ea26b153b887fd4cd9c657",
+  "bytes": 15951,
+  "acesso": "2026-12-19 01:02"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/08-declaracoes",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/01%20-%20Carta%20de%20Credenciamento_%20DEZ_16.docx",
+  "bloco": "Modelo 01 - carta de credenciamento Download",
+  "arquivo": "pge_raw/077_01 - Carta de Credenciamento_ DEZ_16.docx",
+  "http": "200",
+  "sha256": "a7717115241190b587d4f69358920f3ccad746851ed816b1d85c838652e2ae7c",
+  "bytes": 18560,
+  "acesso": "2026-12-19 01:02"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/08-declaracoes",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolu%C3%A7%C3%A3o_PGE_18.zip",
+  "bloco": "Modelo 01 - carta de credenciamento Download Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/078_Resolução_PGE_18.zip",
+  "http": "200",
+  "sha256": "3459c141e74b364db1b94c600f131803843215972aa729dcf751a6079bf2854a",
+  "bytes": 180031,
+  "acesso": "2026-12-19 01:02"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/08-declaracoes",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/02%20-%20Declara%C3%A7%C3%A3o%20de%20Atendimento%20ao%20Inciso%20V_DEZ_16.docx",
+  "bloco": "Modelo 02 - declaração de atendimento ao inciso V Download",
+  "arquivo": "pge_raw/079_02 - Declaração de Atendimento ao Inciso V_DEZ_16.docx",
+  "http": "200",
+  "sha256": "e96240e885ea43b205bbb201314431075f3923139b0532c18d949dea55e2e1f1",
+  "bytes": 18579,
+  "acesso": "2026-12-19 01:02"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/08-declaracoes",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolu%C3%A7%C3%A3o_PGE_19.zip",
+  "bloco": "Modelo 02 - declaração de atendimento ao inciso V Download Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/080_Resolução_PGE_19.zip",
+  "http": "200",
+  "sha256": "3459c141e74b364db1b94c600f131803843215972aa729dcf751a6079bf2854a",
+  "bytes": 180031,
+  "acesso": "2026-12-19 01:02"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/08-declaracoes",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/03%20-%20Declara%C3%A7%C3%A3o%20Atendimento%20Dec.%20Estadual%2033.925%20-%20REVOGADO.docx",
+  "bloco": "Modelo 03 – revogado Download Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/081_03 - Declaração Atendimento Dec. Estadual 33.925 - REVOGADO.docx",
+  "http": "200",
+  "sha256": "5b1eeaea236f782ee3fdd2138b443c33b7f110e19e98ec8c0065247104eafffa",
+  "bytes": 18635,
+  "acesso": "2026-12-19 01:02"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/08-declaracoes",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolucao_PGE_13.zip",
+  "bloco": "Modelo 03 – revogado Download Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/082_Resolucao_PGE_13.zip",
+  "http": "200",
+  "sha256": "a449c561f9ebe9df4fccdecc6597cd03aa124adfb0757b978f993950f9ed9fad",
+  "bytes": 95716,
+  "acesso": "2026-12-19 01:02"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/08-declaracoes",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/04%20-%20Declara%C3%A7%C3%A3o%20atendimento%20Dec.%20Estadual%2036.414%20-%20REVOGADO.docx",
+  "bloco": "Modelo 04 – revogado Download Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/083_04 - Declaração atendimento Dec. Estadual 36.414 - REVOGADO.docx",
+  "http": "200",
+  "sha256": "ba7f9a8e3fa13ce7f1350a92222ef303a86cf13aed7a3a5c73283a5d2883150e",
+  "bytes": 18401,
+  "acesso": "2026-12-19 01:02"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/08-declaracoes",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolu%C3%A7%C3%A3o_PGE_20.zip",
+  "bloco": "Modelo 04 – revogado Download Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/084_Resolução_PGE_20.zip",
+  "http": "200",
+  "sha256": "a449c561f9ebe9df4fccdecc6597cd03aa124adfb0757b978f993950f9ed9fad",
+  "bytes": 95716,
+  "acesso": "2026-12-19 01:02"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/08-declaracoes",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/05%20-%20Declara%C3%A7%C3%A3o%20ME%20EPP%20EMPRESARIO%20INDIVIDUAL%20E%20COOPERATIVA%20DEZ%2016.docx",
+  "bloco": "Modelo 05 - declaração ME EPP empresário individual e cooperativa Download",
+  "arquivo": "pge_raw/085_05 - Declaração ME EPP EMPRESARIO INDIVIDUAL E COOPERATIVA DEZ 16.docx",
+  "http": "200",
+  "sha256": "47a82174689f7eabb32fde0ad51e21afc73eff99b22236776e73486e95d58d71",
+  "bytes": 18714,
+  "acesso": "2026-12-19 01:02"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/08-declaracoes",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolu%C3%A7%C3%A3o_PGE_21.zip",
+  "bloco": "Modelo 05 - declaração ME EPP empresário individual e cooperativa Download Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/086_Resolução_PGE_21.zip",
+  "http": "200",
+  "sha256": "a449c561f9ebe9df4fccdecc6597cd03aa124adfb0757b978f993950f9ed9fad",
+  "bytes": 95716,
+  "acesso": "2026-12-19 01:02"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/08-declaracoes",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/06%20-%20Declara%C3%A7%C3%A3o%20de%20Realiza%C3%A7%C3%A3o%20de%20Vistoria%20DEZ%2016.docx",
+  "bloco": "Modelo 06 - declaração de realização de vistoria Download",
+  "arquivo": "pge_raw/087_06 - Declaração de Realização de Vistoria DEZ 16.docx",
+  "http": "200",
+  "sha256": "b19b3d311c6f8043d0acf58abf4067c37556de6fe9e89be69091a47e5f1e6a6e",
+  "bytes": 18995,
+  "acesso": "2026-12-19 01:02"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/08-declaracoes",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolucao_PGE_14.zip",
+  "bloco": "Modelo 06 - declaração de realização de vistoria Download Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/088_Resolucao_PGE_14.zip",
+  "http": "200",
+  "sha256": "02ed71afc3b6a03c8cd1721e302a0d6023624da09859200a6bcbcdfc63e1b516",
+  "bytes": 180015,
+  "acesso": "2026-12-19 01:02"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/08-declaracoes",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/07%20-%20Declara%C3%A7%C3%A3o%20de%20Responsabilidade%20Tecnica%20DEZ%2016.docx",
+  "bloco": "Modelo 07 - declaração de responsabilidade técnica Download",
+  "arquivo": "pge_raw/089_07 - Declaração de Responsabilidade Tecnica DEZ 16.docx",
+  "http": "200",
+  "sha256": "e005524d9f8de0d7ed89b3bff7d04008b812ee85e8b48f016fe53688ce0ca552",
+  "bytes": 18597,
+  "acesso": "2026-12-19 01:02"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/08-declaracoes",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolucao_PGE_15.zip",
+  "bloco": "Modelo 07 - declaração de responsabilidade técnica Download Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/090_Resolucao_PGE_15.zip",
+  "http": "200",
+  "sha256": "43c84aae4689710793b042cbdcea13ec87ea4b815c1035d099d739ff55c5f455",
+  "bytes": 180011,
+  "acesso": "2026-12-19 01:02"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/08-declaracoes",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/08%20-%20Declara%C3%A7%C3%A3o%20Elabora%C3%A7%C3%A3o%20Independente%20de%20Proposta%20DEZ%2016.docx",
+  "bloco": "Modelo 08 - declaração de elaboração independente de proposta Download",
+  "arquivo": "pge_raw/091_08 - Declaração Elaboração Independente de Proposta DEZ 16.docx",
+  "http": "200",
+  "sha256": "9cb476051d79ed4bf65ca3c8b8b0cf8185f8b53a375e3a09767b6f4f92ad6d0b",
+  "bytes": 19074,
+  "acesso": "2026-12-19 01:02"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/08-declaracoes",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolucao_PGE_16.zip",
+  "bloco": "Modelo 08 - declaração de elaboração independente de proposta Download Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/092_Resolucao_PGE_16.zip",
+  "http": "200",
+  "sha256": "396f2b8231a729372fa541c9f0a43bc8363a7bc2f5bd62b4bff969ec5e4b93f1",
+  "bytes": 180013,
+  "acesso": "2026-12-19 01:03"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/08-declaracoes",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/09%20-%20Declara%C3%A7%C3%A3o%20de%20Obriga%C3%A7%C3%A3o%20de%20Altera%C3%A7%C3%A3o%20Estatutaria%20DEZ%2016.docx",
+  "bloco": "Modelo 09 - declaração de obrigação de alteração estatutária Download",
+  "arquivo": "pge_raw/093_09 - Declaração de Obrigação de Alteração Estatutaria DEZ 16.docx",
+  "http": "200",
+  "sha256": "5e4fe2c16f1371178fad993dad313b3f9f0dfc710371af45a7b607fec128f453",
+  "bytes": 18573,
+  "acesso": "2026-12-19 01:03"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/08-declaracoes",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolu%C3%A7%C3%A3o_PGE_22.zip",
+  "bloco": "Modelo 09 - declaração de obrigação de alteração estatutária Download Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/094_Resolução_PGE_22.zip",
+  "http": "200",
+  "sha256": "396f2b8231a729372fa541c9f0a43bc8363a7bc2f5bd62b4bff969ec5e4b93f1",
+  "bytes": 180013,
+  "acesso": "2026-12-19 01:03"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/08-declaracoes",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/10%20-%20Declara%C3%A7%C3%A3o%20Obriga%C3%A7%C3%A3o%20de%20Constitui%C3%A7%C3%A3o%20de%20Sociedade%20DEZ%2016.docx",
+  "bloco": "Modelo 10 - declaração de obrigação de constituição de sociedade Download",
+  "arquivo": "pge_raw/095_10 - Declaração Obrigação de Constituição de Sociedade DEZ 16.docx",
+  "http": "200",
+  "sha256": "77da474a098131e88ea7c313ebcd8447da1f9ee35ab27de957cf834af0aedc09",
+  "bytes": 18300,
+  "acesso": "2026-12-19 01:03"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/08-declaracoes",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolucao_PGE_17.zip",
+  "bloco": "Modelo 10 - declaração de obrigação de constituição de sociedade Download Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/096_Resolucao_PGE_17.zip",
+  "http": "200",
+  "sha256": "43c84aae4689710793b042cbdcea13ec87ea4b815c1035d099d739ff55c5f455",
+  "bytes": 180011,
+  "acesso": "2026-12-19 01:03"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/08-declaracoes",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/11%20-%20DECLARA%C3%87%C3%83O%20DE%20INEXIST%C3%8ANCIA%20DE%20PENALIDADE%20DEZ%2016.docx",
+  "bloco": "Modelo 11 - declaração de inexistência de penalidade Download",
+  "arquivo": "pge_raw/097_11 - DECLARAÇÃO DE INEXISTÊNCIA DE PENALIDADE DEZ 16.docx",
+  "http": "200",
+  "sha256": "d4849b228a7ab57ae4bacd12c55c98351c22e5c300f02385fe0f5221d82165fc",
+  "bytes": 18195,
+  "acesso": "2026-12-19 01:03"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/08-declaracoes",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolucao_PGE_18.zip",
+  "bloco": "Modelo 11 - declaração de inexistência de penalidade Download Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/098_Resolucao_PGE_18.zip",
+  "http": "200",
+  "sha256": "bfad8ab9219a22175da33a1e278e93ed2c64c467610f6f9ac255f7b7939580fb",
+  "bytes": 180017,
+  "acesso": "2026-12-19 01:03"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/08-declaracoes",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/12%20-%20DECLARA%C3%87%C3%83O%20DE%20GARANTIA%20DEZ%2016.docx",
+  "bloco": "Modelo 12 - declaração de garantia de recursos, bens ou serviços de contrapartida Download",
+  "arquivo": "pge_raw/099_12 - DECLARAÇÃO DE GARANTIA DEZ 16.docx",
+  "http": "200",
+  "sha256": "ce1149c8fe9920c892e449345886c5513e852d51a2d03baaf78ca1a033489693",
+  "bytes": 18482,
+  "acesso": "2026-12-19 01:03"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/08-declaracoes",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolucao_PGE_19.zip",
+  "bloco": "Modelo 12 - declaração de garantia de recursos, bens ou serviços de contrapartida Download Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/100_Resolucao_PGE_19.zip",
+  "http": "200",
+  "sha256": "43c84aae4689710793b042cbdcea13ec87ea4b815c1035d099d739ff55c5f455",
+  "bytes": 180011,
+  "acesso": "2026-12-19 01:03"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/08-declaracoes",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/13%20-%20DECLARA%C3%87%C3%83O%20DE%20CONHECIMENTO%20OUT%2017.doc",
+  "bloco": "Modelo 13 - declaração de conhecimento das condições de execução do objeto contratual (vistoria técnica) Download",
+  "arquivo": "pge_raw/101_13 - DECLARAÇÃO DE CONHECIMENTO OUT 17.doc",
+  "http": "200",
+  "sha256": "4882f804d3dc827cf486150f02d06f0a9f57bdc2a2cbf8a5963642237f9ef8e1",
+  "bytes": 44544,
+  "acesso": "2026-12-19 01:03"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/08-declaracoes",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolucao_PGE_4.146_DE_16.10.17.pdf",
+  "bloco": "Modelo 13 - declaração de conhecimento das condições de execução do objeto contratual (vistoria técnica) Download Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/102_Resolucao_PGE_4.146_DE_16.10.17.pdf",
+  "http": "200",
+  "sha256": "447976a5606e577186e50518c2f1b8cfdbd1f4c7ae85b843efe2defcb2022cfe",
+  "bytes": 220017,
+  "acesso": "2026-12-19 01:03"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/09-clausulas-padrao-lei-866693-0",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolu%C3%A7ao_PGE_4.814_DE_15.02.22.pdf",
+  "bloco": "Resolução PGE nº 4.814 de 15.02.2022 Download",
+  "arquivo": "pge_raw/103_Resoluçao_PGE_4.814_DE_15.02.22.pdf",
+  "http": "200",
+  "sha256": "10e0f715d709be79e4c306b4b86af6fc820d1e31ed5c834819982e0164e6698d",
+  "bytes": 1055069,
+  "acesso": "2026-12-19 01:03"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/09-clausulas-padrao-lei-866693-0",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolu%C3%A7%C3%A3o_PGE_4.686_DE_23.03.2021%20-%20Altera%20MP%20de%20Editais%20de%20Licita%C3%A7%C3%A3o%20de%20Preg%C3%A3o%20Eletr%C3%B4nico%20e%20Presencial.pdf",
+  "bloco": "Resolução PGE nº 4.686 de 23.03.2021 Download",
+  "arquivo": "pge_raw/104_Resolução_PGE_4.686_DE_23.03.2021 - Altera MP de Editais de Licitação de Pregão Eletrônico e Presencial.pdf",
+  "http": "200",
+  "sha256": "52ce9b4a3b8be24a9b38167dccdd1608027c6a79ce6b33048bbdfe10e1c8fa33",
+  "bytes": 794921,
+  "acesso": "2026-12-19 01:03"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/09-clausulas-padrao-lei-866693-0",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolu%C3%A7%C3%A3o_PGE_4.506_DE_31.01.2020.pdf",
+  "bloco": "Resolução PGE nº 4.506 de 31.01.2020 Download",
+  "arquivo": "pge_raw/105_Resolução_PGE_4.506_DE_31.01.2020.pdf",
+  "http": "200",
+  "sha256": "16342f5b0f298ca504295b4668cdd7afe39ff3a2dc512c3f0d55266003246809",
+  "bytes": 1544535,
+  "acesso": "2026-12-19 01:03"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/09-clausulas-padrao-lei-866693-0",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Lei%20n%C2%BA%2013.979-2020%20e%20Resolu%C3%A7%C3%A3o%20PGE%20n%C2%BA%204.516-2020%20Delega%20Compet%C3%AAncia%20a%20PG15%20para%20atualiza%C3%A7%C3%A3o%20das%20Minutas%20padr%C3%A3o%20%2B%20of.%2009-2020.pdf",
+  "bloco": "Lei nº 13.979/2020 e Resolução PGE nº 4.516/2020 - Processo nº SEI-140001/008048/2020 Download",
+  "arquivo": "pge_raw/106_Lei nº 13.979-2020 e Resolução PGE nº 4.516-2020 Delega Competência a PG15 para atualização das Minutas padrão + of. 09-2020.pdf",
+  "http": "200",
+  "sha256": "4abf9effb40d47d3b7878370866d3c1d240b0f6bfc8433b4e43499c6e7eeba94",
+  "bytes": 724045,
+  "acesso": "2026-12-19 01:03"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/09-clausulas-padrao-lei-866693-0",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolucao%20n%C2%BA%204.447%20-que%20altera%20editais%20e%20contratos%20-%20San%C3%A7%C3%B5es%20Administrativas.pdf",
+  "bloco": "Resolução PGE nº 4.447 de 09.09.2019 Download",
+  "arquivo": "pge_raw/107_Resolucao nº 4.447 -que altera editais e contratos - Sanções Administrativas.pdf",
+  "http": "200",
+  "sha256": "c6d02b38a3f293d28b6133a2a19469dc1e479919d871c5886b6f2333ba14192a",
+  "bytes": 272131,
+  "acesso": "2026-12-19 01:03"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/09-clausulas-padrao-lei-866693-0",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolu%C3%A7%C3%A3o%20n%C2%BA%204.346%20-%20Altera%20editais%20de%20licita%C3%A7%C3%A3o.pdf",
+  "bloco": "Resolução PGE nº 4.346 de 30.01.2019 Download",
+  "arquivo": "pge_raw/108_Resolução nº 4.346 - Altera editais de licitação.pdf",
+  "http": "200",
+  "sha256": "f243ea51150305e617e6c4725b506b213c236599e0b0d044877019ad13611925",
+  "bytes": 172780,
+  "acesso": "2026-12-19 01:03"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/09-clausulas-padrao-lei-866693-0",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolu%C3%A7%C3%A3o%20n%C2%BA%204.348%20-%20%20Revoga%20as%20Resolu%C3%A7%C3%B5es%20PGE%20n%C2%BAs%202.569%20e%202.570%20de%202009.pdf",
+  "bloco": "Resolução PGE nº 4.348 de 30.01.2019 Download",
+  "arquivo": "pge_raw/109_Resolução nº 4.348 -  Revoga as Resoluções PGE nºs 2.569 e 2.570 de 2009.pdf",
+  "http": "200",
+  "sha256": "ac1a61735ef39ce75a0dc226090183458430e99d00b5402a60414475fc8faaee",
+  "bytes": 23207,
+  "acesso": "2026-12-19 01:03"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/09-clausulas-padrao-lei-866693-0",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolu%C3%A7%C3%A3o%20n%C2%BA%204.345%20-Cons%C3%B3rcio%2C%20reajustamento%2C%20garantia%20e%20recebimento%20do%20objeto.pdf",
+  "bloco": "Resolução PGE nº 4.345 de 30.01.2019 Download",
+  "arquivo": "pge_raw/110_Resolução nº 4.345 -Consórcio, reajustamento, garantia e recebimento do objeto.pdf",
+  "http": "200",
+  "sha256": "690dff022fafa80c81cd516552869a3d977697fcccf7f5c0cf5098670334dabc",
+  "bytes": 299096,
+  "acesso": "2026-12-19 01:03"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/09-clausulas-padrao-lei-866693-0",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolucao_PGE_4.308_DE_%2014.12.2018-Cooperativas%20de%20trabalho%20nas%20licita%C3%A7%C3%B5es%20p%C3%BAblicas.docx.pdf",
+  "bloco": "Resolução PGE nº 4.308 de 14.12.2018 Download",
+  "arquivo": "pge_raw/111_Resolucao_PGE_4.308_DE_ 14.12.2018-Cooperativas de trabalho nas licitações públicas.docx.pdf",
+  "http": "200",
+  "sha256": "b13c8f9dea7ef66d2f748299e8b1c7fa01a96eb55e890e598cba18a54e19990b",
+  "bytes": 333123,
+  "acesso": "2026-12-19 01:03"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/09-clausulas-padrao-lei-866693-0",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolucao_PGE_4.236_DE_%2023.07.18.pdf",
+  "bloco": "Resolução PGE nº 4.296 de 27.11.2018 Download",
+  "arquivo": "pge_raw/112_Resolucao_PGE_4.236_DE_ 23.07.18.pdf",
+  "http": "200",
+  "sha256": "88261972ca609171cca06d2e1375b48c5b2ae7553cc1f7b3a0c033c0f4f83293",
+  "bytes": 195632,
+  "acesso": "2026-12-19 01:03"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/09-clausulas-padrao-lei-866693-0",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolucao_PGE_4.202%20DE%2017.04.2018.pdf",
+  "bloco": "Resolução PGE nº 4.202 de 17.04.2018 Download",
+  "arquivo": "pge_raw/113_Resolucao_PGE_4.202 DE 17.04.2018.pdf",
+  "http": "200",
+  "sha256": "f3f648890b1ba7261198ae180ae71739f737b4b74a86c7ce7a037ff9bd068a90",
+  "bytes": 129106,
+  "acesso": "2026-12-19 01:03"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/09-clausulas-padrao-lei-866693-0",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolucao_PGE_4.163_DE_27.12.2017.pdf",
+  "bloco": "Resolução PGE nº 4.163 de 27.12.2017 Download",
+  "arquivo": "pge_raw/114_Resolucao_PGE_4.163_DE_27.12.2017.pdf",
+  "http": "200",
+  "sha256": "02d6d7373d4b304ae3c6558f8a4c0a70ce2f50da5d27f825ac96524e24e9156f",
+  "bytes": 124168,
+  "acesso": "2026-12-19 01:03"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/09-clausulas-padrao-lei-866693-0",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolucao_PGE_4.148_DE_24.10.17.pdf",
+  "bloco": "Resolução PGE nº 4.148 de 24.10.2017 Download",
+  "arquivo": "pge_raw/115_Resolucao_PGE_4.148_DE_24.10.17.pdf",
+  "http": "200",
+  "sha256": "d273896b4006a1b0194256418776a015310905131f12086530cd400e7e6c6247",
+  "bytes": 319703,
+  "acesso": "2026-12-19 01:03"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/09-clausulas-padrao-lei-866693-0",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolucao_PGE_4.146_DE_16.10.17_1.pdf",
+  "bloco": "Resolução PGE nº 4.146 de 16.10.2017 Download",
+  "arquivo": "pge_raw/116_Resolucao_PGE_4.146_DE_16.10.17_1.pdf",
+  "http": "200",
+  "sha256": "447976a5606e577186e50518c2f1b8cfdbd1f4c7ae85b843efe2defcb2022cfe",
+  "bytes": 220017,
+  "acesso": "2026-12-19 01:03"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/09-clausulas-padrao-lei-866693-0",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolucao_PGE_4.132_DE_18.09.217.pdf",
+  "bloco": "Resolução PGE nº 4.132 de 18.09.2017 Download",
+  "arquivo": "pge_raw/117_Resolucao_PGE_4.132_DE_18.09.217.pdf",
+  "http": "200",
+  "sha256": "7c9661a2ac0293dff1ec98f2f5190435e90801d1f78deeb82b510459878e25c5",
+  "bytes": 339860,
+  "acesso": "2026-12-19 01:03"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/09-clausulas-padrao-lei-866693-0",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolucao_PGE_4.083_DE_06.06.2017.pdf",
+  "bloco": "Resolução PGE nº 4.083 de 06.06.2017 Download",
+  "arquivo": "pge_raw/118_Resolucao_PGE_4.083_DE_06.06.2017.pdf",
+  "http": "200",
+  "sha256": "aac14f2ccc453bdc8728bddc7b895634f9c3e1540b79acb052a03308701fcd04",
+  "bytes": 357883,
+  "acesso": "2026-12-19 01:03"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/09-clausulas-padrao-lei-866693-0",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolucao_PGE_4.048-%20empate%20-%20preg%C3%A3o.pdf",
+  "bloco": "Resolução PGE nº 4.048 de 30.03.2017 Download",
+  "arquivo": "pge_raw/119_Resolucao_PGE_4.048- empate - pregão.pdf",
+  "http": "200",
+  "sha256": "10caa3279987d3492bbfc9e14cbd06a40fe46309e28823ed0dd811edc9550375",
+  "bytes": 12870,
+  "acesso": "2026-12-19 01:03"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/09-clausulas-padrao-lei-866693-0",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolu%C3%A7ao_PGE_4.012_DE_17.01.2017.pdf",
+  "bloco": "Resolução PGE nº 4.012 de 17.01.2017 Download",
+  "arquivo": "pge_raw/120_Resoluçao_PGE_4.012_DE_17.01.2017.pdf",
+  "http": "200",
+  "sha256": "4a5c4a4369fdc37cf999f9b277ae29aad1d5aabfffe2d09c5b9ae8fec3fe686a",
+  "bytes": 127396,
+  "acesso": "2026-12-19 01:03"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/09-clausulas-padrao-lei-866693-0",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolu%C3%A7%C3%A3o_PGE_4.011_DE_17.01.17.pdf",
+  "bloco": "Resolução PGE nº 4.011 de 17.01.2017 Download",
+  "arquivo": "pge_raw/121_Resolução_PGE_4.011_DE_17.01.17.pdf",
+  "http": "200",
+  "sha256": "cfb2241f985c727a530cc61cdda706c0ef689f2c2a8c3d5adc38ce24fd099794",
+  "bytes": 79545,
+  "acesso": "2026-12-19 01:03"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/09-clausulas-padrao-lei-866693-0",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolu%C3%A7%C3%A3o_PGE_4.010_DE_17.01.17.pdf",
+  "bloco": "Resolução PGE nº 4.010 de 17.01.2017 Download",
+  "arquivo": "pge_raw/122_Resolução_PGE_4.010_DE_17.01.17.pdf",
+  "http": "200",
+  "sha256": "011e5448953bc5d297c759fd1b7275d7e6d7945e1ad12914d6b847abc4c54716",
+  "bytes": 183310,
+  "acesso": "2026-12-19 01:03"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/09-clausulas-padrao-lei-866693-0",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolu%C3%A7%C3%A3o_PGE_3.996_DE_13.12.2016.pdf",
+  "bloco": "Resolução PGE nº 3.996 de 13.12.2016 Download",
+  "arquivo": "pge_raw/123_Resolução_PGE_3.996_DE_13.12.2016.pdf",
+  "http": "200",
+  "sha256": "43d3a99631822053c1931c7874f9640dfa0a224f8d5288ce85a9d0792ac14444",
+  "bytes": 86416,
+  "acesso": "2026-12-19 01:03"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/09-clausulas-padrao-lei-866693-0",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolu%C3%A7%C3%A3o_PGE_3.954_DE_07.10.2016.pdf",
+  "bloco": "Resolução PGE nº 3.954 de 07.10.2016 Download",
+  "arquivo": "pge_raw/124_Resolução_PGE_3.954_DE_07.10.2016.pdf",
+  "http": "200",
+  "sha256": "e0d98bd1fe9853f74ead4ddd71fde9a8d40e3c4546ea3c60314c477ad26b3e2d",
+  "bytes": 91537,
+  "acesso": "2026-12-19 01:03"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/09-clausulas-padrao-lei-866693-0",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolu%C3%A7ao_PGE_3.879_DE_28_04_2016.pdf",
+  "bloco": "Resolução PGE nº 3.879 de 28.04.2016 Download",
+  "arquivo": "pge_raw/125_Resoluçao_PGE_3.879_DE_28_04_2016.pdf",
+  "http": "200",
+  "sha256": "ae17a572ee6912ad6f59bf5aac3fd3f5178722bbeb03a0f47557b7aa9c134df1",
+  "bytes": 13737,
+  "acesso": "2026-12-19 01:03"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/09-clausulas-padrao-lei-866693-0",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolucao_PGE_3.788_DE_09.07.2015%20-%20N%C3%A3o%20aplica%C3%A7%C3%A3o%20de%20penalidades.pdf",
+  "bloco": "Resolução PGE nº 3.788 de 09.07.2015 Download",
+  "arquivo": "pge_raw/126_Resolucao_PGE_3.788_DE_09.07.2015 - Não aplicação de penalidades.pdf",
+  "http": "200",
+  "sha256": "f78749f9d04d9bff07be2e567705f367b2928a4c9d2c4a10026e269d9353d7af",
+  "bytes": 14541,
+  "acesso": "2026-12-19 01:03"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/09-clausulas-padrao-lei-866693-0",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolucao_PGE_3.769_DE_03.06.2015.pdf",
+  "bloco": "Resolução PGE nº 3.769 de 03.06.2015 Download",
+  "arquivo": "pge_raw/127_Resolucao_PGE_3.769_DE_03.06.2015.pdf",
+  "http": "200",
+  "sha256": "0cab9e1d4347c5ea7a4fea7e1e8b47d7c0488f21f1fad1441c73456a5589315d",
+  "bytes": 15465,
+  "acesso": "2026-12-19 01:03"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/09-clausulas-padrao-lei-866693-0",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolucao_PGE_3.758_DE_12.05.2015.pdf",
+  "bloco": "Resolução PGE nº 3.758 de 12.05.2015 Download",
+  "arquivo": "pge_raw/128_Resolucao_PGE_3.758_DE_12.05.2015.pdf",
+  "http": "200",
+  "sha256": "8e43996f7ff899c55a4660cc6635175fe23dba78753d290184e918b6da268ba2",
+  "bytes": 82608,
+  "acesso": "2026-12-19 01:03"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/09-clausulas-padrao-lei-866693-0",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolucao_PGE_3.735_DE_10.03.2015.pdf",
+  "bloco": "Resolução PGE nº 3.735 de 10.03.2015 Download",
+  "arquivo": "pge_raw/129_Resolucao_PGE_3.735_DE_10.03.2015.pdf",
+  "http": "200",
+  "sha256": "ce2edee157400664f2cea35fc4ccfbb61917b6b929fe18677a46f1a4b7c239ab",
+  "bytes": 192993,
+  "acesso": "2026-12-19 01:03"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/09-clausulas-padrao-lei-866693-0",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolucao_PGE_3.734_DE_10.03.2015%20-%20INCLUI%20MODELO%20DE%20DECLARA%C3%87%C3%83O.pdf",
+  "bloco": "Resolução PGE nº 3.734 de 10.03.2015 Download",
+  "arquivo": "pge_raw/130_Resolucao_PGE_3.734_DE_10.03.2015 - INCLUI MODELO DE DECLARAÇÃO.pdf",
+  "http": "200",
+  "sha256": "2cf6cba4c45a0d5ebb914c84769507a756a5fff36e69dbb666065b6fcc6c6edf",
+  "bytes": 93442,
+  "acesso": "2026-12-19 01:03"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/09-clausulas-padrao-lei-866693-0",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolucao_PGE_3.733_DE_10.03.2015%20-%20REVOGA.pdf",
+  "bloco": "Resolução PGE nº 3.733 de 10.03.2015 Download",
+  "arquivo": "pge_raw/131_Resolucao_PGE_3.733_DE_10.03.2015 - REVOGA.pdf",
+  "http": "200",
+  "sha256": "4aedf8e7e210e13536cb702a4b1b1cb402e650c17a4e8ecd93a613418e1f8462",
+  "bytes": 79082,
+  "acesso": "2026-12-19 01:03"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/09-clausulas-padrao-lei-866693-0",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolucao_PGE_3.732_DE_10.03.2015%20-%20REVOGA.pdf",
+  "bloco": "Resolução PGE nº 3.732 de 10.03.2015 Download",
+  "arquivo": "pge_raw/132_Resolucao_PGE_3.732_DE_10.03.2015 - REVOGA.pdf",
+  "http": "200",
+  "sha256": "77cc89b93d01479d144c69b1690015f148e0e9b040fb312a377c15a62000eb3f",
+  "bytes": 12346,
+  "acesso": "2026-12-19 01:03"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/09-clausulas-padrao-lei-866693-0",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolucao_PGE_3.371_DE_21.06.13.pdf",
+  "bloco": "Resolução PGE nº 3.731 de 10.03.2015 Download",
+  "arquivo": "pge_raw/133_Resolucao_PGE_3.371_DE_21.06.13.pdf",
+  "http": "200",
+  "sha256": "5f8da887a88266c3e6a84b32a8c8293c638144122ebd43643c9e7f22860bd328",
+  "bytes": 127888,
+  "acesso": "2026-12-19 01:03"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/09-clausulas-padrao-lei-866693-0",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolucao_PGE_3.706_DE_27.01.2015.pdf",
+  "bloco": "Resolução PGE nº 3.706 de 27.01.2015 Download",
+  "arquivo": "pge_raw/134_Resolucao_PGE_3.706_DE_27.01.2015.pdf",
+  "http": "200",
+  "sha256": "bb42fccb113808c791ed6d7fa52625820b5c5e9e6bebfcb4b260e7c690f212bb",
+  "bytes": 13323,
+  "acesso": "2026-12-19 01:03"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/09-clausulas-padrao-lei-866693-0",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolucao_PGE_3.684_DE_29.12.14.pdf",
+  "bloco": "Resolução PGE nº 3.684 de 29.12.2014 Download",
+  "arquivo": "pge_raw/135_Resolucao_PGE_3.684_DE_29.12.14.pdf",
+  "http": "200",
+  "sha256": "65c7b092d9cc07b14511fc5508831c4937556e126149d8444edb77fdb982c8c4",
+  "bytes": 17128,
+  "acesso": "2026-12-19 01:03"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/09-clausulas-padrao-lei-866693-0",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolucao_PGE_3.626_DE_27.08.2014%20-%20EXCLUIR%20O%20%C2%A7%207%C2%BA.pdf",
+  "bloco": "Resolução PGE nº 3.626 de 27.08.2014 Download",
+  "arquivo": "pge_raw/136_Resolucao_PGE_3.626_DE_27.08.2014 - EXCLUIR O § 7º.pdf",
+  "http": "200",
+  "sha256": "c6ccff960f710bc50007577bfd30a36ccbc5cb0776772217c995d1ab933942fa",
+  "bytes": 11832,
+  "acesso": "2026-12-19 01:03"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/09-clausulas-padrao-lei-866693-0",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolucao_PGE_3.611_DE_06.08.2014.pdf",
+  "bloco": "Resolução PGE nº 3.611 de 06.08.2014 Download",
+  "arquivo": "pge_raw/137_Resolucao_PGE_3.611_DE_06.08.2014.pdf",
+  "http": "200",
+  "sha256": "cb7ffbaec2c50ab7560747d0661f1558db746ac7c873d827901a59114d6fa86a",
+  "bytes": 14590,
+  "acesso": "2026-12-19 01:03"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/09-clausulas-padrao-lei-866693-0",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolucao_PGE_3.536_DE_28.03.14.pdf",
+  "bloco": "Resolução PGE nº 3.536 de 28.03.2014 Download",
+  "arquivo": "pge_raw/138_Resolucao_PGE_3.536_DE_28.03.14.pdf",
+  "http": "200",
+  "sha256": "a81592cb612c508804f7588a14926c6169a90c5120820abad9fde4dae8a9295e",
+  "bytes": 100103,
+  "acesso": "2026-12-19 01:03"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/09-clausulas-padrao-lei-866693-0",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolucao_PGE_3.535_DE_28.03.14.pdf",
+  "bloco": "Resolução PGE nº 3.535 de 28.03.2014 Download",
+  "arquivo": "pge_raw/139_Resolucao_PGE_3.535_DE_28.03.14.pdf",
+  "http": "200",
+  "sha256": "83b0885509a5a4df8eae4962ab09e85da45dd78212edf3053433f2c50abd9c7c",
+  "bytes": 92175,
+  "acesso": "2026-12-19 01:03"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/09-clausulas-padrao-lei-866693-0",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolucao_PGE_3.461_DE_08.11.13.pdf",
+  "bloco": "Resolução PGE nº 3.461 de 08.11.2013 Download",
+  "arquivo": "pge_raw/140_Resolucao_PGE_3.461_DE_08.11.13.pdf",
+  "http": "200",
+  "sha256": "3009283c6d07d79340fc31f87668d4d6ffeccf3658a9b3f0cb460826ef047a55",
+  "bytes": 18946,
+  "acesso": "2026-12-19 01:03"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/09-clausulas-padrao-lei-866693-0",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolucao_PGE_3.445_DE_04.10.13.pdf",
+  "bloco": "Resolução PGE nº 3.445 de 04.10.2013 Download",
+  "arquivo": "pge_raw/141_Resolucao_PGE_3.445_DE_04.10.13.pdf",
+  "http": "200",
+  "sha256": "b280fe7bfff1d5fdd615d0e094ee34cec2593eb691454450e8d3265df3daf7de",
+  "bytes": 16375,
+  "acesso": "2026-12-19 01:03"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/09-clausulas-padrao-lei-866693-0",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolucao_PGE_3.433_DE_16.09.13.pdf",
+  "bloco": "Resolução PGE nº 3.433 de 16.09.2013 Download",
+  "arquivo": "pge_raw/142_Resolucao_PGE_3.433_DE_16.09.13.pdf",
+  "http": "200",
+  "sha256": "9687ae174f138742db13ed7612ab0343131f24ab28e0b11ce189475c337b3538",
+  "bytes": 15006,
+  "acesso": "2026-12-19 01:03"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/09-clausulas-padrao-lei-866693-0",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolucao_PGE_3.424_DE_12.09.13.pdf",
+  "bloco": "Resolução PGE nº 3.424 de 12.09.2013 Download",
+  "arquivo": "pge_raw/143_Resolucao_PGE_3.424_DE_12.09.13.pdf",
+  "http": "200",
+  "sha256": "0bc46b9c4970eed8ce1da2dfa397bd36fa6178bb5900fdeba9c4e66d490f4453",
+  "bytes": 165972,
+  "acesso": "2026-12-19 01:03"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/09-clausulas-padrao-lei-866693-0",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolucao_PGE_3.397_DE_02.08.13.pdf",
+  "bloco": "Resolução PGE nº 3.397 de 02.08.2013 Download",
+  "arquivo": "pge_raw/144_Resolucao_PGE_3.397_DE_02.08.13.pdf",
+  "http": "200",
+  "sha256": "e1fafd2cd4562bb918b80ad30a961c0f556e9bd3a758379cc465ed0e0855104b",
+  "bytes": 74928,
+  "acesso": "2026-12-19 01:03"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/09-clausulas-padrao-lei-866693-0",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolucao_PGE_3.374_DE_28.06.13.pdf",
+  "bloco": "Resolução PGE nº 3.374 de 28.06.2013 Download",
+  "arquivo": "pge_raw/145_Resolucao_PGE_3.374_DE_28.06.13.pdf",
+  "http": "200",
+  "sha256": "f3639b7e0bbcc62f09ed2c423c1ed9b48c3784d4500a5b87a485436c034fb608",
+  "bytes": 161766,
+  "acesso": "2026-12-19 01:03"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/09-clausulas-padrao-lei-866693-0",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolucao_PGE_3.369_DE_17.06.13.pdf",
+  "bloco": "Resolução PGE nº 3.369 de 17.06.2013 Download",
+  "arquivo": "pge_raw/146_Resolucao_PGE_3.369_DE_17.06.13.pdf",
+  "http": "200",
+  "sha256": "a41d18ae489cd44e6f19deb0796a25ff15442d2c7d10faadf706c512da7d74e8",
+  "bytes": 210382,
+  "acesso": "2026-12-19 01:03"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/09-clausulas-padrao-lei-866693-0",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolucao_PGE_3.363_DE_17.06.13.pdf",
+  "bloco": "Resolução PGE nº 3.363 de 17.06.2013 Download",
+  "arquivo": "pge_raw/147_Resolucao_PGE_3.363_DE_17.06.13.pdf",
+  "http": "200",
+  "sha256": "6d61f8fa6411b33a2cf4cc369bec9a34e52c765db867b88d36a6c1aad38a30f0",
+  "bytes": 173923,
+  "acesso": "2026-12-19 01:03"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/09-clausulas-padrao-lei-866693-0",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolucao_PGE_3.327_DE_16.04.13.pdf",
+  "bloco": "Resolução PGE nº 3.327 de 16.06.2013 Download",
+  "arquivo": "pge_raw/148_Resolucao_PGE_3.327_DE_16.04.13.pdf",
+  "http": "200",
+  "sha256": "e73a604f5fddfcc2fe9f555036d43c429e9b9de612c75ebf5e75a08212f08cd3",
+  "bytes": 14967,
+  "acesso": "2026-12-19 01:03"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/09-clausulas-padrao-lei-866693-0",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolucao_PGE_3.326_DE_16.04.13.pdf",
+  "bloco": "Resolução PGE nº 3.326 de 16.06.2013 Download",
+  "arquivo": "pge_raw/149_Resolucao_PGE_3.326_DE_16.04.13.pdf",
+  "http": "200",
+  "sha256": "b08cbdbb5c10f1314e1ab7e495c03be0668bcc187270c5dd52cc327ed8326e1b",
+  "bytes": 70966,
+  "acesso": "2026-12-19 01:03"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/09-clausulas-padrao-lei-866693-0",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolucao_PGE_3.267.pdf",
+  "bloco": "Resolução PGE nº 3.267 de 08.01.2013 Download",
+  "arquivo": "pge_raw/150_Resolucao_PGE_3.267.pdf",
+  "http": "200",
+  "sha256": "01bafdcdead44b64d3682947c2ea5dcbea51a5d6adfc264d88eef846e3586809",
+  "bytes": 13995,
+  "acesso": "2026-12-19 01:03"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/09-clausulas-padrao-lei-866693-0",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolu%C3%A7%C3%A3o_PGE_3.217_DE_11.09.2012.pdf",
+  "bloco": "Resolução PGE nº 3.217 de 11.09.2012 Download",
+  "arquivo": "pge_raw/151_Resolução_PGE_3.217_DE_11.09.2012.pdf",
+  "http": "200",
+  "sha256": "2ff059322e030ef6b91e5c506a67ee48770b19e89ad1be0640ec05e3fd3a3787",
+  "bytes": 142981,
+  "acesso": "2026-12-19 01:03"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/09-clausulas-padrao-lei-866693-0",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolucao_PGE_3.216_2012.pdf",
+  "bloco": "Resolução PGE nº 3.216 de 11.09.2012 Download",
+  "arquivo": "pge_raw/152_Resolucao_PGE_3.216_2012.pdf",
+  "http": "200",
+  "sha256": "9d81ca17a27f9f1ac6b65316e220c748b6d52f545be5f26c853018c9775b04ce",
+  "bytes": 158343,
+  "acesso": "2026-12-19 01:03"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/09-clausulas-padrao-lei-866693-0",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolucao_PGE_3.144_08.05.2012.pdf",
+  "bloco": "Resolução PGE nº 3.144 de 08.05.2012 Download",
+  "arquivo": "pge_raw/153_Resolucao_PGE_3.144_08.05.2012.pdf",
+  "http": "200",
+  "sha256": "efd7239cd217cac737cc8abab74e13d87ba54f6d5c53ebe020ce74ae93e08793",
+  "bytes": 87562,
+  "acesso": "2026-12-19 01:03"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/09-clausulas-padrao-lei-866693-0",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolucao_PGE_3122_DE_13.04.2012.pdf",
+  "bloco": "Resolução PGE nº 3.122 de 13.04.2012 Download",
+  "arquivo": "pge_raw/154_Resolucao_PGE_3122_DE_13.04.2012.pdf",
+  "http": "200",
+  "sha256": "0b070959b568f9d87099d45a2ad0844ad94d084b73cc0d3b24ca1d7e1d398f53",
+  "bytes": 328526,
+  "acesso": "2026-12-19 01:03"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/09-clausulas-padrao-lei-866693-0",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolucao_PGE_3.074_25.01.2012.pdf",
+  "bloco": "Resolução PGE nº 3.074 de 25.01.2012 Download",
+  "arquivo": "pge_raw/155_Resolucao_PGE_3.074_25.01.2012.pdf",
+  "http": "200",
+  "sha256": "7bf7e9b9d8c3031cea5a476d0ec7ded74b26550e92391dbf41984b902be589bd",
+  "bytes": 83504,
+  "acesso": "2026-12-19 01:03"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/09-clausulas-padrao-lei-866693-0",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolucao_PGE_3.066_2011.pdf",
+  "bloco": "Resolução PGE nº 3.066 de 30.12.2011 Download",
+  "arquivo": "pge_raw/156_Resolucao_PGE_3.066_2011.pdf",
+  "http": "200",
+  "sha256": "db9f5bf2096f6ad097cafc0e171061fb3f42ecd50b386951101a89a214877e6b",
+  "bytes": 44521,
+  "acesso": "2026-12-19 01:03"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/09-clausulas-padrao-lei-866693-0",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolucao_PGE_3.065_REVOGADA.pdf",
+  "bloco": "Resolução PGE nº 3.065 de 30.12.2011 Download",
+  "arquivo": "pge_raw/157_Resolucao_PGE_3.065_REVOGADA.pdf",
+  "http": "200",
+  "sha256": "5d5f40a2c9fc27c74295af96ce63aa347f046a1feb99c9bf703774e4f985fef2",
+  "bytes": 87112,
+  "acesso": "2026-12-19 01:03"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/09-clausulas-padrao-lei-866693-0",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolu%C3%A7%C3%A3o_PGE_%203.048_DE_29.11.2011.pdf",
+  "bloco": "Resolução PGE nº 3.048 de 29.11.2011 Download",
+  "arquivo": "pge_raw/158_Resolução_PGE_ 3.048_DE_29.11.2011.pdf",
+  "http": "200",
+  "sha256": "46a216f16886396ff1162a7562c60f64419a465d913009e14c1625cfe3450452",
+  "bytes": 135325,
+  "acesso": "2026-12-19 01:03"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/09-clausulas-padrao-lei-866693-0",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolucao_PGE_3.010_DE_26.08.2011.pdf",
+  "bloco": "Resolução PGE nº 3.010 de 26.08.2011 Download",
+  "arquivo": "pge_raw/159_Resolucao_PGE_3.010_DE_26.08.2011.pdf",
+  "http": "200",
+  "sha256": "6ab21f90a0b0da71fe581e65e2bd20e908f7df3048dd66060940b71b1e685e8a",
+  "bytes": 251282,
+  "acesso": "2026-12-19 01:03"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/09-clausulas-padrao-lei-866693-0",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolucao_PGE_2.946_06042011.pdf",
+  "bloco": "Resolução PGE nº 2.946 de 06.04.2011 Download",
+  "arquivo": "pge_raw/160_Resolucao_PGE_2.946_06042011.pdf",
+  "http": "200",
+  "sha256": "f7ed122a0c659da9e6c70642e7a5b1002ec23a1c6d26baa4bd5d579c14d9aa5a",
+  "bytes": 50174,
+  "acesso": "2026-12-19 01:03"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/09-clausulas-padrao-lei-866693-0",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolucao_PGE_2.522_pagamento.pdf",
+  "bloco": "Resolução PGE nº 2.522 de 08.09.2008 Download",
+  "arquivo": "pge_raw/161_Resolucao_PGE_2.522_pagamento.pdf",
+  "http": "200",
+  "sha256": "f1bcb4489ae51cdaf64cf12f6b1f781aacc112a1f9c09e5456aa80316036592c",
+  "bytes": 18906,
+  "acesso": "2026-12-19 01:03"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/09-clausulas-padrao-lei-866693-0",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolucao_PGE_2.429alteradapelaResolucao3.009de26.08.2011.pdf",
+  "bloco": "Resolução PGE nº 2.429 de 07.01.2008 Download",
+  "arquivo": "pge_raw/162_Resolucao_PGE_2.429alteradapelaResolucao3.009de26.08.2011.pdf",
+  "http": "200",
+  "sha256": "76b7957d1b29cdd415e0fc276af06ca7a761e7aec2efad1510e186a6020690fe",
+  "bytes": 69804,
+  "acesso": "2026-12-19 01:03"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/09-clausulas-padrao-lei-866693-0",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolucao_PGE_2.424_INCLUSAO_ITENS_ME_EPP.pdf",
+  "bloco": "Resolução PGE nº 2.424 de 13.12.2007 Download",
+  "arquivo": "pge_raw/163_Resolucao_PGE_2.424_INCLUSAO_ITENS_ME_EPP.pdf",
+  "http": "200",
+  "sha256": "21ac153740749836ccd2ba3c002e578018c641aebe4df2a1ea4338c2ee65f05e",
+  "bytes": 18105,
+  "acesso": "2026-12-19 01:03"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/09-clausulas-padrao-lei-866693-0",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolucao_PGE_2.253_P0604.pdf",
+  "bloco": "Resolução PGE nº 2.253 de 28.12.2006 Download",
+  "arquivo": "pge_raw/164_Resolucao_PGE_2.253_P0604.pdf",
+  "http": "200",
+  "sha256": "881a3f055ffb7476a7caa5e7e65f66afe39323caff8f18e5daf6fa40a58a9784",
+  "bytes": 11121,
+  "acesso": "2026-12-19 01:03"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/09-clausulas-padrao-lei-866693-0",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolucao_PGE_1.987_p0205.pdf",
+  "bloco": "Resolução PGE nº 1.987 de 01.02.2005 Download",
+  "arquivo": "pge_raw/165_Resolucao_PGE_1.987_p0205.pdf",
+  "http": "200",
+  "sha256": "e977a9f8c7a23ff3ba29c5dc91d29d3f715fa7d1840e8c364b5d4e16452fdef1",
+  "bytes": 17761,
+  "acesso": "2026-12-19 01:03"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/09-clausulas-padrao-lei-866693-0",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolucao_PGE_1.986_p0105.pdf",
+  "bloco": "Resolução PGE nº 1.986 de 01.02.2005 Download",
+  "arquivo": "pge_raw/166_Resolucao_PGE_1.986_p0105.pdf",
+  "http": "200",
+  "sha256": "120b79939ab8b90d4815943d8e9f967c271a8fabd420a384ecad090ebd6746bb",
+  "bytes": 18771,
+  "acesso": "2026-12-19 01:03"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/09-clausulas-padrao-lei-866693-0",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolu%C3%A7%C3%A3o%201.922_ICMS_DE_13.07.2004.pdf",
+  "bloco": "Resolução PGE nº 1.922 de 13.07.2004 Download",
+  "arquivo": "pge_raw/167_Resolução 1.922_ICMS_DE_13.07.2004.pdf",
+  "http": "200",
+  "sha256": "32d299d9f129072a530dc8c12b4d11429122054a419678408a1d91b71bc06ce1",
+  "bytes": 120150,
+  "acesso": "2026-12-19 01:03"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/09-clausulas-padrao-lei-866693-0",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/Resolucao_PGE_1.794_COOPERATIVA.pdf",
+  "bloco": "Resolução PGE nº 1.794 de 08.08.2003 Download",
+  "arquivo": "pge_raw/168_Resolucao_PGE_1.794_COOPERATIVA.pdf",
+  "http": "200",
+  "sha256": "3ed5e46b7b305b810f3a8c38db29022b68626c3c845c4a4c396ec7f2befbd54e",
+  "bytes": 114043,
+  "acesso": "2026-12-19 01:03"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/10-clausula-compromissoria",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/RESOLU%C3%87%C3%83O%20PGE%20N%C2%BA%204.212%20DE%2021%20DE%20MAIO%20DE%202018%20-%20Aprova%20minuta-padr%C3%A3o%20de%20Cl%C3%A1usula%20Compromisso%C3%B3ria.pdf",
+  "bloco": "Resolução PGE Nº 4.212 de 21 de maio de 2018 Download",
+  "arquivo": "pge_raw/169_RESOLUÇÃO PGE Nº 4.212 DE 21 DE MAIO DE 2018 - Aprova minuta-padrão de Cláusula Compromissoória.pdf",
+  "http": "200",
+  "sha256": "39bae36a08e40dfd54de20c4f4e265128ab51b0b7d21e2c20d65325cdee909b0",
+  "bytes": 531114,
+  "acesso": "2026-12-19 01:03"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/01-editais-modalidade-pregao",
+  "url": "https://pge.rj.gov.br/sites/default/files/2026-11/MP%20edital%20servicos%20com%20dedicacao%20exclusiva-out-2026.doc",
+  "bloco": "Pregão eletrônico - prestação de serviços com dedicação exclusiva de mão de obra Download",
+  "arquivo": "pge_raw/170_MP edital servicos com dedicacao exclusiva-out-2026.doc",
+  "http": "200",
+  "sha256": "e55f65a6b90d4378cc553abc4e571ddeffa412a63f89a0013e31695786181390",
+  "bytes": 360960,
+  "acesso": "2026-12-19 01:03"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/01-editais-modalidade-pregao",
+  "url": "https://pge.rj.gov.br/sites/default/files/2026-11/MP%20Vers%C3%B5es%20Anteriores%20-%20Resolu%C3%A7%C3%B5es%20Correspondentes.zip",
+  "bloco": "MP Versões Anteriores / Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/171_MP Versões Anteriores - Resoluções Correspondentes.zip",
+  "http": "200",
+  "sha256": "2156b0752875e99c56fa15e4eb13746b37b2340b7a82476e32f0470c4bd28ca4",
+  "bytes": 3028708,
+  "acesso": "2026-12-19 01:03"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/01-editais-modalidade-pregao",
+  "url": "https://pge.rj.gov.br/sites/default/files/2026-11/MP%20edital%20pregao%20serv%20sem%20dedicacao%20exclusiva-out-2026.doc",
+  "bloco": "Prestação de serviços sem dedicação exclusiva de mão de obra ou serviços comuns de engenharia Download",
+  "arquivo": "pge_raw/172_MP edital pregao serv sem dedicacao exclusiva-out-2026.doc",
+  "http": "200",
+  "sha256": "59557522e35d53085c88ac9a494a77e9f54b6c304d33aba1da3c1109d5a480f9",
+  "bytes": 357376,
+  "acesso": "2026-12-19 01:03"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/01-editais-modalidade-pregao",
+  "url": "https://pge.rj.gov.br/sites/default/files/2026-11/MP%20Vers%C3%B5es%20Anteriores%20-%20Resolu%C3%A7%C3%B5es%20Correspondentes_1.zip",
+  "bloco": "MP Versões Anteriores / Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/173_MP Versões Anteriores - Resoluções Correspondentes_1.zip",
+  "http": "200",
+  "sha256": "6318fc2cb2e46ad5b6724d85b2a42511fb8650c5bc10d03e6ad5fd81fc47488f",
+  "bytes": 3017908,
+  "acesso": "2026-12-19 01:04"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/01-editais-modalidade-pregao",
+  "url": "https://pge.rj.gov.br/sites/default/files/2026-11/MP%20edital%20pregao%20aquisicao%20-%20outubro%202026.doc",
+  "bloco": "Pregão eletrônico – aquisição e fornecimento contínuo de bens Download",
+  "arquivo": "pge_raw/174_MP edital pregao aquisicao - outubro 2026.doc",
+  "http": "200",
+  "sha256": "176a52f5da684be19d13cd0b510ae517bff21aa4542e8f15a08d086cfe04eb06",
+  "bytes": 352256,
+  "acesso": "2026-12-19 01:04"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/01-editais-modalidade-pregao",
+  "url": "https://pge.rj.gov.br/sites/default/files/2026-11/MP%20Vers%C3%B5es%20Anteriores%20-%20Resolu%C3%A7%C3%B5es%20Correspondentes_0.zip",
+  "bloco": "MP Versões Anteriores / Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/175_MP Versões Anteriores - Resoluções Correspondentes_0.zip",
+  "http": "200",
+  "sha256": "dd98bfcde9f3bf9b7f1920e52c9e15559e0cde2f6041e45794fa5e1e26e06653",
+  "bytes": 3029525,
+  "acesso": "2026-12-19 01:04"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/01-editais-modalidade-pregao",
+  "url": "https://pge.rj.gov.br/sites/default/files/2026-10/SEI_130168359_Resolucao%205360-2026.pdf",
+  "bloco": "Cláusulas-padrão - licitação internacional para aquisição de bens Download",
+  "arquivo": "pge_raw/176_SEI_130168359_Resolucao 5360-2026.pdf",
+  "http": "200",
+  "sha256": "789c4dcce8c0cc659a6eae5446328f2deee3918d7279f0bc2280401f1d5b4f49",
+  "bytes": 124162,
+  "acesso": "2026-12-19 01:04"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/01-editais-modalidade-pregao",
+  "url": "https://pge.rj.gov.br/sites/default/files/2026-05/Res.%20PGE%20n%C2%BA%205360%20de%2020.04.2026.pdf",
+  "bloco": "Cláusulas-padrão - licitação internacional para aquisição de bens Download Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/177_Res. PGE nº 5360 de 20.04.2026.pdf",
+  "http": "200",
+  "sha256": "6605af32bd3ea2843fab879731d13474f2bbae4e70a07f21ff22d60399054bd6",
+  "bytes": 500940,
+  "acesso": "2026-12-19 01:04"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/01-editais-modalidade-pregao",
+  "url": "https://pge.rj.gov.br/sites/default/files/2026-10/SEI_132950766_Resolucao.pdf",
+  "bloco": "Cláusulas-padrão - licitação internacional para prestação de serviços, sem dedicação exclusiva de mão de obra Download",
+  "arquivo": "pge_raw/178_SEI_132950766_Resolucao.pdf",
+  "http": "200",
+  "sha256": "809f01350fb66d439215f9110e8fa0be5012570b0ff05db4a43f080d7af738df",
+  "bytes": 131833,
+  "acesso": "2026-12-19 01:04"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/01-editais-modalidade-pregao",
+  "url": "https://pge.rj.gov.br/sites/default/files/2026-06/Res.%20PGE%20n%C2%BA%205397%20de%2028.05.2026.pdf",
+  "bloco": "Cláusulas-padrão - licitação internacional para prestação de serviços, sem dedicação exclusiva de mão de obra Download Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/179_Res. PGE nº 5397 de 28.05.2026.pdf",
+  "http": "200",
+  "sha256": "638c5d331d8d475c23152cd6728ad6a429ee44d5102e754955166f10b39b2d92",
+  "bytes": 377757,
+  "acesso": "2026-12-19 01:04"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/01-editais-modalidade-pregao",
+  "url": "https://pge.rj.gov.br/sites/default/files/2026-10/SEI_142861977_Resolucao.pdf",
+  "bloco": "Cláusulas-padrão - editais de licitação em estado de calamidade pública (Lei n° 14.981/24) Download",
+  "arquivo": "pge_raw/180_SEI_142861977_Resolucao.pdf",
+  "http": "200",
+  "sha256": "64ba45c65cd369fe017ad7feb19f8e8bb0c94722c8a6ab5185776f0e6a114d7f",
+  "bytes": 121275,
+  "acesso": "2026-12-19 01:04"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/01-editais-modalidade-pregao",
+  "url": "https://pge.rj.gov.br/sites/default/files/2026-10/Resolu%C3%A7%C3%A3o%20PGE%20n%C2%BA%205.466-2026%20de%2030-09-2026_1.pdf",
+  "bloco": "Cláusulas-padrão - editais de licitação em estado de calamidade pública (Lei n° 14.981/24) Download Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/181_Resolução PGE nº 5.466-2026 de 30-09-2026_1.pdf",
+  "http": "200",
+  "sha256": "2792d055d93c833f804fc72bf394a31dc371d5fd37a419ad314b79d9a1e5879c",
+  "bytes": 494752,
+  "acesso": "2026-12-19 01:04"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/02-editais-modalidade-concorrencia",
+  "url": "https://pge.rj.gov.br/sites/default/files/2026-11/MP%20edital%20concorrencia%20Obras%20e%20Servicos%20Engenharia-outubro-2026_0.docx",
+  "bloco": "Contratação de obras e prestação de serviços de engenharia Download",
+  "arquivo": "pge_raw/182_MP edital concorrencia Obras e Servicos Engenharia-outubro-2026_0.docx",
+  "http": "200",
+  "sha256": "feac736d4e6cd32755ba2cf80eef04289062d604e3b7185737acf2b1429d435a",
+  "bytes": 163091,
+  "acesso": "2026-12-19 01:04"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/02-editais-modalidade-concorrencia",
+  "url": "https://pge.rj.gov.br/sites/default/files/2026-11/MP%20Vers%C3%B5es%20Anteriores%20-%20Resolu%C3%A7%C3%B5es%20Correspondentes_1_2.zip",
+  "bloco": "MP Versões Anteriores / Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/183_MP Versões Anteriores - Resoluções Correspondentes_1_2.zip",
+  "http": "200",
+  "sha256": "f102a5aa680e15fbac137408d25b07c83bba8ea02a9f098e8ba282bc90f67cba",
+  "bytes": 2733659,
+  "acesso": "2026-12-19 01:04"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/02-editais-modalidade-concorrencia",
+  "url": "https://pge.rj.gov.br/sites/default/files/2026-11/MP%20edital%20concorr%C3%AAncia%20servi%20espec%20sem%20dedic%20exclusiva%20-%20out%202026_0.doc",
+  "bloco": "Prestação de serviços especiais sem dedicação exclusiva de mão de obra Download",
+  "arquivo": "pge_raw/184_MP edital concorrência servi espec sem dedic exclusiva - out 2026_0.doc",
+  "http": "200",
+  "sha256": "2161187b76c9682accda2b6324ca05060eff84f8b2f17e010efb7bebe4a1c42e",
+  "bytes": 353280,
+  "acesso": "2026-12-19 01:04"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/02-editais-modalidade-concorrencia",
+  "url": "https://pge.rj.gov.br/sites/default/files/2026-11/MP%20Vers%C3%B5es%20Anteriores%20-%20Resolu%C3%A7%C3%B5es%20Correspondentes_2.zip",
+  "bloco": "MP Versões Anteriores / Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/185_MP Versões Anteriores - Resoluções Correspondentes_2.zip",
+  "http": "200",
+  "sha256": "f782832f5ea0eef60d06806e7cf2b05c0b8b9a7d7b69152a87014a7be50dfbdc",
+  "bytes": 2440669,
+  "acesso": "2026-12-19 01:04"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/02-editais-modalidade-concorrencia",
+  "url": "https://pge.rj.gov.br/sites/default/files/2026-11/MP%20edital%20concorr%C3%AAncia%20serv%20espec%20com%20dedic%20exclusiva%20-%20outubro%202026_0.doc",
+  "bloco": "Prestação de serviços especiais com dedicação exclusiva de mão de obra Download",
+  "arquivo": "pge_raw/186_MP edital concorrência serv espec com dedic exclusiva - outubro 2026_0.doc",
+  "http": "200",
+  "sha256": "53b853b42d35ab6216ad6ba4aa3fe7cd6753323a0aca03e2a36ff51b4dc9244e",
+  "bytes": 362496,
+  "acesso": "2026-12-19 01:04"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/02-editais-modalidade-concorrencia",
+  "url": "https://pge.rj.gov.br/sites/default/files/2026-11/MP%20Vers%C3%B5es%20Anteriores%20Resolu%C3%A7%C3%B5es%20Correspondentes_4.zip",
+  "bloco": "MP Versões Anteriores / Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/187_MP Versões Anteriores Resoluções Correspondentes_4.zip",
+  "http": "200",
+  "sha256": "1f9f9f89462bc5d9b7098e7d63b7a62b156e318851291bf09d4bd380f1d922d7",
+  "bytes": 2463445,
+  "acesso": "2026-12-19 01:04"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/02-editais-modalidade-concorrencia",
+  "url": "https://pge.rj.gov.br/sites/default/files/2026-11/MP%20edital%20concorrencia%20bens%20especiais-outubro%202026%20%281%29.doc",
+  "bloco": "Aquisição e fornecimento contínuo de bens especiais Download",
+  "arquivo": "pge_raw/188_MP edital concorrencia bens especiais-outubro 2026 (1).doc",
+  "http": "200",
+  "sha256": "76d578dacd374f2a286fd523ca5d165fc78102216414c6b250752d1577744ed0",
+  "bytes": 363008,
+  "acesso": "2026-12-19 01:04"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/02-editais-modalidade-concorrencia",
+  "url": "https://pge.rj.gov.br/sites/default/files/2026-11/MP%20Vers%C3%B5es%20Anteriores%20%20Resolu%C3%A7%C3%B5es%20Correspondentes.zip",
+  "bloco": "MP Versões Anteriores / Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/189_MP Versões Anteriores  Resoluções Correspondentes.zip",
+  "http": "200",
+  "sha256": "c56915fdeae7a81d900225441211f84fa6fc363703e59c45c948db882a11abf8",
+  "bytes": 2361224,
+  "acesso": "2026-12-19 01:04"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/02-editais-modalidade-concorrencia",
+  "url": "https://pge.rj.gov.br/sites/default/files/2026-11/MP%20edital%20TP%20concorrencia%20bens%20servicos%20especiais%20-%20out-%202026.docx",
+  "bloco": "Técnica e preço para bens e serviços especiais Download",
+  "arquivo": "pge_raw/190_MP edital TP concorrencia bens servicos especiais - out- 2026.docx",
+  "http": "200",
+  "sha256": "a5032df2742b06913a02d9c4d06749af15d5c8eb34f04f9dc2e0040e6ad03c66",
+  "bytes": 160743,
+  "acesso": "2026-12-19 01:04"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/02-editais-modalidade-concorrencia",
+  "url": "https://pge.rj.gov.br/sites/default/files/2026-11/MP%20Vers%C3%B5es%20Anteriores%20Resolu%C3%A7%C3%B5es%20Correspondentes_2.zip",
+  "bloco": "MP Versões Anteriores / Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/191_MP Versões Anteriores Resoluções Correspondentes_2.zip",
+  "http": "200",
+  "sha256": "0b1a809986da63ede265c2ad3533d0f98095148c19234c8d609461bad069b1cd",
+  "bytes": 1891920,
+  "acesso": "2026-12-19 01:04"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/02-editais-modalidade-concorrencia",
+  "url": "https://pge.rj.gov.br/sites/default/files/2026-11/MP_edital%20TP%20conc%20obras%20e%20serv%20de%20engenharia%20-%20outubro_2026.docx",
+  "bloco": "Técnica e preço para obras e serviços especiais de engenharia Download",
+  "arquivo": "pge_raw/192_MP_edital TP conc obras e serv de engenharia - outubro_2026.docx",
+  "http": "200",
+  "sha256": "05e182273be7e99c562ee783cad517aab6ba61314a5b40807f752508663dd3b9",
+  "bytes": 182731,
+  "acesso": "2026-12-19 01:04"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/02-editais-modalidade-concorrencia",
+  "url": "https://pge.rj.gov.br/sites/default/files/2026-11/MP%20Vers%C3%B5es%20Anteriores%20Resolu%C3%A7%C3%B5es%20Correspondentes_0.zip",
+  "bloco": "MP Versões Anteriores / Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/193_MP Versões Anteriores Resoluções Correspondentes_0.zip",
+  "http": "200",
+  "sha256": "77f4771a4dfe4c5f2fa926a479b576047730ee74f2f10db77f5b2c4cbd24bfa9",
+  "bytes": 1222518,
+  "acesso": "2026-12-19 01:04"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/02-editais-modalidade-concorrencia",
+  "url": "https://pge.rj.gov.br/sites/default/files/2026-10/SEI_130168359_Resolucao%205360-2026_1.pdf",
+  "bloco": "Cláusulas-padrão - licitação internacional para aquisição de bens Download",
+  "arquivo": "pge_raw/194_SEI_130168359_Resolucao 5360-2026_1.pdf",
+  "http": "200",
+  "sha256": "445d011170597eb696a68f8481aa4273e5e7686fafa5232fc5ae59994a1e69f7",
+  "bytes": 119618,
+  "acesso": "2026-12-19 01:04"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/02-editais-modalidade-concorrencia",
+  "url": "https://pge.rj.gov.br/sites/default/files/2026-05/Res.%20PGE%20n%C2%BA%205360%20de%2020.04.2026_1.pdf",
+  "bloco": "Cláusulas-padrão - licitação internacional para aquisição de bens Download Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/195_Res. PGE nº 5360 de 20.04.2026_1.pdf",
+  "http": "200",
+  "sha256": "6605af32bd3ea2843fab879731d13474f2bbae4e70a07f21ff22d60399054bd6",
+  "bytes": 500940,
+  "acesso": "2026-12-19 01:04"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/02-editais-modalidade-concorrencia",
+  "url": "https://pge.rj.gov.br/sites/default/files/2026-10/SEI_132950766_Resolucao%205397-2026.pdf",
+  "bloco": "Cláusulas-padrão - licitação internacional para prestação de serviços, sem dedicação exclusiva de mão de obra Download",
+  "arquivo": "pge_raw/196_SEI_132950766_Resolucao 5397-2026.pdf",
+  "http": "200",
+  "sha256": "a3e4dc2cb9a248786c22d916fba9878db6029f56208d56aa3c80bdc6c4c5ad56",
+  "bytes": 128668,
+  "acesso": "2026-12-19 01:04"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/02-editais-modalidade-concorrencia",
+  "url": "https://pge.rj.gov.br/sites/default/files/2026-06/Res.%20PGE%20n%C2%BA%205397%20de%2028.05.2026_0%20%282%29.pdf",
+  "bloco": "Cláusulas-padrão - licitação internacional para prestação de serviços, sem dedicação exclusiva de mão de obra Download Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/197_Res. PGE nº 5397 de 28.05.2026_0 (2).pdf",
+  "http": "200",
+  "sha256": "638c5d331d8d475c23152cd6728ad6a429ee44d5102e754955166f10b39b2d92",
+  "bytes": 377757,
+  "acesso": "2026-12-19 01:04"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/02-editais-modalidade-concorrencia",
+  "url": "https://pge.rj.gov.br/sites/default/files/2026-10/SEI_142861977_Resolucao_1.pdf",
+  "bloco": "Cláusulas-padrão - editais de licitação em estado de calamidade pública (Lei n° 14.981/24) Download",
+  "arquivo": "pge_raw/198_SEI_142861977_Resolucao_1.pdf",
+  "http": "200",
+  "sha256": "09e0ee87e3cd5c7ec161543dff260476f1154425224af5b3c7cfccc8108c0faa",
+  "bytes": 121278,
+  "acesso": "2026-12-19 01:04"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/02-editais-modalidade-concorrencia",
+  "url": "https://pge.rj.gov.br/sites/default/files/2026-10/Resolu%C3%A7%C3%A3o%20PGE%20n%C2%BA%205.466-2026%20de%2030-09-2026_0.pdf",
+  "bloco": "Cláusulas-padrão - editais de licitação em estado de calamidade pública (Lei n° 14.981/24) Download Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/199_Resolução PGE nº 5.466-2026 de 30-09-2026_0.pdf",
+  "http": "200",
+  "sha256": "2792d055d93c833f804fc72bf394a31dc371d5fd37a419ad314b79d9a1e5879c",
+  "bytes": 494752,
+  "acesso": "2026-12-19 01:04"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/03-registros-de-precos-0",
+  "url": "https://pge.rj.gov.br/sites/default/files/2026-11/MP%20edital%20SRP%20aquisi%C3%A7%C3%A3o%20-%20outubro%202026.doc",
+  "bloco": "Pregão eletrônico para registro de preços de aquisição e de fornecimento contínuo de bens Download",
+  "arquivo": "pge_raw/200_MP edital SRP aquisição - outubro 2026.doc",
+  "http": "200",
+  "sha256": "1f9f5436224db3d7419a1bb9e14945c6cbbc201e5bab7e681bee29faf9bc7f35",
+  "bytes": 360960,
+  "acesso": "2026-12-19 01:04"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/03-registros-de-precos-0",
+  "url": "https://pge.rj.gov.br/sites/default/files/2026-11/MP%20Vers%C3%B5es%20Anteriores%20-%20Resolu%C3%A7%C3%B5es%20Correspondentes_3.zip",
+  "bloco": "MP Versões Anteriores / Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/201_MP Versões Anteriores - Resoluções Correspondentes_3.zip",
+  "http": "200",
+  "sha256": "b416f50586bfcdbf9b90e2b4e4a12982dcc71b585e078365d764edc98bfd2c21",
+  "bytes": 2862520,
+  "acesso": "2026-12-19 01:04"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/03-registros-de-precos-0",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/MP%20Ata%20de%20Registro%20de%20Precos%20-%20dez-2024_2.doc",
+  "bloco": "Ata de registro de preços Download MP Versões Anteriores / Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/202_MP Ata de Registro de Precos - dez-2024_2.doc",
+  "http": "200",
+  "sha256": "a1098a28a15deee1ae9abdb37d7c6b80b44142dda6330cbb5ab48eea3fb354b5",
+  "bytes": 134656,
+  "acesso": "2026-12-19 01:04"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/03-registros-de-precos-0",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/MP%20Vers%C3%B5es%20Anteriore%20-%20Resolu%C3%A7%C3%B5es%20Correspondentes_1.zip",
+  "bloco": "MP Versões Anteriores / Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/203_MP Versões Anteriore - Resoluções Correspondentes_1.zip",
+  "http": "200",
+  "sha256": "b4a75ab924e31eca63fc79111406a3ed53655323c4ccdbcebc3fb9b4ff57e35c",
+  "bytes": 1038418,
+  "acesso": "2026-12-19 01:04"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/03-registros-de-precos-0",
+  "url": "https://pge.rj.gov.br/sites/default/files/2026-11/MP%20edital%20SRP%20servicos%20com%20dedicacao%20exclusiva%20-%20outubro%202026.doc",
+  "bloco": "Pregão eletrônico para registro de preços de prestação de serviços com dedicação exclusiva de mão de obra Download",
+  "arquivo": "pge_raw/204_MP edital SRP servicos com dedicacao exclusiva - outubro 2026.doc",
+  "http": "200",
+  "sha256": "ba2c56c05a4b969d7915b5a5451ae2403b64073b6a6c942b30a54b33c4a04a4f",
+  "bytes": 374272,
+  "acesso": "2026-12-19 01:04"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/03-registros-de-precos-0",
+  "url": "https://pge.rj.gov.br/sites/default/files/2026-11/MP%20Vers%C3%B5es%20Anteriores%20-%20Resolu%C3%A7%C3%B5es%20Correspondentes_0_1.zip",
+  "bloco": "MP Versões Anteriores / Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/205_MP Versões Anteriores - Resoluções Correspondentes_0_1.zip",
+  "http": "200",
+  "sha256": "4318fc99854c8946ee95be2e08c61242c00af8d4870e57a324747666877e7758",
+  "bytes": 2964239,
+  "acesso": "2026-12-19 01:04"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/03-registros-de-precos-0",
+  "url": "https://pge.rj.gov.br/sites/default/files/2026-11/MP%20edital%20SRP%20servicos%20sem%20dedicacao%20exclusiva%20-%20outubro%202026.doc",
+  "bloco": "Pregão eletrônico para registro de preços de prestação de serviços sem dedicação exclusiva de mão de obra e serviços comuns de engenharia Download",
+  "arquivo": "pge_raw/206_MP edital SRP servicos sem dedicacao exclusiva - outubro 2026.doc",
+  "http": "200",
+  "sha256": "304e951ab04ada65c0d8553e5427e298e617cf9e943e3fa40c747355d4c7d6e3",
+  "bytes": 368640,
+  "acesso": "2026-12-19 01:04"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/03-registros-de-precos-0",
+  "url": "https://pge.rj.gov.br/sites/default/files/2026-11/MP%20Vers%C3%B5es%20Anteriores%20-%20Resolu%C3%A7%C3%B5es%20Correspondentes_1_1.zip",
+  "bloco": "MP Versões Anteriores / Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/207_MP Versões Anteriores - Resoluções Correspondentes_1_1.zip",
+  "http": "200",
+  "sha256": "38c3bec8b7e348e232d56d4b75fd3c9cbe7d7f3126aadd9becb4d534ca69ce21",
+  "bytes": 2954657,
+  "acesso": "2026-12-19 01:04"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/04-contratos",
+  "url": "https://pge.rj.gov.br/sites/default/files/2026-05/12%20-%20MP%20Contrato%20Aquisicao%20%28P01%29-abril-2026.doc",
+  "bloco": "Aquisição Download MP Versões Anteriores / Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/208_12 - MP Contrato Aquisicao (P01)-abril-2026.doc",
+  "http": "200",
+  "sha256": "1a19af6ee1f12f9db36c742cc2495b9a0c301d38c16359b76468c13c232878a7",
+  "bytes": 221696,
+  "acesso": "2026-12-19 01:04"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/04-contratos",
+  "url": "https://pge.rj.gov.br/sites/default/files/2026-05/MP%20Vers%C3%B5es%20Anteriores%20-%20Resolu%C3%A7%C3%B5es%20Correspondentes_9.zip",
+  "bloco": "MP Versões Anteriores / Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/209_MP Versões Anteriores - Resoluções Correspondentes_9.zip",
+  "http": "200",
+  "sha256": "c7f1b7cbab307c64070430f24bf8cfb579e4ba3bbda4b9d73e792517ad4154f3",
+  "bytes": 1391742,
+  "acesso": "2026-12-19 01:04"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/04-contratos",
+  "url": "https://pge.rj.gov.br/sites/default/files/2026-05/MP%20Contrato%20Servicos%20sem%20dedicacao%20exclusiva%20%28P02%29-abril-2026.doc",
+  "bloco": "Serviços sem dedicação exclusiva de mão de obra Download",
+  "arquivo": "pge_raw/210_MP Contrato Servicos sem dedicacao exclusiva (P02)-abril-2026.doc",
+  "http": "200",
+  "sha256": "d5bb971e4b0f8452c4c7294e2ff255247b0c20f70c1e13bbbf43309d87b3b4df",
+  "bytes": 223232,
+  "acesso": "2026-12-19 01:04"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/04-contratos",
+  "url": "https://pge.rj.gov.br/sites/default/files/2026-05/MP%20Vers%C3%B5es%20Anteriores%20-%20Resolu%C3%A7%C3%B5es%20Correspondentes_7.zip",
+  "bloco": "MP Versões Anteriores / Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/211_MP Versões Anteriores - Resoluções Correspondentes_7.zip",
+  "http": "200",
+  "sha256": "b04700515556b922ce5e41cc6c58ddd5651e7e12791e8deedf3d08df32d8491c",
+  "bytes": 10826287,
+  "acesso": "2026-12-19 01:04"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/04-contratos",
+  "url": "https://pge.rj.gov.br/sites/default/files/2026-05/MP%20Contrato%20Servicos%20com%20dedicacao%20exclusiva%20%28P03%29-abril-2026.doc",
+  "bloco": "Serviços com dedicação exclusiva de mão de obra Download",
+  "arquivo": "pge_raw/212_MP Contrato Servicos com dedicacao exclusiva (P03)-abril-2026.doc",
+  "http": "200",
+  "sha256": "fa636ee99b258db1d8faaea4691510f71336521148ee81f645766473959af215",
+  "bytes": 250880,
+  "acesso": "2026-12-19 01:04"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/04-contratos",
+  "url": "https://pge.rj.gov.br/sites/default/files/2026-05/MP%20Vers%C3%B5es%20Anteriores%20-%20Resolu%C3%A7%C3%B5es%20Correspondentes_0_3.zip",
+  "bloco": "MP Versões Anteriores / Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/213_MP Versões Anteriores - Resoluções Correspondentes_0_3.zip",
+  "http": "200",
+  "sha256": "262302fac9e911a7b762623b8c4628842afeaac55fc1ea2b736e2b429f8d184c",
+  "bytes": 1901807,
+  "acesso": "2026-12-19 01:04"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/04-contratos",
+  "url": "https://pge.rj.gov.br/sites/default/files/2026-05/MP%20Contrato%20de%20Obras-abril-2026%20%281%29.doc",
+  "bloco": "Obras e serviços de engenharia Download MP Versões Anteriores / Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/214_MP Contrato de Obras-abril-2026 (1).doc",
+  "http": "200",
+  "sha256": "8e048a2e92b57a3c61afa808091d7912e7e6fa00414233438aeec568c087b05a",
+  "bytes": 337408,
+  "acesso": "2026-12-19 01:04"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/04-contratos",
+  "url": "https://pge.rj.gov.br/sites/default/files/2026-05/MP%20Vers%C3%B5es%20Anteriores%20-%20Resolu%C3%A7%C3%B5es%20Correspondentes_1_2.zip",
+  "bloco": "MP Versões Anteriores / Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/215_MP Versões Anteriores - Resoluções Correspondentes_1_2.zip",
+  "http": "200",
+  "sha256": "9705148d3d736585a9314ba4bd61052d25c00a06468a9e9b9fdcf644ef71caf9",
+  "bytes": 1942747,
+  "acesso": "2026-12-19 01:04"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/04-contratos",
+  "url": "https://pge.rj.gov.br/sites/default/files/2025-12/MP%20contrato%20de%20patrocinio%20-%20dez-2025.doc",
+  "bloco": "Contrato de patrocínio Download Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/216_MP contrato de patrocinio - dez-2025.doc",
+  "http": "200",
+  "sha256": "3190410e08209106af320a8463204cda682ebacd99a58f860f82907e68c2cceb",
+  "bytes": 215040,
+  "acesso": "2026-12-19 01:04"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/04-contratos",
+  "url": "https://pge.rj.gov.br/sites/default/files/2025-12/Res.%20PGE%20n%C2%BA%205.288%20de%2015.12.2025.pdf",
+  "bloco": "Contrato de patrocínio Download Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/217_Res. PGE nº 5.288 de 15.12.2025.pdf",
+  "http": "200",
+  "sha256": "e1e53beea36072156ac7280aece3401564d207e8b8994f1937e4208226f27d7a",
+  "bytes": 497835,
+  "acesso": "2026-12-19 01:04"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/04-contratos",
+  "url": "https://pge.rj.gov.br/sites/default/files/2026-10/SEI_130168359_Resolucao%205360-2026_2.pdf",
+  "bloco": "Cláusulas-padrão - licitação internacional para aquisição de bens Download",
+  "arquivo": "pge_raw/218_SEI_130168359_Resolucao 5360-2026_2.pdf",
+  "http": "200",
+  "sha256": "445d011170597eb696a68f8481aa4273e5e7686fafa5232fc5ae59994a1e69f7",
+  "bytes": 119618,
+  "acesso": "2026-12-19 01:04"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/04-contratos",
+  "url": "https://pge.rj.gov.br/sites/default/files/2026-06/Res.%20PGE%20n%C2%BA%205360%20de%2020.04.2026.pdf",
+  "bloco": "Cláusulas-padrão - licitação internacional para aquisição de bens Download Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/219_Res. PGE nº 5360 de 20.04.2026.pdf",
+  "http": "200",
+  "sha256": "6605af32bd3ea2843fab879731d13474f2bbae4e70a07f21ff22d60399054bd6",
+  "bytes": 500940,
+  "acesso": "2026-12-19 01:04"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/04-contratos",
+  "url": "https://pge.rj.gov.br/sites/default/files/2026-10/SEI_132950766_Resolucao%205397-2026_1.pdf",
+  "bloco": "Cláusulas-padrão - licitação internacional para prestação de serviços, sem dedicação exclusiva de mão de obra Download",
+  "arquivo": "pge_raw/220_SEI_132950766_Resolucao 5397-2026_1.pdf",
+  "http": "200",
+  "sha256": "a3e4dc2cb9a248786c22d916fba9878db6029f56208d56aa3c80bdc6c4c5ad56",
+  "bytes": 128668,
+  "acesso": "2026-12-19 01:04"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/04-contratos",
+  "url": "https://pge.rj.gov.br/sites/default/files/2026-06/Res.%20PGE%20n%C2%BA%205397%20de%2028.05.2026_2.pdf",
+  "bloco": "Cláusulas-padrão - licitação internacional para prestação de serviços, sem dedicação exclusiva de mão de obra Download Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/221_Res. PGE nº 5397 de 28.05.2026_2.pdf",
+  "http": "200",
+  "sha256": "638c5d331d8d475c23152cd6728ad6a429ee44d5102e754955166f10b39b2d92",
+  "bytes": 377757,
+  "acesso": "2026-12-19 01:04"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/04-contratos",
+  "url": "https://pge.rj.gov.br/sites/default/files/2026-10/SEI_142858825_Resolucao.pdf",
+  "bloco": "Cláusulas-padrão - contratações em estado de calamidade pública (Lei n° 14.981/24) Download",
+  "arquivo": "pge_raw/222_SEI_142858825_Resolucao.pdf",
+  "http": "200",
+  "sha256": "776224e34f0dbeaa2cac0987f9b345405693f326402de6d2ac2e2a875606abf2",
+  "bytes": 113282,
+  "acesso": "2026-12-19 01:04"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/04-contratos",
+  "url": "https://pge.rj.gov.br/sites/default/files/2026-10/Resolu%C3%A7%C3%A3o%20PGE%20n%C2%BA%205.465-2026%20de%2030-09-2026.pdf",
+  "bloco": "Cláusulas-padrão - contratações em estado de calamidade pública (Lei n° 14.981/24) Download Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/223_Resolução PGE nº 5.465-2026 de 30-09-2026.pdf",
+  "http": "200",
+  "sha256": "55df8e6c4d7fc154bc882339911e1ae9ee7231e5a51bcf3a115a2eb10c3541e3",
+  "bytes": 371472,
+  "acesso": "2026-12-19 01:04"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/05-termos-aditivos",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/MP%20alt.%20contrat%20qualit.%20quant.%20acr%C3%A9scimo%20supress%C3%A3o%20-jun-2024.docx",
+  "bloco": "Alteração qualitativa e/ou quantitativa para acréscimo e/ou supressão Download",
+  "arquivo": "pge_raw/224_MP alt. contrat qualit. quant. acréscimo supressão -jun-2024.docx",
+  "http": "200",
+  "sha256": "a88ca7713a4c3b1756544d3b7215bfff8dc76246ad86e56876854dcdddaeb0ee",
+  "bytes": 29307,
+  "acesso": "2026-12-19 01:04"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/05-termos-aditivos",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/RES.%20PGE%20N%C2%BA%205095%20DE%2021.06.2024.pdf",
+  "bloco": "Alteração qualitativa e/ou quantitativa para acréscimo e/ou supressão Download Resoluções correspondentes Download",
+  "arquivo": "pge_raw/225_RES. PGE Nº 5095 DE 21.06.2024.pdf",
+  "http": "200",
+  "sha256": "bdf100133e7f0a604761ce2e14c422cb39f80bd922e7435b26d40cc130c9cdf4",
+  "bytes": 253922,
+  "acesso": "2026-12-19 01:04"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/05-termos-aditivos",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/MPALTC_1.DOC",
+  "bloco": "Alteração contratual qualitativa e/ou quantitativa para acréscimo e/ou supressão em contratos de obras, de serviços de engenharia e demais contratos por escopo Download",
+  "arquivo": "pge_raw/226_MPALTC_1.DOC",
+  "http": "200",
+  "sha256": "3adad4e7fdbd309c54fb23fe7c0007869c68994f2ad770d82f138052463d68f6",
+  "bytes": 29855,
+  "acesso": "2026-12-19 01:04"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/05-termos-aditivos",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/RES.%20PGE%20N%C2%BA%205095%20DE%2021.06.2024_1.pdf",
+  "bloco": "Alteração contratual qualitativa e/ou quantitativa para acréscimo e/ou supressão em contratos de obras, de serviços de engenharia e demais contratos por escopo Download Resoluções correspondentes Download",
+  "arquivo": "pge_raw/227_RES. PGE Nº 5095 DE 21.06.2024_1.pdf",
+  "http": "200",
+  "sha256": "bdf100133e7f0a604761ce2e14c422cb39f80bd922e7435b26d40cc130c9cdf4",
+  "bytes": 253922,
+  "acesso": "2026-12-19 01:04"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/05-termos-aditivos",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/MP%20Prorrog%20de%20Prazo%20de%20Contrato%20por%20Escopo%20-%20jun-2024.docx",
+  "bloco": "Prorrogação do prazo de vigência de contratos de obras, de serviços de engenharia e demais contratos por escopo Download",
+  "arquivo": "pge_raw/228_MP Prorrog de Prazo de Contrato por Escopo - jun-2024.docx",
+  "http": "200",
+  "sha256": "e50d3e9be0b79a647b76c48e3ac4af5df4870fe35815e6da0b21e8223789a92f",
+  "bytes": 29769,
+  "acesso": "2026-12-19 01:04"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/05-termos-aditivos",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/RES.%20PGE%20N%C2%BA%205096%20DE%2021.06.2024.pdf",
+  "bloco": "Prorrogação do prazo de vigência de contratos de obras, de serviços de engenharia e demais contratos por escopo Download Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/229_RES. PGE Nº 5096 DE 21.06.2024.pdf",
+  "http": "200",
+  "sha256": "ffe0255315a9c7b88a42cf3914834d1e05c3d2ee344628377c89d8bb160171ff",
+  "bytes": 369245,
+  "acesso": "2026-12-19 01:04"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/05-termos-aditivos",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/MP%20Prorrog%20Prazo%20Fornec%20Serv%20Contin%20-%20jun-2024.docx",
+  "bloco": "Prorrogação do prazo de vigência de contratos de fornecimento ou prestação de serviços contínuos Download",
+  "arquivo": "pge_raw/230_MP Prorrog Prazo Fornec Serv Contin - jun-2024.docx",
+  "http": "200",
+  "sha256": "a3b00f699f4ce165a21ae4831f3316a5b2b1ddb14006192981743c4f5230ae65",
+  "bytes": 31214,
+  "acesso": "2026-12-19 01:04"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/05-termos-aditivos",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/RES.%20PGE%20N%C2%BA%205096%20DE%2021.06.2024_1.pdf",
+  "bloco": "Prorrogação do prazo de vigência de contratos de fornecimento ou prestação de serviços contínuos Download Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/231_RES. PGE Nº 5096 DE 21.06.2024_1.pdf",
+  "http": "200",
+  "sha256": "ffe0255315a9c7b88a42cf3914834d1e05c3d2ee344628377c89d8bb160171ff",
+  "bytes": 369245,
+  "acesso": "2026-12-19 01:04"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/05-termos-aditivos",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/MP%20Prorrog%20Prazo%20Serv%20Dedic%20Exclus%20Mao%20de%20Obra%20Repactuacao%20-%20jun-2024.docx",
+  "bloco": "Prorrogação do prazo de vigência de contratos de prestação de serviços contínuos com dedicação exclusiva ou predominância de mão de obra com repactuação Download",
+  "arquivo": "pge_raw/232_MP Prorrog Prazo Serv Dedic Exclus Mao de Obra Repactuacao - jun-2024.docx",
+  "http": "200",
+  "sha256": "1050f6a79e282c00fb9605b316a2f5314efab9166b355952c5ebd68c71f91819",
+  "bytes": 30112,
+  "acesso": "2026-12-19 01:04"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/05-termos-aditivos",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/RES.%20PGE%20N%C2%BA%205096%20DE%2021.06.2024_2.pdf",
+  "bloco": "Prorrogação do prazo de vigência de contratos de prestação de serviços contínuos com dedicação exclusiva ou predominância de mão de obra com repactuação Download Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/233_RES. PGE Nº 5096 DE 21.06.2024_2.pdf",
+  "http": "200",
+  "sha256": "ffe0255315a9c7b88a42cf3914834d1e05c3d2ee344628377c89d8bb160171ff",
+  "bytes": 369245,
+  "acesso": "2026-12-19 01:04"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/05-termos-aditivos",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/MP%20Prorrog%20Prazo%20Serv%20Contin%20Fornecim%20Reajuste%20s%20dedic%20exclus%20m%C3%A3o%20obra%20-%20jun-2024.docx",
+  "bloco": "Prorrogação do prazo de vigência de contratos de fornecimento ou prestação de serviços contínuos com reajuste (sem dedicação exclusiva de mão de obra) Download",
+  "arquivo": "pge_raw/234_MP Prorrog Prazo Serv Contin Fornecim Reajuste s dedic exclus mão obra - jun-2024.docx",
+  "http": "200",
+  "sha256": "8e38f81e616a10e5eedd76e6611bfc4349c7c8c79f32454aa0f4b114a71ba5dd",
+  "bytes": 28504,
+  "acesso": "2026-12-19 01:05"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/05-termos-aditivos",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/RES.%20PGE%20N%C2%BA%205096%20DE%2021.06.2024_3.pdf",
+  "bloco": "Prorrogação do prazo de vigência de contratos de fornecimento ou prestação de serviços contínuos com reajuste (sem dedicação exclusiva de mão de obra) Download Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/235_RES. PGE Nº 5096 DE 21.06.2024_3.pdf",
+  "http": "200",
+  "sha256": "ffe0255315a9c7b88a42cf3914834d1e05c3d2ee344628377c89d8bb160171ff",
+  "bytes": 369245,
+  "acesso": "2026-12-19 01:05"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/05-termos-aditivos",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/MP%20Prorrog%20Prazo%20Serv%20Fornec%20com%20Renuncia%20Reajuste%20-%20jun-2024.docx.docx",
+  "bloco": "Prorrogação do prazo de vigência de contratos de fornecimento ou prestação de serviços contínuos com renúncia a reajuste Download",
+  "arquivo": "pge_raw/236_MP Prorrog Prazo Serv Fornec com Renuncia Reajuste - jun-2024.docx.docx",
+  "http": "200",
+  "sha256": "667510c6ca026415a3cc5e899442fa0f63cda843993d780c3e4be4fddf74ae2c",
+  "bytes": 26538,
+  "acesso": "2026-12-19 01:05"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/05-termos-aditivos",
+  "url": "https://pge.rj.gov.br/sites/default/files/2024-12/RES.%20PGE%20N%C2%BA%205096%20DE%2021.06.2024_4.pdf",
+  "bloco": "Prorrogação do prazo de vigência de contratos de fornecimento ou prestação de serviços contínuos com renúncia a reajuste Download Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/237_RES. PGE Nº 5096 DE 21.06.2024_4.pdf",
+  "http": "200",
+  "sha256": "ffe0255315a9c7b88a42cf3914834d1e05c3d2ee344628377c89d8bb160171ff",
+  "bytes": 369245,
+  "acesso": "2026-12-19 01:05"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/06-edital-de-credenciamento-de-bens-e-servicos",
+  "url": "https://pge.rj.gov.br/sites/default/files/2026-11/MP%20edital%20credenciamento%20-%20outubro%202026.doc",
+  "bloco": "Edital de credenciamento de bens e serviços Download",
+  "arquivo": "pge_raw/238_MP edital credenciamento - outubro 2026.doc",
+  "http": "200",
+  "sha256": "e819ae8df371f89392f89fc3cb41990ed79512ef56d92eb298127095520a4ebe",
+  "bytes": 261632,
+  "acesso": "2026-12-19 01:05"
+ },
+ {
+  "pagina": "https://pge.rj.gov.br/06-edital-de-credenciamento-de-bens-e-servicos",
+  "url": "https://pge.rj.gov.br/sites/default/files/2026-11/MP%20Vers%C3%B5es%20Anteriores%20Resolu%C3%A7%C3%B5es%20Correspondentes.zip",
+  "bloco": "MP Versões Anteriores / Resoluções Correspondentes Download",
+  "arquivo": "pge_raw/239_MP Versões Anteriores Resoluções Correspondentes.zip",
+  "http": "200",
+  "sha256": "62df6e5b6d9513c1e09fa9aa7984922b6a8a994bdbc7cf8f3eccee9564f8dd32",
+  "bytes": 681818,
+  "acesso": "2026-12-19 01:05"
+ }
+]

@@ -54,10 +54,11 @@ st = subprocess.run(["git", "-C", REPO, "status", "--porcelain", "-uall"], captu
 BASE = "5f5e54f"  # main antes da Etapa 2 (merge do PR 2)
 added = subprocess.run(["git", "-C", REPO, "diff", "--name-only", "--diff-filter=A", BASE, "HEAD"], capture_output=True, text=True).stdout.splitlines()
 new = sorted(set(l[3:] for l in st if l.startswith("??")) | set(added))
-mod = sorted(set(l[3:] for l in st if not l.startswith("??")) | set(subprocess.run(["git", "-C", REPO, "diff", "--name-only", "--diff-filter=MDR", BASE], capture_output=True, text=True).stdout.splitlines()))
+_base_files = set(subprocess.run(["git", "-C", REPO, "ls-tree", "-r", "--name-only", BASE], capture_output=True, text=True).stdout.splitlines())
+mod = sorted((set(l[3:] for l in st if not l.startswith("??")) & _base_files) | set(subprocess.run(["git", "-C", REPO, "diff", "--name-only", "--diff-filter=MDR", BASE], capture_output=True, text=True).stdout.splitlines()))
 def h(p):
     return hashlib.sha256(open(f"{REPO}/{p}", "rb").read()).hexdigest()
-pdfs = [p for p in new if p.endswith(".pdf")]
+pdfs = [p for p in new if p.lower().endswith((".pdf", ".doc", ".docx"))]
 with open(f"{OUT}/MANIFESTO_SHA256_Etapa2.txt", "w") as f:
     for p in pdfs:
         f.write(f"{h(p)}  {p}\n")
@@ -76,7 +77,7 @@ for r in rows:
         missing.append(p); continue
     if os.path.getsize(fp) == 0:
         empty.append(p)
-    if open(fp, "rb").read(5) != b"%PDF-":
+    if fp.lower().endswith(".pdf") and open(fp, "rb").read(5) != b"%PDF-":
         notpdf.append(p)
     if r["Hash SHA-256"] and r["Hash SHA-256"] != h(p):
         hashbad.append(p)

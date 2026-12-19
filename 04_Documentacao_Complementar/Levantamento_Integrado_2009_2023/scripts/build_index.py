@@ -446,6 +446,79 @@ for o in sel:
            "Área do acervo": "Execução orçamentária e financeira" if o["area"] == "execucao" else "Licitações e contratos",
            "Observações": f"PDF documental gerado a partir da página HTML oficial (não é PDF original publicado). SHA-256 do HTML capturado: {x['sha256']}."})
 
+# ---------------------------------------------------------------- 4A. PGE-RJ: resoluções de minutas-padrão e minutas-padrão (Lote 3)
+PGE = json.load(open(f"{W}/pge_selecao.json"))
+L3 = "/home/user/dl/l3"
+ja_res = {r["Número"].replace(".", "") for r in rows if r["Espécie normativa"] == "Resolução PGE"}
+def eixo_pge(t):
+    t = t.upper()
+    a = bool(re.search(r"EDITA|LICITA|PREG|CONCORR|CONVITE|TOMADA DE PRE|REGISTRO DE PRE|HABILITA|PROPOSTA|CREDENCIA|DECLARA", t))
+    b = bool(re.search(r"CONTRAT|ADITIV|SAN[ÇC]|REAJUST|REPACTUA|GARANTIA|DISTRATO|SUPRESS|ACR[ÉE]SCIMO|PRORROGA|ACEITA", t))
+    return "A;B" if a and b else ("B" if b else "A")
+for x in PGE["incluidos"]:
+    src = f"{L3}/{x['arquivo']}"
+    if x["tipo"] == "Resolução PGE":
+        n = x["num"]
+        if n in ja_res:
+            excl.append({"Esfera": "Estadual (RJ)", "Ato": f"Resolução PGE nº {n} (cópia do portal da PGE-RJ)", "Ano": x["ano"], "Fonte": x["url"],
+                         "Justificativa da exclusão": "Norma já incluída a partir do DOERJ; cópia do portal não duplicada", "Data de acesso": x["acesso"]})
+            continue
+        em = re.split(r"\b(?:O|A)\s+PROCURADORA?[\s-]GERAL|\bO PROCURADOR|CONSIDERANDO", x.get("ementa") or "")[0].strip(" .-")[:600]
+        if not em:
+            em = "[ementa não extraída automaticamente; ver documento]"
+        eix = eixo_pge(em + " " + x["arquivo"])
+        dest_dir = f"{REPO}/{LIC}/04_Resolucoes/PGE_Minutas_Padrao"
+        os.makedirs(dest_dir, exist_ok=True)
+        dest = f"{dest_dir}/Resolucao_PGE_RJ_{n}_{x['ano']}_PortalPGE.pdf"
+        if not os.path.exists(dest):
+            shutil.copy2(src, dest)
+        did = f"RJ-RES-PGE-{n}-{x['ano']}"
+        add(**{"ID da norma": did, "ID do documento": did + "-PGE", "Título": f"Resolução PGE nº {int(n):,}".replace(",", ".") + f", de {x['data']}",
+               "Esfera": "Estadual (RJ)", "Espécie normativa": "Resolução PGE", "Número": f"{int(n):,}".replace(",", "."), "Ano": x["ano"],
+               "Data de assinatura": x["data"] if x.get("fonte_data") == "texto" else "", "Data de publicação": "Não conferida",
+               "Órgão emissor": "Procuradoria Geral do Estado do Rio de Janeiro (PGE-RJ)", "Ementa": em,
+               "Eixo temático (A-E)": "; ".join(EIXO_NOME[e] for e in eix.split(";")), "Etapas do ciclo": "; ".join(ETAPAS[e] for e in eix.split(";")),
+               "Âmbito de aplicação": "Minutas-padrão de editais e contratos da Administração Pública estadual (abrangência conforme o texto)",
+               "Natureza do documento": "Ato administrativo normativo",
+               "Situação no período 2009-2023": ("Anterior a 2009; aplicabilidade no período não confirmada (consta entre as resoluções correspondentes às minutas-padrão vigentes)" if x["ano"] < "2009"
+                                                 else "Revogação expressa não verificada nesta etapa"),
+               "Tipo de versão": "Arquivo disponibilizado no portal da PGE-RJ", "Fonte oficial": "Portal da Procuradoria Geral do Estado do Rio de Janeiro (pge.rj.gov.br), página de minutas-padrão",
+               "Link oficial": x["url"], "Data de acesso": x["acesso"], "Caminho no repositório": rel(dest), "Link no GitHub": gh(dest), "Anexos": "Não conferidos",
+               "Status de validação": "Parcialmente validado - PDF do portal oficial da PGE-RJ; publicação no DOERJ não conferida",
+               "Hash SHA-256": sha(dest), "Origem no levantamento": "Novo nesta etapa", "Área do acervo": "Licitações e contratos",
+               "Observações": (f"Lote 3 (portal da PGE-RJ). Página: {x['pagina']}. " + ("Arquivo extraído de pacote .zip do portal (\"Resoluções Correspondentes\"). " if "pge_unz" in x["arquivo"] else "")
+                               + (f"O portal tem {x['copias_portal']} cópias deste ato ({x['hashes_distintos']} conteúdos distintos); guardada uma cópia. " if x["copias_portal"] > 1 else "")
+                               + ("Número e data obtidos do nome do arquivo (cabeçalho não legível na extração de texto). " if x.get("fonte_data") != "texto" else ""))})
+    else:
+        base = re.sub(r"^\d{3}_", "", x["arquivo"].split("/")[-1])
+        ext = base.rsplit(".", 1)[-1].lower()
+        slug = re.sub(r"[^A-Za-z0-9]+", "_", __import__("unicodedata").normalize("NFKD", base.rsplit(".", 1)[0]).encode("ascii", "ignore").decode()).strip("_")[:70]
+        dest_dir = f"{REPO}/{LIC}/06_Outros_Normativos/Minutas_Padrao_PGE_Lei_8666"
+        os.makedirs(dest_dir, exist_ok=True)
+        dest = f"{dest_dir}/MinutaPadrao_PGE_RJ_{slug}.{ext}"
+        if not os.path.exists(dest):
+            shutil.copy2(src, dest)
+        eix = eixo_pge(base + " " + x.get("bloco", ""))
+        titulo = (x.get("bloco") or base).replace(" Download", "").replace(" Resoluções Correspondentes", "").strip()[:200]
+        did = "RJ-MP-PGE-" + hashlib.sha1(base.encode()).hexdigest()[:8].upper()
+        add(**{"ID da norma": did, "ID do documento": did, "Título": f"Minuta-padrão PGE-RJ: {titulo}", "Esfera": "Estadual (RJ)",
+               "Espécie normativa": "Minuta-padrão (PGE-RJ)", "Número": "", "Ano": str(x.get("ano") or ""),
+               "Data de assinatura": "", "Data de publicação": (f"{x['mes']:02d}/{x['ano']} (mês/ano da versão, conforme nome do arquivo)" if x.get("ano") else "Não confirmada"),
+               "Órgão emissor": "Procuradoria Geral do Estado do Rio de Janeiro (PGE-RJ)", "Ementa": f"Modelo padronizado: {titulo}",
+               "Eixo temático (A-E)": "; ".join(EIXO_NOME[e] for e in eix.split(";")), "Etapas do ciclo": "; ".join(ETAPAS[e] for e in eix.split(";")),
+               "Âmbito de aplicação": "Licitações e contratos regidos pela Lei 8.666/1993 na Administração Pública estadual (conforme resoluções PGE correspondentes)",
+               "Natureza do documento": "Documento de orientação (minuta-padrão)",
+               "Situação no período 2009-2023": "Versão disponível no portal na data de acesso; período exato de uso não confirmado",
+               "Tipo de versão": "Versão do modelo disponibilizada no portal da PGE-RJ (arquivo editável original)",
+               "Fonte oficial": "Portal da Procuradoria Geral do Estado do Rio de Janeiro (pge.rj.gov.br), Minutas-Padrão Lei 8.666/93",
+               "Link oficial": x["url"], "Data de acesso": x["acesso"], "Caminho no repositório": rel(dest), "Link no GitHub": gh(dest), "Anexos": "Não se aplica",
+               "Status de validação": "Parcialmente validado - arquivo original do portal oficial da PGE-RJ; data de aprovação da versão não conferida",
+               "Hash SHA-256": sha(dest), "Origem no levantamento": "Novo nesta etapa", "Área do acervo": "Licitações e contratos",
+               "Observações": f"Lote 3 (portal da PGE-RJ). Nome original do arquivo: {base}. Formato original preservado ({ext}). " + (x.get("obs_data") or "")})
+for x in PGE["excluidos"]:
+    excl.append({"Esfera": "Estadual (RJ)", "Ato": (x.get("tipo", "") + " " + (x.get("num") or "") + " " + x["arquivo"].split("/")[-1]).strip()[:200], "Ano": str(x.get("ano") or ""),
+                 "Fonte": x.get("url") or "Portal da PGE-RJ (minutas-padrão)", "Justificativa da exclusão": x["justificativa"], "Data de acesso": x.get("acesso", "")})
+
 # ---------------------------------------------------------------- 5. Não localizados (identificados) e reavaliação
 NL = [("Lei estadual nº 287, de 04/12/1979 (Código de Administração Financeira e Contabilidade Pública do RJ)", "Norma identificada mas documento integral não localizado",
        "Anterior à Parte I digital do DOERJ (portal IOERJ: desde 03/03/2008); base de legislação da ALERJ indisponível (HTTP 503); o REDELOG remete a reprodução não oficial."),
