@@ -105,12 +105,12 @@ Critério: vigência ou aplicabilidade entre 01/01/2009 e 31/12/2023, cobrindo t
 
 Situação ao fim da pesquisa (19/12/2026):
 
-- 738 documentos indexados (721 normas ou documentos distintos): 244 federais e 494 estaduais;
-- 101 documentos reaproveitados das etapas anteriores, 597 novos e 40 reincorporados (das 433 exclusões anteriores, 47 foram reincorporadas);
-- formatos: 689 PDF, 28 DOC e 21 DOCX (minutas-padrão da PGE-RJ no formato original). Os atos federais são cópias em PDF de páginas HTML oficiais (sufixo `CopiaHTML`); os estaduais são recortes das edições oficiais do DOERJ ou arquivos do portal da PGE-RJ;
+- 745 documentos indexados (728 normas ou documentos distintos): 244 federais e 501 estaduais;
+- 101 documentos reaproveitados das etapas anteriores, 604 novos e 40 reincorporados (das 433 exclusões anteriores, 47 foram reincorporadas);
+- formatos: 696 PDF, 28 DOC e 21 DOCX (minutas-padrão da PGE-RJ no formato original). Os atos federais são cópias em PDF de páginas HTML oficiais (sufixo `CopiaHTML`); os estaduais são recortes das edições oficiais do DOERJ, arquivos do portal da PGE-RJ ou, para 7 leis, cópias em PDF das páginas HTML da base de legislação da ALERJ;
 - varredura temática do DOERJ concluída (48 expressões, 2009–2023): 19.689 matérias triadas, com decisão registrada em `Triagem_Lote2_DOERJ.csv` (157 incluídas);
-- 19 normas ou anexos identificados e não localizados; 382 atos examinados e excluídos com justificativa, além das matérias descartadas na triagem;
-- fontes inacessíveis neste ambiente (SEFAZ-RJ, TCE-RJ, ALERJ, DOU, SISGED da CGE-RJ, Manual SIAFI) estão listadas como pendências no relatório. O levantamento **não é exaustivo**; a cobertura alcançada está no [relatório da Etapa 2](04_Documentacao_Complementar/Levantamento_Integrado_2009_2023/Relatorio_Etapa2.md).
+- 17 normas ou anexos identificados e não localizados; 382 atos examinados e excluídos com justificativa, além das matérias descartadas na triagem;
+- fontes inacessíveis neste ambiente (SEFAZ-RJ, TCE-RJ, DOU, SISGED da CGE-RJ, Manual SIAFI) estão listadas como pendências no relatório; a base de leis da ALERJ respondeu de forma instável e foi consultada parcialmente (7 leis incorporadas em cópia derivada do HTML). O levantamento **não é exaustivo**; a cobertura alcançada está no [relatório da Etapa 2](04_Documentacao_Complementar/Levantamento_Integrado_2009_2023/Relatorio_Etapa2.md).
 
 ## Categorias que aguardam alimentação
 

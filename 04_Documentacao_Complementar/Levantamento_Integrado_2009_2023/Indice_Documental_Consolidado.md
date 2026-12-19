@@ -2,8 +2,8 @@
 
 Gerado em 19/12/2026 a partir de `Indice_Documental_Consolidado.csv` (mesmo conteúdo da planilha `.xlsx`). Esta versão em Markdown traz os quadros-resumo e uma lista de consulta rápida; os campos completos (vigência, alterações, fonte, hash etc.) estão no CSV e no XLSX.
 
-- Documentos (arquivos) indexados: **738**
-- Normas distintas: **721**
+- Documentos (arquivos) indexados: **745**
+- Normas distintas: **728**
 
 ## Quadros-resumo
 
@@ -11,15 +11,15 @@ Gerado em 19/12/2026 a partir de `Indice_Documental_Consolidado.csv` (mesmo cont
 
 | Categoria | Documentos |
 |---|---:|
-| Estadual (RJ) | 494 |
+| Estadual (RJ) | 501 |
 | Federal | 244 |
 
 ### Por área do acervo
 
 | Categoria | Documentos |
 |---|---:|
-| Licitações e contratos | 554 |
-| Execução orçamentária e financeira | 184 |
+| Licitações e contratos | 557 |
+| Execução orçamentária e financeira | 188 |
 
 ### Por espécie normativa
 
@@ -31,7 +31,7 @@ Gerado em 19/12/2026 a partir de `Indice_Documental_Consolidado.csv` (mesmo cont
 | Resolução SEFAZ | 54 |
 | Portaria | 53 |
 | Minuta-padrão (PGE-RJ) | 49 |
-| Lei | 37 |
+| Lei | 44 |
 | Enunciado PGE | 26 |
 | Resolução SEPLAG | 23 |
 | Resolução Conjunta SEFAZ/SEPLAG | 14 |
@@ -59,7 +59,7 @@ Gerado em 19/12/2026 a partir de `Indice_Documental_Consolidado.csv` (mesmo cont
 | Norma jurídica (decreto) | 130 |
 | Norma jurídica (decreto regulamentar) | 96 |
 | Documento de orientação (minuta-padrão) | 49 |
-| Norma jurídica (lei) | 38 |
+| Norma jurídica (lei) | 45 |
 | Documento de orientação (enunciado ou orientação administrativa da PGE-RJ) | 36 |
 | Norma jurídica (lei complementar) | 5 |
 | Norma jurídica (medida provisória) | 3 |
@@ -69,17 +69,17 @@ Gerado em 19/12/2026 a partir de `Indice_Documental_Consolidado.csv` (mesmo cont
 
 | Categoria | Documentos |
 |---|---:|
-| A - Planejamento, licitações e contratações | 412 |
-| C - Execução orçamentária e financeira | 186 |
+| A - Planejamento, licitações e contratações | 415 |
+| C - Execução orçamentária e financeira | 190 |
 | B - Formalização e execução contratual | 165 |
-| E - Governança, controle e responsabilização | 57 |
-| D - Sistemas | 53 |
+| E - Governança, controle e responsabilização | 63 |
+| D - Sistemas | 54 |
 
 ### Por origem no levantamento
 
 | Categoria | Documentos |
 |---|---:|
-| Novo nesta etapa | 597 |
+| Novo nesta etapa | 604 |
 | Etapa anterior (reaproveitado) | 101 |
 | Reincorporado da lista de excluídas da etapa anterior | 40 |
 
@@ -87,7 +87,7 @@ Gerado em 19/12/2026 a partir de `Indice_Documental_Consolidado.csv` (mesmo cont
 
 | Categoria | Documentos |
 |---|---:|
-| Parcialmente validado | 500 |
+| Parcialmente validado | 507 |
 | Integralmente validado | 138 |
 | Validado em fonte oficial | 94 |
 | Reaproveitado da etapa anterior | 5 |
@@ -105,6 +105,7 @@ Gerado em 19/12/2026 a partir de `Indice_Documental_Consolidado.csv` (mesmo cont
 | Página oficial do Planalto | 12 |
 | Nova redação publicada no DOERJ | 10 |
 | Texto atualizado pelo portal | 8 |
+| Texto da base de legislação da ALERJ (pode conter redação atualizada; não é a publicação original) | 7 |
 | Arquivo preexistente no repositório (origem não documentada nesta etapa) | 5 |
 | Retificação | 5 |
 | Republicação | 4 |
@@ -119,11 +120,11 @@ Gerado em 19/12/2026 a partir de `Indice_Documental_Consolidado.csv` (mesmo cont
 | 2020 | 76 |
 | 2023 | 58 |
 | 2019 | 55 |
-| 2018 | 48 |
+| 2018 | 49 |
+| 2011 | 46 |
+| 2017 | 46 |
 | 2016 | 45 |
-| 2017 | 45 |
 | 2022 | 45 |
-| 2011 | 44 |
 | 2013 | 42 |
 | 2009 | 41 |
 | 2010 | 39 |
@@ -136,27 +137,28 @@ Gerado em 19/12/2026 a partir de `Indice_Documental_Consolidado.csv` (mesmo cont
 | 2001 | 6 |
 | 2000 | 5 |
 | 2002 | 5 |
+| 2007 | 4 |
 | 1992 | 3 |
 | 1998 | 3 |
 | 2006 | 3 |
-| 2007 | 3 |
 | (vazio) | 2 |
 | 1964 | 2 |
 | 1993 | 2 |
 | 1997 | 2 |
+| 2003 | 2 |
 | 1967 | 1 |
+| 1979 | 1 |
 | 1986 | 1 |
 | 1994 | 1 |
 | 1995 | 1 |
 | 1996 | 1 |
 | 1999 | 1 |
-| 2003 | 1 |
 
 ## Lista de documentos
 
 Os links levam ao arquivo dentro do repositório (caminho relativo a partir desta pasta).
 
-### Execução orçamentária e financeira — Estadual (RJ) (151)
+### Execução orçamentária e financeira — Estadual (RJ) (155)
 
 | Norma | Ementa (resumida) | Eixo | Status | Arquivo |
 |---|---|---|---|---|
@@ -241,6 +243,10 @@ Os links levam ao arquivo dentro do repositório (caminho relativo a partir dest
 | Decreto nº 48.773, de 26/10/2023 | DISPÕE SOBRE A REVERSÃO DO SUPERÁVIT DOS FUNDOS, AUTARQUIAS E FUNDAÇÕES DO PODER EXECUTIVO PARA A CONTA ÚNICA DO ESTADO, NOS TERMOS DA EC N° 95/23 E ALTERA O DECRETO Nº 48.359, DE 07 FEVEREIRO DE 2023, QUE ESTABELECE NOR… | C | Integralmente validado | [Decreto_RJ_48773_2023_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/02_Decretos/2023/Decreto_RJ_48773_2023_Original.pdf) |
 | Decreto nº 48.793, de 13/11/2023 | DISPÕE SOBRE O ENCERRAMENTO DO EXERCÍCIO FINANCEIRO DE 2023 E DÁ OUTRAS PROVIDÊNCIAS. | C | Integralmente validado | [Decreto_RJ_48793_2023_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/02_Decretos/2023/Decreto_RJ_48793_2023_Original.pdf) |
 | Decreto nº 48.866, de 26/12/2023 | DISPÕE SOBRE A EXECUÇÃO ANTECIPADA DO ORÇAMENTO ANUAL DO PODER EXECUTIVO PARA O EXERCÍCIO DE 2024 E DÁ OUTRAS PROVIDÊNCIAS. | C | Integralmente validado | [Decreto_RJ_48866_2023_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/02_Decretos/2023/Decreto_RJ_48866_2023_Original.pdf) |
+| Lei nº 287, de 04/12/1979 | APROVA O CÓDIGO DE ADMINISTRAÇÃO FINANCEIRA E CONTABILIDADE PÚBLICA DO ESTADO DO RIO DE JANEIRO E DÁ OUTRAS PROVIDÊNCIAS. | C; E | Parcialmente validado | [Lei_RJ_287_1979_CopiaHTML.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/01_Leis/Lei_RJ_287_1979_CopiaHTML.pdf) |
+| Lei nº 5.006, de 27/03/2007 | DISPÕE SOBRE A IMPOSIÇÃO DA TRANSPARÊNCIA NA EXECUÇÃO ORÇAMENTÁRIA DO ESTADO DO RIO DE JANEIRO, E DÁ OUTRAS PROVIDÊNCIAS. | C; E | Parcialmente validado | [Lei_RJ_5006_2007_CopiaHTML.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/01_Leis/Lei_RJ_5006_2007_CopiaHTML.pdf) |
+| Lei nº 6.072, de 03/11/2011 | ALTERA A LEI Nº 287, DE 04 DE DEZEMBRO DE 1979, QUE APROVA O CÓDIGO DE ADMINISTRAÇÃO FINANCEIRA E CONTABILIDADE PÚBLICA DO ESTADO DO RIO DE JANEIRO, MODIFICANDO OS ARTIGOS 166, 168 E 169, §1º, REVOGANDO O §2º DO ART. 169… | C | Parcialmente validado | [Lei_RJ_6072_2011_CopiaHTML.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/01_Leis/Lei_RJ_6072_2011_CopiaHTML.pdf) |
+| Lei nº 7.719, de 09/10/2017 | DISPÕE SOBRE A TRANSPARÊNCIA NA EXECUÇÃO ORÇAMENTÁRIA DO ESTADO DO RIO DE JANEIRO. | C; D; E | Parcialmente validado | [Lei_RJ_7719_2017_CopiaHTML.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/01_Leis/Lei_RJ_7719_2017_CopiaHTML.pdf) |
 | Lei Complementar nº 193, de 05/10/2021 | Normas e diretrizes fiscais no Regime de Recuperação Fiscal [resumo do levantamento; ementa oficial não extraída automaticamente] | C; E | Integralmente validado | [Lei_Complementar_RJ_193_2021_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/01_Leis/Lei_Complementar_RJ_193_2021_Original.pdf) |
 | Resolução Conjunta SEFAZ/SEPLAG nº 55, de 19/02/2009 | FIXA POR UNIDADE ORÇAMENTÁRIA A COTA FINANCEIRA MENSAL PARA PROGRAMAÇÃO DE DESEMBOLSO E DÁ OUTRAS PROVIDÊNCIAS. | C; D | Parcialmente validado | [Resolucao_Conjunta_SEFAZ-SEPLAG_RJ_55_2009_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/04_Resolucoes/Resolucao_Conjunta_SEFAZ-SEPLAG_RJ_55_2009_Original.pdf) |
 | Resolução Conjunta SEFAZ/SEPLAG nº 61, de 17/03/2009 | Cota financeira mensal por UO para programação de desembolso [resumo do levantamento; ementa oficial não extraída automaticamente] | C | Parcialmente validado | [Resolucao_Conjunta_SEFAZ-SEPLAG_RJ_61_2009_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/04_Resolucoes/Resolucao_Conjunta_SEFAZ-SEPLAG_RJ_61_2009_Original.pdf) |
@@ -350,7 +356,7 @@ Os links levam ao arquivo dentro do repositório (caminho relativo a partir dest
 | PORTARIA INTERMINISTERIAL Nº 441, DE 20 DE NOVEMBRO DE 2014 | [Trecho inicial do texto; a página não traz ementa destacada] OS MINISTROS DE ESTADO DO PLANEJAMENTO, ORÇAMENTO E GESTÃO E DA FAZENDA , no uso das atribuições que lhes confere o parágrafo único do art. 2º do Decreto nº 5… | C | Parcialmente validado | [Federal_Portaria_Interministerial_441_2014_CopiaHTML.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/01_Federal/05_Portarias/Federal_Portaria_Interministerial_441_2014_CopiaHTML.pdf) |
 | PORTARIA NORMATIVA MF Nº 1.344, DE 31 DE OUTUBRO DE 2023 - Revoga a Portaria MF n.º 95, de 19 de abril de 2002 | Fixa limites financeiros para as despesas processadas por suprimento de fundos. | C | Parcialmente validado | [Federal_Portaria_Normativa_MF_1344_2023_CopiaHTML.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/01_Federal/05_Portarias/Federal_Portaria_Normativa_MF_1344_2023_CopiaHTML.pdf) |
 
-### Licitações e contratos — Estadual (RJ) (343)
+### Licitações e contratos — Estadual (RJ) (346)
 
 | Norma | Ementa (resumida) | Eixo | Status | Arquivo |
 |---|---|---|---|---|
@@ -484,14 +490,17 @@ Os links levam ao arquivo dentro do repositório (caminho relativo a partir dest
 | Enunciado PGE nº 45 — DOERJ de 06/08/2020 | Enunciado PGE nº 45: Recomendação de divisão do objeto a ser contratado (Lei nº 8.666/93) (publicação) | A | Parcialmente validado | [PGE_RJ_Enunciado45_DOERJ_20200806.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/06_Outros_Normativos/Enunciados_Orientacoes_PGE/PGE_RJ_Enunciado45_DOERJ_20200806.pdf) |
 | Enunciado PGE nº 50 — DOERJ de 11/03/2022 | Enunciado PGE nº 50: Regime de execução contratual por empreitada por preço global: custo unitário e detalhamento dos itens (Lei nº 8.666/93) (publicação) | B | Parcialmente validado | [PGE_RJ_Enunciado50_DOERJ_20220311.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/06_Outros_Normativos/Enunciados_Orientacoes_PGE/PGE_RJ_Enunciado50_DOERJ_20220311.pdf) |
 | Enunciado PGE nº 46 e Orientação Administrativa PGE nº 16 — DOERJ de 24/06/2021 | Enunciado PGE nº 46: Das prorrogações dos contratos para aluguel de equipamentos e utilização de programas de informática (Lei nº 8.666/93) / Orientação Administrativa PGE nº 16: (Lei nº 8.666/93) (publicação) | A; B | Parcialmente validado | [PGE_RJ_Enunciado46_OA16_DOERJ_20210624.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/06_Outros_Normativos/Enunciados_Orientacoes_PGE/PGE_RJ_Enunciado46_OA16_DOERJ_20210624.pdf) |
+| Lei nº 4.103, de 12/05/2003 | DISPÕE SOBRE A DISPONIBILIZAÇÃO, NA INTERNET, DE INFORMAÇÕES RELATIVAS AOS ATOS, CONTRATOS E LICITAÇÕES, NO ÂMBITO DO PODER PÚBLICO DO ESTADO DO RIO DE JANEIRO. | A; E | Parcialmente validado | [Lei_RJ_4103_2003_CopiaHTML.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/01_Leis/Lei_RJ_4103_2003_CopiaHTML.pdf) |
 | Lei nº 5.414, de 19/03/2009 | DISPÕE SOBRE AS ATRIBUIÇÕES E O FUNCIONAMENTO DAS ASSESSORIAS JURÍDICAS DAS SECRETARIAS DE ESTADO DO RIO DE JANEIRO. | E | Integralmente validado | [Lei_RJ_5414_2009_Original.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/01_Leis/Lei_RJ_5414_2009_Original.pdf) |
 | Lei nº 5.427, de 01/04/2009 | ESTABELECE NORMAS SOBRE ATOS E PROCESSOS ADMINISTRATIVOS NO ÂMBITO DO ESTADO DO RIO DE JANEIRO E DÁ OUTRAS PROVIDÊNCIAS. | E | Integralmente validado | [Lei_RJ_5427_2009_Original.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/01_Leis/Lei_RJ_5427_2009_Original.pdf) |
 | Lei nº 5.476, de 15/06/2009 | OBRIGA OS FORNECEDORES DE SERVIÇOS A DISPONIBILIZAREM NAS FATURAS SEUS ENDEREÇOS COMPLETOS, E DÁ OUTRAS PROVIDÊNCIAS. | B | Integralmente validado | [Lei_RJ_5476_2009_Original.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/01_Leis/Lei_RJ_5476_2009_Original.pdf) |
+| Lei nº 6.045, de 19/09/2011 | ALTERA DISPOSITIVOS DA LEI Nº 4103, DE 12 DE MAIO DE 2003, QUE “DISPÕE SOBRE A DISPONIBILIZAÇÃO, NA INTERNET, DE INFORMAÇÕES RELATIVAS AOS ATOS, CONTRATOS E LICITAÇÕES, NO ÂMBITO DO PODER PÚBLICO DO ESTADO DO RIO DE JANE… | A; E | Parcialmente validado | [Lei_RJ_6045_2011_CopiaHTML.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/01_Leis/Lei_RJ_6045_2011_CopiaHTML.pdf) |
 | Lei nº 6.450, de 15/05/2013 | DISPÕE SOBRE O CUSTEIO DE PRESTAÇÃO DE SERVIÇOS DE NATUREZA JURÍDICA COM O FIM QUE SE ESPECIFICA, E DÁ OUTRAS PROVIDÊNCIAS. | E | Integralmente validado | [Lei_RJ_6450_2013_Original.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/01_Leis/Lei_RJ_6450_2013_Original.pdf) |
 | Lei nº 7.258, de 12/04/2016 | ESTABELECE REGIME DE COTAS PARA PESSOAS COM DEFICIÊNCIA PARA AS EMPRESAS QUE FIRMAREM CONTRATO COM O ESTADO DO RIO DE JANEIRO E DÁ OUTRAS PROVIDÊNCIAS. | B | Integralmente validado | [Lei_RJ_7258_2016_Original.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/01_Leis/Lei_RJ_7258_2016_Original.pdf) |
 | Lei nº 7.491, de 21/11/2016 | OBRIGA AS EMPRESAS QUE PRESTAM SERVIÇOS AO ESTADO DO RIO DE JANEIRO O FORNECIMENTO DAS INFORMAÇÕES QUE MENCIONA E DÁ OUTRAS PROVIDÊNCIAS. | B | Integralmente validado | [Lei_RJ_7491_2016_Original.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/01_Leis/Lei_RJ_7491_2016_Original.pdf) |
 | Lei nº 7.753, de 17/10/2017 | DISPÕE SOBRE A INSTITUIÇÃO DO PROGRAMA DE INTEGRIDADE NAS EMPRESAS QUE CONTRATAREM COM A ADMINISTRAÇÃO PÚBLICA DO ESTADO DO RIO DE JANEIRO, E DÁ OUTRAS PROVIDENCIAS | B | Integralmente validado | [Lei_RJ_7753_2017_Original.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/01_Leis/Lei_RJ_7753_2017_Original.pdf) |
 | Lei nº 7.989, de 14/06/2018 | DISPÕE SOBRE O SISTEMA DE CONTROLE INTERNO DO PODER EXECUTIVO DO ESTADO DO RIO DE JANEIRO, CRIA A CONTROLADORIA GERAL DO ESTADO DO RIO DE JANEIRO E O FUNDO DE APRIMORAMENTO DE CONTROLE INTERNO, ORGANIZA AS CARREIRAS DE C… | E | Integralmente validado | [Lei_RJ_7989_2018_Original.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/01_Leis/Lei_RJ_7989_2018_Original.pdf) |
+| Lei nº 8.231, de 10/12/2018 | DISPÕE SOBRE A IMPLANTAÇÃO, NOS ÓRGÃOS DA ADMINISTRAÇÃO PÚBLICA, DIRETA E INDIRETA, DO PODER PÚBLICO DO ESTADO DO RIO DE JANEIRO, DO PLANO DE GESTÃO DE LOGÍSTICA SUSTENTÁVEL - PLS-RJ. | A; E | Parcialmente validado | [Lei_RJ_8231_2018_CopiaHTML.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/01_Leis/Lei_RJ_8231_2018_CopiaHTML.pdf) |
 | Lei nº 8832, de 21/05/2020 | DISPÕE SOBRE A TRANSPARÊNCIA NOS CONTRATOS EMERGENCIAIS FIRMADOS PELA ADMINISTRAÇÃO PÚBLICA EM RAZÃO DA SITUAÇÃO DE CALAMIDADE DECORRENTE DA EPIDEMIA DO CORONAVÍRUS (COVID-19). | A; E | Integralmente validado | [Lei_RJ_8832_2020_Original.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/01_Leis/Lei_RJ_8832_2020_Original.pdf) |
 | Lei nº 8956, de 30/07/2020 | DISPÕE SOBRE A TRANSPARÊNCIA NOS CONTRATOS EMERGENCIAIS FIRMADOS PELA ADMINISTRAÇÃO PÚBLICA EM RAZÃO DA SITUAÇÃO DE CALAMIDADE DECORRENTE DA EPIDEMIA DO CORONA VÍRUS (COVID-19) PARA VEDAR A CLASSIFICAÇÃO COMO SIGILOSOS O… | A; E | Integralmente validado | [Lei_RJ_8956_2020_Original.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/01_Leis/Lei_RJ_8956_2020_Original.pdf) |
 | Lei nº 8989, de 27/08/2020 | DISPÕE MEDIDAS DE FISCALIZAÇÃO E CONTROLE DA LEGALIDADE NAS CONTRATAÇÕES EMERGENCIAIS POR DISPENSA DE LICITAÇÃO, EM DECORRÊNCIA DAS MEDIDAS DE ENFRENTAMENTO À PANDEMIA DO CORONAVÍRUS - COVID-19, NA FORMA QUE MENCIONA. | A; E | Integralmente validado | [Lei_RJ_8989_2020_Original.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/01_Leis/Lei_RJ_8989_2020_Original.pdf) |

@@ -44,7 +44,8 @@ O âmbito de aplicação é registrado em cada linha. Normas infralegais federai
 6. **Seleção** com justificativa individual para cada exclusão (`Normas_Excluidas_Etapa2.csv`).
 7. **Classificação temática** (assunto principal e secundários) por regras de palavras-chave aplicadas à ementa, revisável; o eixo e a área do acervo foram atribuídos na seleção.
 8. **Lote 3 (fontes complementares):** portal da PGE-RJ (minutas-padrão e resoluções correspondentes; enunciados e orientações administrativas sobre licitações e contratos; resoluções internas), conferência das listas do REDELOG/SEPLAG e do Compêndio, páginas da CGE-RJ e do SIGA. Um enunciado publicado mais de uma vez (redações alteradas) tem um arquivo por publicação; enunciados publicados na mesma página ficam no mesmo arquivo.
-9. **Índice consolidado** (CSV, XLSX e Markdown), registro de buscas e manifesto de integridade.
+9. **Lote 4A (ALERJ):** consulta à base de legislação estadual da ALERJ (contlei.nsf), que voltou a responder em 19/12/2026, por expressões exatas; leis pertinentes salvas como cópia em PDF da página HTML (sufixo `CopiaHTML`), com status "Parcialmente validado" porque o texto pode trazer redação atualizada e a publicação no DOERJ não foi conferida. Na base, o campo "Data da Lei" está no formato mês/dia/ano.
+10. **Índice consolidado** (CSV, XLSX e Markdown), registro de buscas e manifesto de integridade.
 
 ## 5. Critérios de validação
 
@@ -54,7 +55,7 @@ O âmbito de aplicação é registrado em cada linha. Normas infralegais federai
 | Parcialmente validado | Anexos referidos não conferidos; apenas republicação localizada; texto obtido de página oficial em HTML sem conferência com o diário oficial |
 | Fonte secundária pendente de validação oficial | Nenhum documento incorporado nesta categoria |
 | Norma identificada mas documento integral não localizado | Ver `Normas_Nao_Localizadas.csv` |
-| Documento inacessível | Fontes bloqueadas ou indisponíveis (SEFAZ-RJ, TCE-RJ, ALERJ, DOU) |
+| Documento inacessível | Fontes bloqueadas ou indisponíveis (SEFAZ-RJ, TCE-RJ, DOU, Manual SIAFI, SISGED da CGE-RJ) |
 | Descartado com justificativa | `Normas_Excluidas_Etapa2.csv` e `Reavaliacao_Normas_Excluidas.csv` |
 
 ## 6. Padrão de nomes dos novos arquivos

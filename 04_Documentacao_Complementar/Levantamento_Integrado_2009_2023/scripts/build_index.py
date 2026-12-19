@@ -597,10 +597,58 @@ for k, j in (("E01", "pessoal"), ("E02", "pessoal"), ("E04", "direito de certid�
                  "Fonte": "https://pge.rj.gov.br/entendimento/" + ("enunciados" if k[0] == "E" else "orientacoes-administrativas"),
                  "Justificativa da exclusão": ("Fora do recorte temporal: " + j) if j.startswith("publicad") else f"Tema fora dos eixos A-E ({j})", "Data de acesso": ACESSO})  # conferência das listas do REDELOG e do Compêndio (Lote 3)
 
+# ---------------------------------------------------------------- 4C. ALERJ: leis estaduais (base oficial de legislação, HTML) - Lote 4
+# Base contlei.nsf voltou a responder em 19/12/2026. PDFs derivados (CopiaHTML) da página da lei; o texto pode conter redação atualizada.
+ALERJ_B = "http://alerjln1.alerj.rj.gov.br/contlei.nsf/c8aa0900025feef6032564ec0060dfff/"
+ALERJ = [  # numero, ano, data (cabeçalho), doc id, pasta, eixos, natureza da versão, ementa, observação
+    ("287", "1979", "04/12/1979", "ec546e9e252ee4ce032565cc0071c428", EXEC, "C;E",
+     "APROVA O CÓDIGO DE ADMINISTRAÇÃO FINANCEIRA E CONTABILIDADE PÚBLICA DO ESTADO DO RIO DE JANEIRO E DÁ OUTRAS PROVIDÊNCIAS.",
+     "Norma anterior a 2009 em vigor no período (Título XI trata de licitações e contratos; regulamentado pelos Decretos 3.147 e 3.149/1980, não localizados). A página da ALERJ traz texto com redações dadas por leis posteriores (o texto termina com dispositivo que produz efeitos a partir de 1º/04/2001 e lista alterações até a Lei 3.506/2000); alterações posteriores, como a Lei 6.072/2011 (no acervo), devem ser conferidas na própria lei alteradora. Também consta na base a Lei 10.868/2025 (alteração fora do recorte; não incorporada)."),
+    ("4103", "2003", "12/05/2003", "f4502e87eefe98b983256d2b004a321c", LIC, "A;E",
+     "DISPÕE SOBRE A DISPONIBILIZAÇÃO, NA INTERNET, DE INFORMAÇÕES RELATIVAS AOS ATOS, CONTRATOS E LICITAÇÕES, NO ÂMBITO DO PODER PÚBLICO DO ESTADO DO RIO DE JANEIRO.",
+     "Norma anterior a 2009 em vigor no período. Alterada pela Lei 6.045/2011 (no acervo); a página da ALERJ pode trazer a redação atualizada."),
+    ("5006", "2007", "27/03/2007", "2f2d4ca0017af69b832572ac0072880d", EXEC, "C;E",
+     "DISPÕE SOBRE A IMPOSIÇÃO DA TRANSPARÊNCIA NA EXECUÇÃO ORÇAMENTÁRIA DO ESTADO DO RIO DE JANEIRO, E DÁ OUTRAS PROVIDÊNCIAS.",
+     "Norma anterior a 2009 em vigor no período (situação 'Em Vigor' segundo a ALERJ)."),
+    ("6045", "2011", "19/09/2011", "d4e197bc162917838325791100643905", LIC, "A;E",
+     "ALTERA DISPOSITIVOS DA LEI Nº 4103, DE 12 DE MAIO DE 2003, QUE “DISPÕE SOBRE A DISPONIBILIZAÇÃO, NA INTERNET, DE INFORMAÇÕES RELATIVAS AOS ATOS, CONTRATOS E LICITAÇÕES, NO ÂMBITO DO PODER PÚBLICO DO ESTADO DO RIO DE JANEIRO”.",
+     "Lei alteradora da Lei 4.103/2003 (no acervo)."),
+    ("6072", "2011", "03/11/2011", "881b775632615316832579440044797e", EXEC, "C",
+     "ALTERA A LEI Nº 287, DE 04 DE DEZEMBRO DE 1979, QUE APROVA O CÓDIGO DE ADMINISTRAÇÃO FINANCEIRA E CONTABILIDADE PÚBLICA DO ESTADO DO RIO DE JANEIRO, MODIFICANDO OS ARTIGOS 166, 168 E 169, §1º, REVOGANDO O §2º DO ART. 169 E INCLUINDO O ARTIGO 169-A, NA FORMA QUE MENCIONA.",
+     "Lei alteradora da Lei 287/1979 (no acervo)."),
+    ("7719", "2017", "09/10/2017", "b8530bc7e69ee053832581b5005ef95c", EXEC, "C;D;E",
+     "DISPÕE SOBRE A TRANSPARÊNCIA NA EXECUÇÃO ORÇAMENTÁRIA DO ESTADO DO RIO DE JANEIRO.",
+     "Promulgada pela Assembleia Legislativa (fórmula 'A ASSEMBLEIA LEGISLATIVA ... RESOLVE'); trata do acesso do cidadão ao SIAFE-Rio. Publicação no DOERJ (Parte II, Poder Legislativo) não conferida."),
+    ("8231", "2018", "10/12/2018", "8e5c1d25082bf05b032583600063ec23", LIC, "A;E",
+     "DISPÕE SOBRE A IMPLANTAÇÃO, NOS ÓRGÃOS DA ADMINISTRAÇÃO PÚBLICA, DIRETA E INDIRETA, DO PODER PÚBLICO DO ESTADO DO RIO DE JANEIRO, DO PLANO DE GESTÃO DE LOGÍSTICA SUSTENTÁVEL - PLS-RJ.",
+     "Antes listada como não localizada (a busca do cabeçalho na Parte I do DOERJ não a encontrou). Promulgada pela Assembleia Legislativa (fórmula 'A ASSEMBLEIA LEGISLATIVA ... RESOLVE'); publicação no DOERJ (Parte II, Poder Legislativo) não conferida."),
+]
+ALERJ_NUMS = {"287", "8.231"}
+for num, ano, dt, docid, pasta, eix, eme, obs in ALERJ:
+    dest = f"{REPO}/{pasta}/01_Leis/Lei_RJ_{num}_{ano}_CopiaHTML.pdf"
+    if not os.path.exists(dest):
+        raise SystemExit(f"falta {dest}")
+    numf = num if len(num) < 4 else num[:-3] + "." + num[-3:]
+    es = eix.split(";")
+    add(**{"ID da norma": f"RJ-LEI-{num}-{ano}", "ID do documento": f"RJ-LEI-{num}-{ano}-ALERJ", "Título": f"Lei nº {numf}, de {dt}",
+           "Esfera": "Estadual (RJ)", "Espécie normativa": "Lei", "Número": numf, "Ano": ano, "Data de assinatura": dt,
+           "Data de publicação": "Não conferida (publicação no DOERJ não consultada)",
+           "Órgão emissor": "Assembleia Legislativa / Governador do Estado do Rio de Janeiro", "Ementa": eme,
+           "Eixo temático (A-E)": "; ".join(EIXO_NOME[e] for e in es), "Etapas do ciclo": "; ".join(ETAPAS[e] for e in es),
+           "Âmbito de aplicação": "Estadual (Poder Público do Estado do Rio de Janeiro; abrangência conforme o texto)",
+           "Natureza do documento": "Norma jurídica (lei)", "Início da vigência": "Não conferido", "Fim da vigência": "Não conferido",
+           "Situação no período 2009-2023": "Em vigor segundo a base de legislação da ALERJ (consulta em 19/12/2026); vigência ano a ano não conferida",
+           "Tipo de versão": "Texto da base de legislação da ALERJ (pode conter redação atualizada; não é a publicação original)",
+           "Fonte oficial": "Assembleia Legislativa do Estado do Rio de Janeiro - base de legislação estadual (contlei.nsf), página HTML",
+           "Link oficial": ALERJ_B + docid + "?OpenDocument", "Data de acesso": "19/12/2026",
+           "Caminho no repositório": rel(dest), "Link no GitHub": gh(dest), "Anexos": "Não conferidos",
+           "Status de validação": "Parcialmente validado - texto de página oficial em HTML (ALERJ); publicação original no DOERJ não conferida",
+           "Hash SHA-256": sha(dest), "Origem no levantamento": "Novo nesta etapa",
+           "Área do acervo": "Execução orçamentária e financeira" if pasta == EXEC else "Licitações e contratos",
+           "Observações": "Lote 4A (ALERJ). Cópia documental em PDF gerada a partir da página HTML oficial (CopiaHTML; não é PDF original publicado). Na base da ALERJ o campo 'Data da Lei' está no formato mês/dia/ano. " + obs})
+
 # ---------------------------------------------------------------- 5. Não localizados (identificados) e reavaliação
-NL = [("Lei estadual nº 287, de 04/12/1979 (Código de Administração Financeira e Contabilidade Pública do RJ)", "Norma identificada mas documento integral não localizado",
-       "Anterior à Parte I digital do DOERJ (portal IOERJ: desde 03/03/2008); base de legislação da ALERJ indisponível (HTTP 503); o REDELOG remete a reprodução não oficial."),
-      ("Decreto estadual nº 3.147, de 28/04/1980", "Norma identificada mas documento integral não localizado", "Idem (1980). Citado na relação oficial REDELOG/SEPLAG."),
+NL = [("Decreto estadual nº 3.147, de 28/04/1980", "Norma identificada mas documento integral não localizado", "Anterior à Parte I digital do DOERJ (portal IOERJ: desde 03/03/2008); a base de legislação da ALERJ reúne leis, não decretos. Citado na relação oficial REDELOG/SEPLAG."),
       ("Decreto estadual nº 3.149, de 28/04/1980 (regulamenta o Título XI da Lei 287/1979 - licitações e contratos)", "Norma identificada mas documento integral não localizado", "Idem (1980). Alterado pelo Decreto 43.643/2012 (no acervo)."),
       ("Decreto estadual nº 31.863, de 16/09/2002", "Norma identificada mas documento integral não localizado", "Edições de 2002 sem Parte I no portal IOERJ. Citado pelo Decreto 42.301/2010 (revogação do § 5º do art. 7º)."),
       ("Decreto estadual nº 31.864, de 16/09/2002 (pregão)", "Norma identificada mas documento integral não localizado", "Edições de 2002 sem Parte I no portal IOERJ. Alterado pelo Decreto 43.643/2012."),
@@ -627,7 +675,7 @@ naoloc.append({"Norma": "Decreto estadual nº 46.993/2020 - publicação origina
                "Fonte": "DOERJ (portal IOERJ)"})
 _vistos = set()
 for r in res:
-    if r.get("erro") and r["numero"] not in ("187", "45.569", "46.993") and r["numero"] not in NL_NUMS and r["numero"] not in _vistos \
+    if r.get("erro") and r["numero"] not in ("187", "45.569", "46.993") and r["numero"] not in NL_NUMS and r["numero"] not in ALERJ_NUMS and r["numero"] not in _vistos \
             and not any(x.get("numero") == r["numero"] and not x.get("erro") for x in res):
         _vistos.add(r["numero"])
         naoloc.append({"Norma": f"{r.get('especie', 'Decreto')} estadual nº {r['numero']} ({r.get('descricao', '')})", "Motivo": r["erro"] + " (busca automática do cabeçalho nas edições da Parte I)",

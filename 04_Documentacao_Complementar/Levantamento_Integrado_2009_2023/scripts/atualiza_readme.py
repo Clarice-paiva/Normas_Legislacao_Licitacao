@@ -24,8 +24,8 @@ novo = f"""Situação ao fim da pesquisa (19/12/2026):
 - formatos: {ext['pdf']} PDF, {ext['doc']} DOC e {ext['docx']} DOCX (minutas-padrão da PGE-RJ no formato original). Os atos federais são cópias em PDF de páginas HTML oficiais (sufixo `CopiaHTML`); os estaduais são recortes das edições oficiais do DOERJ ou arquivos do portal da PGE-RJ;
 - varredura temática do DOERJ concluída (48 expressões, 2009–2023): {len(tri)} matérias triadas, com decisão registrada em `Triagem_Lote2_DOERJ.csv` ({td['Incluída']} incluídas);
 - {len(nl)} normas ou anexos identificados e não localizados; {len(exc)} atos examinados e excluídos com justificativa, além das matérias descartadas na triagem;
-- fontes inacessíveis neste ambiente (SEFAZ-RJ, TCE-RJ, ALERJ, DOU, CGE-RJ, Manual SIAFI) estão listadas como pendências no relatório. O levantamento **não é exaustivo**; a cobertura alcançada está no [relatório da Etapa 2](04_Documentacao_Complementar/Levantamento_Integrado_2009_2023/Relatorio_Etapa2.md)."""
-s = re.sub(r"Situação na versão intermediária \(19/12/2026\):\n\n(?:- .*\n)+", novo + "\n", s)
+- fontes inacessíveis neste ambiente (SEFAZ-RJ, TCE-RJ, DOU, SISGED da CGE-RJ, Manual SIAFI) estão listadas como pendências no relatório; a base de leis da ALERJ respondeu de forma instável e foi consultada parcialmente (7 leis incorporadas em cópia derivada do HTML). O levantamento **não é exaustivo**; a cobertura alcançada está no [relatório da Etapa 2](04_Documentacao_Complementar/Levantamento_Integrado_2009_2023/Relatorio_Etapa2.md)."""
+s = re.sub(r"Situação (?:na versão intermediária|ao fim da pesquisa) \(19/12/2026\):\n\n(?:- .*\n)+", novo + "\n", s)
 s = s.replace("- Lote 2 (resoluções da SEFAZ-RJ e outros atos do DOERJ) e Lote 3 (fontes complementares) da Etapa 2: ver o [controle de progresso](04_Documentacao_Complementar/Levantamento_Integrado_2009_2023/Controle_de_Progresso.md).\n",
               "- Pendências de acesso e de conferência da Etapa 2: ver o item 18 do [relatório da Etapa 2](04_Documentacao_Complementar/Levantamento_Integrado_2009_2023/Relatorio_Etapa2.md).\n")
 open(R, "w").write(s)
