@@ -2,8 +2,8 @@
 
 Gerado em 19/12/2026 a partir de `Indice_Documental_Consolidado.csv` (mesmo conteúdo da planilha `.xlsx`). Esta versão em Markdown traz os quadros-resumo e uma lista de consulta rápida; os campos completos (vigência, alterações, fonte, hash etc.) estão no CSV e no XLSX.
 
-- Documentos (arquivos) indexados: **736**
-- Normas distintas: **719**
+- Documentos (arquivos) indexados: **738**
+- Normas distintas: **721**
 
 ## Quadros-resumo
 
@@ -11,7 +11,7 @@ Gerado em 19/12/2026 a partir de `Indice_Documental_Consolidado.csv` (mesmo cont
 
 | Categoria | Documentos |
 |---|---:|
-| Estadual (RJ) | 492 |
+| Estadual (RJ) | 494 |
 | Federal | 244 |
 
 ### Por área do acervo
@@ -19,7 +19,7 @@ Gerado em 19/12/2026 a partir de `Indice_Documental_Consolidado.csv` (mesmo cont
 | Categoria | Documentos |
 |---|---:|
 | Licitações e contratos | 554 |
-| Execução orçamentária e financeira | 182 |
+| Execução orçamentária e financeira | 184 |
 
 ### Por espécie normativa
 
@@ -28,8 +28,8 @@ Gerado em 19/12/2026 a partir de `Indice_Documental_Consolidado.csv` (mesmo cont
 | Decreto | 226 |
 | Resolução PGE | 110 |
 | Instrução Normativa | 101 |
+| Resolução SEFAZ | 54 |
 | Portaria | 53 |
-| Resolução SEFAZ | 52 |
 | Minuta-padrão (PGE-RJ) | 49 |
 | Lei | 37 |
 | Enunciado PGE | 26 |
@@ -55,7 +55,7 @@ Gerado em 19/12/2026 a partir de `Indice_Documental_Consolidado.csv` (mesmo cont
 
 | Categoria | Documentos |
 |---|---:|
-| Ato administrativo normativo | 378 |
+| Ato administrativo normativo | 380 |
 | Norma jurídica (decreto) | 130 |
 | Norma jurídica (decreto regulamentar) | 96 |
 | Documento de orientação (minuta-padrão) | 49 |
@@ -70,7 +70,7 @@ Gerado em 19/12/2026 a partir de `Indice_Documental_Consolidado.csv` (mesmo cont
 | Categoria | Documentos |
 |---|---:|
 | A - Planejamento, licitações e contratações | 412 |
-| C - Execução orçamentária e financeira | 184 |
+| C - Execução orçamentária e financeira | 186 |
 | B - Formalização e execução contratual | 165 |
 | E - Governança, controle e responsabilização | 57 |
 | D - Sistemas | 53 |
@@ -79,7 +79,7 @@ Gerado em 19/12/2026 a partir de `Indice_Documental_Consolidado.csv` (mesmo cont
 
 | Categoria | Documentos |
 |---|---:|
-| Novo nesta etapa | 595 |
+| Novo nesta etapa | 597 |
 | Etapa anterior (reaproveitado) | 101 |
 | Reincorporado da lista de excluídas da etapa anterior | 40 |
 
@@ -87,8 +87,8 @@ Gerado em 19/12/2026 a partir de `Indice_Documental_Consolidado.csv` (mesmo cont
 
 | Categoria | Documentos |
 |---|---:|
-| Parcialmente validado | 499 |
-| Integralmente validado | 137 |
+| Parcialmente validado | 500 |
+| Integralmente validado | 138 |
 | Validado em fonte oficial | 94 |
 | Reaproveitado da etapa anterior | 5 |
 | Validado parcialmente | 1 |
@@ -97,7 +97,7 @@ Gerado em 19/12/2026 a partir de `Indice_Documental_Consolidado.csv` (mesmo cont
 
 | Categoria | Documentos |
 |---|---:|
-| Publicação original | 331 |
+| Publicação original | 333 |
 | Texto publicado no portal | 160 |
 | Arquivo disponibilizado no portal da PGE-RJ | 91 |
 | Página oficial do Planalto (pode conter texto atualizado com redações tachadas) | 55 |
@@ -124,13 +124,13 @@ Gerado em 19/12/2026 a partir de `Indice_Documental_Consolidado.csv` (mesmo cont
 | 2017 | 45 |
 | 2022 | 45 |
 | 2011 | 44 |
+| 2013 | 42 |
 | 2009 | 41 |
-| 2013 | 41 |
 | 2010 | 39 |
 | 2012 | 37 |
+| 2015 | 35 |
 | 2021 | 35 |
 | 2014 | 34 |
-| 2015 | 34 |
 | 2008 | 9 |
 | 2005 | 7 |
 | 2001 | 6 |
@@ -156,7 +156,7 @@ Gerado em 19/12/2026 a partir de `Indice_Documental_Consolidado.csv` (mesmo cont
 
 Os links levam ao arquivo dentro do repositório (caminho relativo a partir desta pasta).
 
-### Execução orçamentária e financeira — Estadual (RJ) (149)
+### Execução orçamentária e financeira — Estadual (RJ) (151)
 
 | Norma | Ementa (resumida) | Eixo | Status | Arquivo |
 |---|---|---|---|---|
@@ -283,10 +283,12 @@ Os links levam ao arquivo dentro do repositório (caminho relativo a partir dest
 | Resolução SEFAZ nº 592, de 06/02/2013 | ESTABELECE POR UNIDADE ORÇAMENTÁRIA A COTA FINANCEIRA MENSAL PARA PROGRAMAÇÃO DE DESEMBOLSO E DÁ OUTRAS PROVIDÊNCIAS. | C | Parcialmente validado | [Resolucao_SEFAZ_RJ_592_2013_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/04_Resolucoes/Resolucao_SEFAZ_RJ_592_2013_Original.pdf) |
 | Resolução SEFAZ nº 619, de 06/05/2013 | ESTABELECE POR UNIDADE ORÇAMENTÁRIA A COTA FINANCEIRA MENSAL PARA PROGRAMAÇÃO DE DESEMBOLSO, E DÁ OUTRAS PROVIDÊNCIAS. | C | Integralmente validado | [Resolucao_SEFAZ_RJ_619_2013_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/04_Resolucoes/Resolucao_SEFAZ_RJ_619_2013_Original.pdf) |
 | Resolução SEFAZ nº 675, de 03/10/2013 | ESTABELECE POR UNIDADE ORÇAMENTÁRIA A COTA FINANCEIRA MENSAL PARA PROGRAMAÇÃO DE DESEMBOLSO E DÁ OUTRAS PROVIDÊNCIAS. | C | Integralmente validado | [Resolucao_SEFAZ_RJ_675_2013_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/04_Resolucoes/Resolucao_SEFAZ_RJ_675_2013_Original.pdf) |
+| Resolução SEFAZ nº 683, de 12/11/2013 | ESTABELECE POR UNIDADE ORÇAMENTÁRIA A COTA FINANCEIRA MENSAL PARA PROGRAMAÇÃO DE DESEMBOLSO E DÁ OUTRAS PROVIDÊNCIAS. | C | Integralmente validado | [Resolucao_SEFAZ_RJ_683_2013_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/04_Resolucoes/Resolucao_SEFAZ_RJ_683_2013_Original.pdf) |
 | Resolução SEFAZ nº 722, de 10/02/2014 | ESTABELECE POR UNIDADE ORÇAMENTÁRIA A COTA FINANCEIRA MENSAL PARA PROGRAMAÇÃO DE DESEMBOLSO, E DÁ OUTRAS PROVIDÊNCIAS. | C | Parcialmente validado | [Resolucao_SEFAZ_RJ_722_2014_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/04_Resolucoes/Resolucao_SEFAZ_RJ_722_2014_Original.pdf) |
 | Resolução SEFAZ nº 724, de 12/02/2014 | ESTABELECE A PROGRAMAÇÃO FINANCEIRA E O CRONOGRAMA DE DESEMBOLSO. | C | Integralmente validado | [Resolucao_SEFAZ_RJ_724_2014_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/04_Resolucoes/Resolucao_SEFAZ_RJ_724_2014_Original.pdf) |
 | Resolução SEFAZ nº 736, de 03/04/2014 | ESTABELECE POR UNIDADE ORÇAMENTÁRIA A COTA FINANCEIRA MENSAL PARA PROGRAMAÇÃO DE DESEMBOLSO, E DÁ OUTRAS PROVIDÊNCIAS. | C | Parcialmente validado | [Resolucao_SEFAZ_RJ_736_2014_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/04_Resolucoes/Resolucao_SEFAZ_RJ_736_2014_Original.pdf) |
 | Resolução SEFAZ nº 779, de 05/08/2014 | DISPÕE SOBRE A REGULAMENTAÇÃO DO DECRETO Nº 22.939, DE 30 DE JANEIRO DE 1997, SOBRE A OPERACIONALIZAÇÃO DA CONTA ÚNICA DO TESOURO DO ESTADO DO RIO DE JANEIRO, SOBRE A ABERTURA E MANUTENÇÃO DE CONTAS CORRENTES BANCÁRIAS E… | C; D | Integralmente validado | [Resolucao_SEFAZ_RJ_779_2014_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/04_Resolucoes/Resolucao_SEFAZ_RJ_779_2014_Original.pdf) |
+| Resolução SEFAZ nº 903, de 10/06/2015 | ESTABELECE POR UNIDADE ORÇAMENTÁRIA A COTA FINANCEIRA MENSAL PARA PROGRAMAÇÃO DE DESEMBOLSO, E DÁ OUTRAS PROVIDÊNCIAS. | C | Parcialmente validado | [Resolucao_SEFAZ_RJ_903_2015_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/04_Resolucoes/Resolucao_SEFAZ_RJ_903_2015_Original.pdf) |
 | Resolução SEFAZ nº 917, de 07/08/2015 | DISPÕE SOBRE NORMAS PARA A EXECUÇÃO DE PAGAMENTOS, EXCECPIONALMENTE POR OFÍCIO, PELA SUBSECRETARIA DE FINANÇAS. | C | Integralmente validado | [Resolucao_SEFAZ_RJ_917_2015_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/04_Resolucoes/Resolucao_SEFAZ_RJ_917_2015_Original.pdf) |
 | Resolução SEFAZ nº 937, de 09/10/2015 | ESTABELECE POR UNIDADE ORÇAMENTÁRIA A COTA FINANCEIRA MENSAL PARA PROGRAMAÇÃO DE DESEMBOLSO, E DÁ OUTRAS PROVIDÊNCIAS. | C | Parcialmente validado | [Resolucao_SEFAZ_RJ_937_2015_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/04_Resolucoes/Resolucao_SEFAZ_RJ_937_2015_Original.pdf) |
 | Resolução SEFAZ nº 941, de 28/10/2015 | ESTABELECE NORMA ADICIONAL AO DECRETO DE ENCERRAMENTO RELACIONADA À CONTA ÚNICA DO TESOURO ESTADUAL CUTE. | C | Integralmente validado | [Resolucao_SEFAZ_RJ_941_2015_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/04_Resolucoes/Resolucao_SEFAZ_RJ_941_2015_Original.pdf) |

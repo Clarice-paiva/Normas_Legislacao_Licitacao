@@ -6,72 +6,73 @@ Documentos relacionados: [Metodologia](Metodologia_Etapa2.md) · [Controle de pr
 
 ## 1. Total geral
 
-- **688 documentos** indexados, correspondentes a **671 normas ou documentos distintos** (a diferença são republicações, retificações, novas redações e textos compilados guardados como arquivos próprios).
-- Formatos: 639 PDF, 28 DOC e 21 DOCX (as minutas-padrão da PGE-RJ foram mantidas no formato editável original).
-- 101 documentos vêm das etapas anteriores e 587 foram incorporados nesta etapa.
+- **738 documentos** indexados, correspondentes a **721 normas ou documentos distintos** (a diferença são republicações, retificações, novas redações e textos compilados guardados como arquivos próprios).
+- Formatos: 689 PDF, 28 DOC e 21 DOCX (as minutas-padrão da PGE-RJ foram mantidas no formato editável original).
+- 101 documentos vêm das etapas anteriores e 637 foram incorporados nesta etapa.
 
 ## 2. Por esfera
 
 | Esfera | Documentos | Normas ou documentos distintos |
 |---|---:|---:|
 | Federal | 244 | 239 |
-| Estadual (RJ) | 444 | 432 |
+| Estadual (RJ) | 494 | 482 |
 
 ## 3. Por espécie normativa
 
 | Espécie | Federal | Estadual (RJ) |
 |---|---:|---:|
-| Decreto | 42 | 174 |
-| Resolução PGE | — | 105 |
+| Decreto | 42 | 184 |
+| Resolução PGE | — | 111 |
 | Instrução Normativa | 101 | — |
+| Resolução SEFAZ | — | 54 |
 | Portaria | 53 | — |
 | Minuta-padrão (PGE-RJ) | — | 49 |
-| Lei | 25 | 11 |
+| Lei | 25 | 12 |
 | Enunciado / Orientação Administrativa (PGE-RJ) | — | 35 |
-| Resolução SEFAZ | — | 29 |
-| Resolução SEPLAG | — | 18 |
+| Resolução SEPLAG | — | 23 |
 | Resolução conjunta | — | 16 |
 | Orientação Normativa | 7 | — |
-| Lei Complementar | 5 | — |
+| Lei Complementar | 5 | 1 |
 | Portaria Normativa | 5 | — |
 | Resolução CGE | — | 4 |
-| Resolução SECCG | — | 3 |
 | Medida Provisória | 3 | — |
-| Portaria Interministerial | 1 | — |
+| Resolução SECCG | — | 3 |
+| Resolução Secc | — | 2 |
 | Decreto-Lei | 1 | — |
+| Portaria Interministerial | 1 | — |
 | Resolução | 1 | — |
 
-Natureza: 261 normas jurídicas, 342 atos administrativos normativos e 85 documentos de orientação (minutas-padrão, enunciados e orientações administrativas da PGE-RJ).
+Natureza: 273 normas jurídicas, 380 atos administrativos normativos e 85 documentos de orientação (minutas-padrão, enunciados e orientações administrativas da PGE-RJ).
 
 ## 4. Por eixo temático (um documento pode estar em mais de um eixo)
 
 | Eixo | Federal | RJ | Total |
 |---|---:|---:|---:|
-| A – Planejamento, licitações e contratações | 162 | 241 | 403 |
-| B – Formalização e execução contratual | 49 | 110 | 159 |
-| C – Execução orçamentária e financeira | 34 | 116 | 150 |
-| D – Sistemas (SIAFI, SIAFEM/SIAFE-Rio, SIGA, SIASG, Compras.gov.br) | 36 | 11 | 47 |
-| E – Governança, controle e responsabilização | 30 | 24 | 54 |
+| A – Planejamento, licitações e contratações | 162 | 250 | 412 |
+| B – Formalização e execução contratual | 49 | 116 | 165 |
+| C – Execução orçamentária e financeira | 34 | 152 | 186 |
+| D – Sistemas (SIAFI, SIAFEM/SIAFE-Rio, SIGA, SIASG, Compras.gov.br) | 36 | 17 | 53 |
+| E – Governança, controle e responsabilização | 30 | 27 | 57 |
 
 ## 5. Por ano do ato
 
 | Ano | Documentos |
 |---|---:|
 | 2009 | 41 |
-| 2010 | 25 |
-| 2011 | 39 |
-| 2012 | 33 |
-| 2013 | 39 |
-| 2014 | 29 |
-| 2015 | 33 |
-| 2016 | 41 |
+| 2010 | 39 |
+| 2011 | 44 |
+| 2012 | 37 |
+| 2013 | 42 |
+| 2014 | 34 |
+| 2015 | 35 |
+| 2016 | 45 |
 | 2017 | 45 |
-| 2018 | 45 |
-| 2019 | 51 |
+| 2018 | 48 |
+| 2019 | 55 |
 | 2020 | 76 |
-| 2021 | 33 |
-| 2022 | 43 |
-| 2023 | 56 |
+| 2021 | 35 |
+| 2022 | 45 |
+| 2023 | 58 |
 | Anteriores a 2009 (vigentes ou aplicáveis no período) | 57 |
 | Ano não confirmado | 2 |
 
@@ -81,7 +82,7 @@ Atos com ano posterior a 2023 no corpus: 0. Publicações posteriores a 31/12/20
 
 | Tipo de versão | Documentos |
 |---|---:|
-| Publicação original | 283 |
+| Publicação original | 333 |
 | Texto publicado no portal | 160 |
 | Arquivo disponibilizado no portal da PGE-RJ | 91 |
 | Página oficial do Planalto (pode conter texto atualizado com redações tachadas) | 55 |
@@ -100,15 +101,15 @@ Nenhuma versão histórica foi reconstruída. Para os atos federais, o PDF é c�
 
 ## 7. Downloads realizados nesta etapa
 
-587 arquivos novos indexados:
+637 arquivos novos indexados:
 
-- Recortes de edições do DOERJ (portal IOERJ): 205
+- Recortes de edições do DOERJ (portal IOERJ): 255
 - Portal de Compras gov.br: 168
 - Portal da PGE-RJ: 140
 - Portal da Legislação (Planalto): 71
 - Páginas do DOERJ disponibilizadas pelo REDELOG/SEPLAG: 3
 
-O manifesto SHA-256 dos arquivos novos está em `MANIFESTO_SHA256_Etapa2.txt` (587 arquivos).
+O manifesto SHA-256 dos arquivos novos está em `MANIFESTO_SHA256_Etapa2.txt` (637 arquivos).
 
 ## 8. Reaproveitados
 
@@ -116,7 +117,7 @@ O manifesto SHA-256 dos arquivos novos está em `MANIFESTO_SHA256_Etapa2.txt` (5
 
 ## 9. Novos
 
-547 documentos sem relação com a lista anterior: 239 federais e 308 estaduais.
+597 documentos sem relação com a lista anterior: 239 federais e 358 estaduais.
 
 ## 10. Reincorporados
 
@@ -124,15 +125,15 @@ Das 433 normas excluídas na etapa anterior, **47 foram reincorporadas** e 386 m
 
 ## 11. Integralmente validados
 
-194 documentos: texto completo do ato na edição oficial do DOERJ (do cabeçalho ao marcador `Id:`, sem anexos pendentes) ou, no caso dos 94 decretos da etapa anterior, registro "Validado em fonte oficial". O Decreto 42.301/2010 foi revisto para "Integralmente validado" porque os Anexos I e II estão na p. 3 do próprio PDF já existente; o inventário antigo não foi alterado.
+232 documentos: texto completo do ato na edição oficial do DOERJ (do cabeçalho ao marcador `Id:`, sem anexos pendentes) ou, no caso dos 94 decretos da etapa anterior, registro "Validado em fonte oficial". O Decreto 42.301/2010 foi revisto para "Integralmente validado" porque os Anexos I e II estão na p. 3 do próprio PDF já existente; o inventário antigo não foi alterado.
 
 ## 12. Parcialmente validados
 
-489 documentos:
+501 documentos:
 
 - Atos federais (texto de página oficial em HTML, não conferido com o DOU): 239;
 - PGE-RJ: arquivos do portal (resoluções e minutas-padrão), publicação no DOERJ não conferida: 140;
-- Estaduais do DOERJ com anexos referidos e não conferidos individualmente: 68;
+- Estaduais do DOERJ com anexos referidos e não conferidos individualmente: 80;
 - PGE-RJ: enunciados e orientações (página do DOERJ conferida pelo número; texto não conferido manualmente): 36;
 - Páginas do DOERJ obtidas no REDELOG, sem conferência na edição integral: 3;
 - Estaduais com apenas a republicação localizada: 2;
@@ -144,7 +145,7 @@ Nenhum documento de fonte secundária não oficial foi incorporado (o site leise
 
 ## 14. Identificadas mas não localizadas / inacessíveis
 
-18 registros (`Normas_Nao_Localizadas.csv`):
+19 registros (`Normas_Nao_Localizadas.csv`):
 
 - Lei estadual nº 287, de 04/12/1979 (Código de Administração Financeira e Contabilidade Pública do RJ) — Norma identificada mas documento integral não localizado.
 - Decreto estadual nº 3.147, de 28/04/1980 — Norma identificada mas documento integral não localizado.
@@ -160,6 +161,7 @@ Nenhum documento de fonte secundária não oficial foi incorporado (o site leise
 - Enunciado PGE-RJ nº 17 (contratação direta com fundamento no art. 24, I e II, da Lei 8.666/93), publicado em 06/02/2007 — Norma identificada mas documento integral não localizado.
 - Enunciado PGE-RJ nº 19 (competência para assinatura dos editais de licitação), publicado em 13/12/2007 — Norma identificada mas documento integral não localizado.
 - Decreto estadual nº 40.500, de 01/01/2007 (Sistema Jurídico estadual; supervisão das minutas-padrão pela PGE) — Norma identificada mas documento integral não localizado.
+- Decreto estadual nº 22.939, de 30/01/1997 (implanta o SIAFEM/RJ e a Conta Única do Tesouro) — Norma identificada mas documento integral não localizado.
 - Anexo I do Decreto estadual nº 47.285/2020 (Central de Compras) — Documento inacessível / não localizado.
 - Decreto estadual nº 45.569/2016 - publicação original — Norma identificada mas documento integral não localizado.
 - Decreto estadual nº 46.993/2020 - publicação original — Norma identificada mas documento integral não localizado.
@@ -179,14 +181,14 @@ Nenhum documento de fonte secundária não oficial foi incorporado (o site leise
 
 ## 16. Fontes consultadas
 
-São 7530 registros em `Registro_de_Buscas_Etapa2.csv`, com IDs `E2-…`. O registro da etapa anterior (6.661 linhas) foi preservado e não foi duplicado. Registros por fonte:
+São 8.006 registros em `Registro_de_Buscas_Etapa2.csv`, com IDs `E2-…`. O registro da etapa anterior (6.661 linhas) foi preservado e não foi duplicado. Registros por fonte:
 
 | Fonte | Registros |
 |---|---:|
+| DOERJ/IOERJ - lista de edições do dia | 3614 |
 | DOERJ/IOERJ - busca textual (Parte I) | 3512 |
-| DOERJ/IOERJ - lista de edições do dia | 3239 |
+| DOERJ/IOERJ - varredura das edições da Parte I (cabeçalho do ato) | 401 |
 | Portal de Compras gov.br - página do ato | 332 |
-| DOERJ/IOERJ - varredura das edições da Parte I (cabeçalho do ato) | 300 |
 | Portal da Legislação - Planalto | 76 |
 | REDELOG/SEPLAG - página do ato | 22 |
 | Fontes estaduais (REDELOG, CGE-RJ, SIGA) | 13 |
@@ -226,7 +228,7 @@ São 7530 registros em `Registro_de_Buscas_Etapa2.csv`, com IDs `E2-…`. O regi
 
 - **Federal:** todo o catálogo de legislação do gov.br/compras na data de acesso (332 atos lidos) e 71 atos do Planalto selecionados a partir das remissões das leis gerais e das normas de execução. Não houve busca sistemática no DOU.
 - **RJ, por número:** todas as normas citadas nas fontes anteriores e nas 433 exclusões.
-- **RJ, varredura temática do DOERJ (Lote 2):** 48 de 48 expressões consultadas, ano a ano de 2009 a 2023. Foram extraídas e triadas 10874 matérias dos tipos Resolução, Resolução Conjunta, Decreto, Deliberação, Lei, Lei Complementar e Ordem de Serviço: 99 incluídas, 67 já estavam no acervo, 1 corrigida, 10682 descartadas com justificativa e 25 não avaliadas (marcador de fim da matéria não encontrado).
+- **RJ, varredura temática do DOERJ (Lote 2):** 48 de 48 expressões consultadas, ano a ano de 2009 a 2023. Foram extraídas e triadas 19.689 matérias dos tipos Resolução, Resolução Conjunta, Decreto, Deliberação, Lei, Lei Complementar e Ordem de Serviço: 157 incluídas, 110 já estavam no acervo, 1 corrigida, 19343 descartadas com justificativa e 78 não avaliadas (marcador de fim da matéria não encontrado).
 - **RJ, fontes complementares (Lote 3):** portal da PGE-RJ (minutas-padrão, resoluções correspondentes, enunciados, orientações administrativas, resoluções internas), listas do REDELOG/SEPLAG e Compêndio, páginas acessíveis da CGE-RJ e do SIGA.
 - Por esses limites, não é possível afirmar exaustividade.
 
@@ -256,7 +258,7 @@ Ver [Verificacao_Integridade.md](Verificacao_Integridade.md): o manifesto antigo
 
 `04_Documentacao_Complementar/Levantamento_Integrado_2009_2023/Indice_Documental_Consolidado.{csv,xlsx,md}`. O CSV usa UTF-8 com BOM e separador `;`, e tem 35 campos. O XLSX tem filtros e as abas Índice, Excluídas, Reavaliação e Não localizadas. Os links "no GitHub" apontam para `main` e passam a funcionar depois do merge.
 
-Excluídas nesta etapa, com justificativa: 382 registros (`Normas_Excluidas_Etapa2.csv`), além das 10707 matérias do DOERJ descartadas ou não avaliadas na triagem (`Triagem_Lote2_DOERJ.csv`).
+Excluídas nesta etapa, com justificativa: 382 registros (`Normas_Excluidas_Etapa2.csv`), além das 19421 matérias do DOERJ descartadas ou não avaliadas na triagem (`Triagem_Lote2_DOERJ.csv`).
 
 ## 22. Pull Request
 

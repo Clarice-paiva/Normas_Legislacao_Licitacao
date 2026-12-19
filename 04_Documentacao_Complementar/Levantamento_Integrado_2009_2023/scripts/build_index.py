@@ -613,6 +613,7 @@ NL = [("Lei estadual nº 287, de 04/12/1979 (Código de Administração Financei
       ("Enunciado PGE-RJ nº 17 (contratação direta com fundamento no art. 24, I e II, da Lei 8.666/93), publicado em 06/02/2007", "Norma identificada mas documento integral não localizado", "Idem (2007)."),
       ("Enunciado PGE-RJ nº 19 (competência para assinatura dos editais de licitação), publicado em 13/12/2007", "Norma identificada mas documento integral não localizado", "Idem (2007)."),
       ("Decreto estadual nº 40.500, de 01/01/2007 (Sistema Jurídico estadual; supervisão das minutas-padrão pela PGE)", "Norma identificada mas documento integral não localizado", "Publicação anterior à Parte I digital do DOERJ (03/03/2008). O portal da PGE-RJ oferece apenas versão compilada atualizada em 2026 (fora do recorte; não incorporada)."),
+      ("Decreto estadual nº 22.939, de 30/01/1997 (implanta o SIAFEM/RJ e a Conta Única do Tesouro)", "Norma identificada mas documento integral não localizado", "Publicação anterior à Parte I digital do DOERJ (03/03/2008). Alterado pelo Decreto 44.899/2014 e regulamentado pela Resolução SEFAZ 779/2014 (ambos no acervo)."),
       ("Anexo I do Decreto estadual nº 47.285/2020 (Central de Compras)", "Documento inacessível / não localizado", "Matéria 2271047 (edição extra de 18/09/2020) termina no art. 21 sem anexo; buscas por \"Central de Compras\" (09/2020 a 03/2021) sem anexo publicado separadamente."),
       ]
 for nome, cat, motivo in NL:

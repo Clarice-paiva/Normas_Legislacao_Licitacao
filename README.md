@@ -29,12 +29,15 @@ Normas_Legislacao_Licitacao/
 │       ├── 01_Leis/                       (Etapa 2)
 │       ├── 02_Decretos/
 │       │   ├── Decretos_Estaduais_RJ_2009_2023/            (etapa anterior: 91 decretos, preservada)
-│       │   └── Decretos_Estaduais_RJ_Anteriores_2009_Vigentes/  (Etapa 2)
+│       │   ├── Decretos_Estaduais_RJ_Anteriores_2009_Vigentes/  (Etapa 2)
+│       │   └── Decretos_Estaduais_RJ_Etapa2_Complementares/     (Etapa 2)
 │       ├── 03_Outros_Normativos/          (pasta antiga, vazia, mantida sem alteração)
-│       └── 04_Resolucoes/                 (Etapa 2)
+│       ├── 04_Resolucoes/                 (Etapa 2; PGE_Minutas_Padrao/: resoluções do portal da PGE-RJ)
+│       └── 06_Outros_Normativos/          (Etapa 2: Minutas_Padrao_PGE_Lei_8666/, Enunciados_Orientacoes_PGE/)
 ├── 02_Normas_Execucao_Orcamentaria_Financeira/
 │   ├── 01_Federal/{01_Leis,02_Decretos,03_Instrucoes_Normativas,05_Portarias}/   (Etapa 2)
 │   └── 02_Estadual_RJ/
+│       ├── 01_Leis/                       (Etapa 2)
 │       ├── 02_Decretos/<ano>/             (Etapa 2)
 │       └── 04_Resolucoes/                 (Etapa 2)
 ├── 03_Banco_Mundial/                      (6 subpastas; aguardando alimentação, não alteradas)
@@ -50,7 +53,7 @@ Pastas ainda vazias contêm apenas um arquivo `.gitkeep`, que serve para o Git p
 | Conteúdo | Local |
 |---|---|
 | **Índice documental consolidado (todas as normas)** | [CSV](04_Documentacao_Complementar/Levantamento_Integrado_2009_2023/Indice_Documental_Consolidado.csv) · [XLSX](04_Documentacao_Complementar/Levantamento_Integrado_2009_2023/Indice_Documental_Consolidado.xlsx) · [Markdown](04_Documentacao_Complementar/Levantamento_Integrado_2009_2023/Indice_Documental_Consolidado.md) |
-| Relatório da Etapa 2 (intermediário) | [Relatorio_Etapa2.md](04_Documentacao_Complementar/Levantamento_Integrado_2009_2023/Relatorio_Etapa2.md) |
+| Relatório da Etapa 2 | [Relatorio_Etapa2.md](04_Documentacao_Complementar/Levantamento_Integrado_2009_2023/Relatorio_Etapa2.md) |
 | Metodologia da Etapa 2 | [Metodologia_Etapa2.md](04_Documentacao_Complementar/Levantamento_Integrado_2009_2023/Metodologia_Etapa2.md) |
 | Controle de progresso | [Controle_de_Progresso.md](04_Documentacao_Complementar/Levantamento_Integrado_2009_2023/Controle_de_Progresso.md) |
 | Leis federais | [01_Normas_Licitacao/01_Federal/01_Leis/](01_Normas_Licitacao/01_Federal/01_Leis/) |
@@ -94,24 +97,25 @@ Documentos principais do conjunto:
 - [Checklist de controle de qualidade](01_Normas_Licitacao/02_Estadual_RJ/02_Decretos/Decretos_Estaduais_RJ_2009_2023/CHECKLIST_QA.md);
 - [Manifesto SHA-256 dos PDFs](01_Normas_Licitacao/02_Estadual_RJ/02_Decretos/Decretos_Estaduais_RJ_2009_2023/MANIFESTO_SHA256.txt).
 
-### 3. Levantamento integrado federal e RJ, 2009–2023 (Etapa 2, em andamento)
+### 3. Levantamento integrado federal e RJ, 2009–2023 (Etapa 2)
 
 Pasta de documentação: [04_Documentacao_Complementar/Levantamento_Integrado_2009_2023/](04_Documentacao_Complementar/Levantamento_Integrado_2009_2023/)
 
 Critério: vigência ou aplicabilidade entre 01/01/2009 e 31/12/2023, cobrindo todo o ciclo, do planejamento da contratação ao pagamento e ao controle. A pesquisa está organizada em cinco eixos: A (planejamento e licitações), B (execução contratual), C (execução orçamentária e financeira), D (sistemas) e E (governança e controle).
 
-Situação na versão intermediária (19/12/2026):
+Situação ao fim da pesquisa (19/12/2026):
 
-- 409 documentos indexados (397 normas): 244 federais e 165 estaduais;
-- 101 documentos reaproveitados das etapas anteriores, 268 novos e 40 reincorporados (das 433 exclusões anteriores, 47 foram reincorporadas);
-- 308 PDFs novos. Os atos federais são cópias em PDF de páginas HTML oficiais (sufixo `CopiaHTML`). Os estaduais são recortes das páginas do DOERJ;
-- 13 normas ou anexos identificados e não localizados; 168 atos examinados e excluídos com justificativa;
-- a varredura temática do DOERJ (Lote 2) ainda está em andamento, e por isso o levantamento **não está concluído nem é exaustivo**.
+- 738 documentos indexados (721 normas ou documentos distintos): 244 federais e 494 estaduais;
+- 101 documentos reaproveitados das etapas anteriores, 597 novos e 40 reincorporados (das 433 exclusões anteriores, 47 foram reincorporadas);
+- formatos: 689 PDF, 28 DOC e 21 DOCX (minutas-padrão da PGE-RJ no formato original). Os atos federais são cópias em PDF de páginas HTML oficiais (sufixo `CopiaHTML`); os estaduais são recortes das edições oficiais do DOERJ ou arquivos do portal da PGE-RJ;
+- varredura temática do DOERJ concluída (48 expressões, 2009–2023): 19.689 matérias triadas, com decisão registrada em `Triagem_Lote2_DOERJ.csv` (157 incluídas);
+- 19 normas ou anexos identificados e não localizados; 382 atos examinados e excluídos com justificativa, além das matérias descartadas na triagem;
+- fontes inacessíveis neste ambiente (SEFAZ-RJ, TCE-RJ, ALERJ, DOU, CGE-RJ, Manual SIAFI) estão listadas como pendências no relatório. O levantamento **não é exaustivo**; a cobertura alcançada está no [relatório da Etapa 2](04_Documentacao_Complementar/Levantamento_Integrado_2009_2023/Relatorio_Etapa2.md).
 
 ## Categorias que aguardam alimentação
 
 - Banco Mundial (6 subpastas): não pesquisado. Esta etapa não pesquisou nem incorporou documentos do Banco Mundial.
-- Lote 2 (resoluções da SEFAZ-RJ e outros atos do DOERJ) e Lote 3 (fontes complementares) da Etapa 2: ver o [controle de progresso](04_Documentacao_Complementar/Levantamento_Integrado_2009_2023/Controle_de_Progresso.md).
+- Pendências de acesso e de conferência da Etapa 2: ver o item 18 do [relatório da Etapa 2](04_Documentacao_Complementar/Levantamento_Integrado_2009_2023/Relatorio_Etapa2.md).
 
 ## Limitações documentais do levantamento estadual
 
