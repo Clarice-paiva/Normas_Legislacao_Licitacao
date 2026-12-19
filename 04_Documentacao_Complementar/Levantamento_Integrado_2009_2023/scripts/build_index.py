@@ -208,11 +208,12 @@ EXEC = "02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ"
 LIC = "01_Normas_Licitacao/02_Estadual_RJ"
 res = []
 for f in ["rj_reinc_result.json", "rj_pre2009_result.json", "rj_batch3_result.json", "rj_batch4_result.json",
-          "rj_batch5_result.json", "rj_batch6_result.json"]:
+          "rj_batch5_result.json", "rj_batch6_result.json", "rj_batch7_all_result.json"]:
     if os.path.exists(f"{W}/{f}"):
         for r in json.load(open(f"{W}/{f}")):
             r["_lote"] = f
             res.append(r)
+B7 = json.load(open(f"{W}/rj_batch7_eixos.json"))  # Lote 2: eixo atribuído na triagem manual
 reinc_desc = {l.split("\t")[0]: l.rstrip("\n").split("\t")[3] for l in open(f"{W}/rj_reinc.tsv")}
 seen = set()
 for r in res:
@@ -247,7 +248,17 @@ for r in res:
     anexo_ref = bool(re.search(r"\b(?:conforme|constante|na forma|nos termos|previst[oa]s?|integrante|consoante|do|no|ao|em)\s+(?:o\s+|ao\s+|do\s+)?Anexos?\b", seg_ato, re.I))
     desc = (reinc_desc.get(num) or r.get("descricao") or "").lower()
     # classificação
-    if is_lei:
+    lote2 = r.get("_lote") == "rj_batch7_all_result.json"
+    if lote2:
+        eixo = B7[num]
+        area = EXEC if eixo.startswith("C") else LIC
+        if is_lei:
+            sub = "01_Leis"
+        elif is_dec:
+            sub = "02_Decretos" if area == EXEC else "02_Decretos/Decretos_Estaduais_RJ_Etapa2_Complementares"
+        else:
+            sub = "04_Resolucoes"
+    elif is_lei:
         area, eixo = LIC, ("E" if num in ("5.427", "6.450") else "B")
         sub = "01_Leis"
     elif is_dec:
@@ -276,7 +287,7 @@ for r in res:
         status = "Integralmente validado - texto integral do ato no DOERJ (do cabeçalho ao marcador Id)"
     origem = ("Reincorporado da lista de excluídas da etapa anterior" if num in reinc_desc or num in ("41.203", "41.368") else "Novo nesta etapa")
     eix = [e for e in eixo.split(";")]
-    kind_t = {"DECRETO": "Decreto", "LEI": "Lei"}.get(kind, esp.title().replace("Seplag", "SEPLAG").replace("Seccg", "SECCG").replace("Cge", "CGE").replace("Pge/Seplag", "PGE/SEPLAG"))
+    kind_t = {"DECRETO": "Decreto", "LEI": "Lei"}.get(kind, esp.title().replace("Seplag", "SEPLAG").replace("Seccg", "SECCG").replace("Cge", "CGE").replace("Pge/Seplag", "PGE/SEPLAG").replace("Sefaz", "SEFAZ").replace("Pge", "PGE"))
     orgao = {"DECRETO": "Governador do Estado do Rio de Janeiro", "LEI": "Assembleia Legislativa / Governador do Estado do Rio de Janeiro"}.get(kind, kind.replace("RESOLUÇÃO", "").replace("CONJUNTA", "").strip() + " (RJ)")
     did = ("RJ-" + {"DECRETO": "DEC", "LEI": "LEI"}.get(kind, "RES-" + kind.split()[-1].replace("/", "-")) + f"-{num.replace('.', '')}-{ano}")
     ap, asec = temas(em + " " + (reinc_desc.get(num) or r.get("descricao") or ""))
@@ -298,7 +309,9 @@ for r in res:
            "Hash SHA-256": sha(dest), "Origem no levantamento": origem,
            "Área do acervo": "Execução orçamentária e financeira" if area == EXEC else "Licitações e contratos",
            "Observações": ("Ementa transcrita da extração de texto do PDF, com espaçamento irregular de origem; conferir no documento. " if garbled else "") + (f"Recorte das páginas {r.get('paginas')} da edição (PDF integral da edição: SHA-256 {r.get('pdf_edicao_sha256', '')}). Lista de edições: {r.get('lista_url', '')}."
-                           + (" Anterior a 2009: Parte I do DOERJ digital disponível no portal IOERJ a partir de 03/03/2008." if ano < "2009" else ""))})
+                           + (" Anterior a 2009: Parte I do DOERJ digital disponível no portal IOERJ a partir de 03/03/2008." if ano < "2009" else "")
+                           + (" Identificado no Lote 2 (varredura temática do DOERJ por expressão exata)." if lote2 else "")
+                           + (" Número conforme impresso no cabeçalho do DOERJ (47.4887); provável erro tipográfico; número correto não confirmado." if num == "47.4887" else ""))})
 
 # Retificações das Resoluções SEPLAG 179 e 180/2023 (páginas do DOERJ hospedadas no portal oficial REDELOG/SEPLAG)
 for n in ("179", "180"):

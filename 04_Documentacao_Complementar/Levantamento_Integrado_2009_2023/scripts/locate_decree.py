@@ -17,10 +17,11 @@ def pages_text(pdf):
     return out.split("\f")
 
 
-def find(num, start, days, out_pdf, kind="DECRETO"):
-    n = num.replace(".", "")
+def find(num, start, days, out_pdf, kind="DECRETO", exigir_data=True, num_impresso=None):
+    n = (num_impresso or num).replace(".", "")
     k = r"\s?".join(kind)
-    pat = re.compile(r"\*?\s*" + k + r"\s+N[º°o\.\s]*\s*" + n[:-3] + r"\.?\s?" + n[-3:] + r"(?!\d)", re.I)
+    numpat = re.escape(num_impresso) if num_impresso else (n[:-3] + r"\.?\s?" + n[-3:])
+    pat = re.compile(r"\*?\s*" + k + r"\s+N[º°o\.\s]*\s*" + numpat + r"(?!\d)", re.I)
     d0 = datetime.date(int(start[:4]), int(start[4:6]), int(start[6:]))
     for k in range(days):
         d = (d0 + datetime.timedelta(days=k)).strftime("%Y%m%d")
@@ -35,7 +36,7 @@ def find(num, start, days, out_pdf, kind="DECRETO"):
                     continue
                 # Ignora citações: o cabeçalho deve ser seguido de "DE <dia>" próximo
                 tail = t[m.end():m.end() + 60]
-                if not re.match(r"\s*,?\s*DE\s+\d", tail, re.I):
+                if exigir_data and not re.match(r"\s*,?\s*(?:DE\s+)?\d{1,2}\s+DE\s", tail, re.I) and not re.match(r"\s*,?\s*DE\s+\d", tail, re.I):
                     continue
                 star = t[max(0, m.start() - 3):m.start() + 1].strip().startswith("*")
                 # fim do ato: primeira ocorrência de "Id:" depois do cabeçalho

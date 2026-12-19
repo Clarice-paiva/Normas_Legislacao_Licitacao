@@ -15,15 +15,9 @@ Arquivo permanente de controle. Atualizado a cada lote e a cada commit. Horário
 | 3 | Fontes estaduais complementares (REDELOG cadernos, PGE-RJ, CGE-RJ, manuais SIAFE-Rio) e fontes federais de execução (Tesouro/SIAFI) | Não iniciado |
 | 4 | Revisão final, relatório definitivo e atualização do PR | Não iniciado |
 
-## Achados do Lote 2 ainda não incorporados
+## Lote 2: situação da incorporação
 
-Identificados na primeira extração e **ainda não conferidos nem incorporados** ao índice (não constam como documentos do acervo):
-
-- Decreto 45.566/2016 (encerramento do exercício de 2015, alteração);
-- Decreto 46.566/2019 (programação orçamentária e financeira de 2019);
-- Resoluções SEFAZ 619/2013, 937/2015 e 983/2016 (cota financeira);
-- Resoluções SEFAZ 210/2018 e 119/2020 (programação financeira e cronograma de desembolso);
-- Resoluções SEFAZ 213/2018 e 357/2018 (procedimentos de pagamento).
+Os achados da primeira extração foram conferidos e incorporados ao índice. A exceção é a Resolução SEFAZ 213/2018, excluída porque trata de metas do PPA. A triagem continua à medida que a busca e o download das edições avançam.
 
 ## Histórico
 
@@ -33,4 +27,6 @@ Identificados na primeira extração e **ainda não conferidos nem incorporados*
 | 18/12/2026 23:25 | Autorização para baixar normas federais com cabeçalho de navegador (Planalto e gov.br bloqueiam clientes sem esse cabeçalho) |
 | 18/12/2026 | Busca temática por palavras soltas interrompida (resultados excessivos); registrada como `doerj_busca_etapa2_palavras_soltas_interrompida.jsonl` e reiniciada com expressões entre aspas |
 | 19/12/2026 00:25 | Índice consolidado gerado (409 documentos, 397 normas); verificação de integridade sem divergências |
-| 19/12/2026 | Commit intermediário e PR intermediário (ver relatório) |
+| 19/12/2026 00:28 | Commit intermediário e PR intermediário nº 3 |
+| 19/12/2026 00:45 | Busca temática retomada após interrupção dos processos (consultas já registradas são puladas; nenhuma consulta foi refeita ou apagada) |
+| 19/12/2026 | Lote 2, parcial: 4.458 matérias extraídas e triadas (`Triagem_Lote2_DOERJ.csv`); 51 atos incluídos (resoluções SEFAZ de cota e programação financeira, decretos de programação orçamentária e encerramento de exercício, controle interno, leis de contratações emergenciais, resoluções PGE de minutas-padrão) |

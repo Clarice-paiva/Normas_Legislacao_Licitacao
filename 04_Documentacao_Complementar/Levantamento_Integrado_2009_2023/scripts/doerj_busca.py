@@ -39,9 +39,20 @@ def parse(p):
 
 if __name__ == "__main__":
     terms = [t.strip() for t in open(sys.argv[1]) if t.strip()]
-    a0, a1, out = int(sys.argv[2]), int(sys.argv[3]), open(sys.argv[4], "a")
+    a0, a1 = int(sys.argv[2]), int(sys.argv[3])
+    feitos = set()
+    try:
+        for l in open(sys.argv[4]):
+            j = json.loads(l)
+            if j.get("mes") in ("", 12):
+                feitos.add((j["termo"], j["ano"]))
+    except FileNotFoundError:
+        pass
+    out = open(sys.argv[4], "a")
     for term in terms:
         for ano in range(a0, a1 + 1):
+            if (term, ano) in feitos:
+                continue  # retomada após interrupção: consulta já registrada
             p = query(term, ano)
             n, hits = parse(p)
             if n >= 100 or len(hits) >= 100:

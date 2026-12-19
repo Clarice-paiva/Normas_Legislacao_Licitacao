@@ -51,8 +51,10 @@ open(f"{OUT}/Indice_Documental_Consolidado.md", "w").write("\n".join(md))
 
 # ---- manifesto da Etapa 2 (arquivos novos, não rastreados ou alterados) ----
 st = subprocess.run(["git", "-C", REPO, "status", "--porcelain", "-uall"], capture_output=True, text=True).stdout.splitlines()
-new = sorted(l[3:] for l in st if l.startswith("??"))
-mod = sorted(l[3:] for l in st if not l.startswith("??"))
+BASE = "5f5e54f"  # main antes da Etapa 2 (merge do PR 2)
+added = subprocess.run(["git", "-C", REPO, "diff", "--name-only", "--diff-filter=A", BASE, "HEAD"], capture_output=True, text=True).stdout.splitlines()
+new = sorted(set(l[3:] for l in st if l.startswith("??")) | set(added))
+mod = sorted(set(l[3:] for l in st if not l.startswith("??")) | set(subprocess.run(["git", "-C", REPO, "diff", "--name-only", "--diff-filter=MDR", BASE], capture_output=True, text=True).stdout.splitlines()))
 def h(p):
     return hashlib.sha256(open(f"{REPO}/{p}", "rb").read()).hexdigest()
 pdfs = [p for p in new if p.endswith(".pdf")]
