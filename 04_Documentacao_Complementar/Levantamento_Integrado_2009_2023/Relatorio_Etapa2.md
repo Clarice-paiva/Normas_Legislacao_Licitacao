@@ -35,12 +35,12 @@ Documentos relacionados: [Metodologia](Metodologia_Etapa2.md) · [Controle de pr
 | Lei Complementar | 5 | 1 |
 | Portaria Normativa | 5 | — |
 | Resolução CGE | — | 4 |
-| Medida Provisória | 3 | — |
 | Resolução SECCG | — | 3 |
+| Medida Provisória | 3 | — |
 | Resolução Secc | — | 2 |
 | Decreto-Lei | 1 | — |
-| Portaria Interministerial | 1 | — |
 | Resolução | 1 | — |
+| Portaria Interministerial | 1 | — |
 
 Natureza: 273 normas jurídicas, 380 atos administrativos normativos e 85 documentos de orientação (minutas-padrão, enunciados e orientações administrativas da PGE-RJ).
 
@@ -170,18 +170,18 @@ Nenhum documento de fonte secundária não oficial foi incorporado (o site leise
 ## 15. Lacunas
 
 - **SEFAZ-RJ:** o portal (www.fazenda.rj.gov.br) devolve página antibot neste ambiente. As resoluções da SEFAZ de cota, programação financeira, pagamentos e encerramento foram obtidas pelo DOERJ, mas manuais e normas operacionais do SIAFE-Rio publicados só no portal da SEFAZ não foram consultados.
-- **Tesouro Nacional:** o Manual SIAFI (conteudo.tesouro.gov.br) está fora da lista de acesso deste ambiente; o MCASP não foi localizado nas páginas acessíveis do gov.br e do Tesouro Transparente.
+- **Tesouro Nacional:** o Manual SIAFI (conteudo.tesouro.gov.br) foi liberado no ambiente, mas o site respondeu HTTP 503; o MCASP não foi localizado nas páginas acessíveis do gov.br e do Tesouro Transparente.
 - **TCE-RJ:** conexão recusada; deliberações e atos normativos não pesquisados.
 - **ALERJ:** base de legislação indisponível (HTTP 503).
 - **DOU (in.gov.br):** redirecionamento; os atos federais foram obtidos no Planalto e no gov.br, sem conferência com o DOU.
-- **CGE-RJ:** www.cge.rj.gov.br e sisged.cge.rj.gov.br estão fora da lista de acesso deste ambiente; atos da CGE foram obtidos pelo DOERJ.
+- **CGE-RJ:** depois da liberação, www.cge.rj.gov.br redireciona ao portal já consultado (só atos de ouvidoria, transparência e LGPD) e o SISGED exige login; atos da CGE foram obtidos pelo DOERJ.
 - **DOERJ:** a busca textual devolve no máximo 100 resultados por consulta (desdobrada por mês quando necessário) e não aceita números; portarias e despachos não foram extraídos na varredura temática (volume e baixa pertinência normativa); a Parte I digital só existe desde 03/03/2008.
 - **PGE-RJ:** manuais (carregados em 12/2024, sem data de edição demonstrada) e pareceres referenciais (versões de 2025/2026) não foram incorporados; checklists não foram listados na página.
 - **Federal:** portarias da STN/SOF e normas de execução orçamentária fora do catálogo do gov.br/compras têm cobertura limitada aos atos selecionados no Planalto.
 
 ## 16. Fontes consultadas
 
-São 8.006 registros em `Registro_de_Buscas_Etapa2.csv`, com IDs `E2-…`. O registro da etapa anterior (6.661 linhas) foi preservado e não foi duplicado. Registros por fonte:
+São 8.009 registros em `Registro_de_Buscas_Etapa2.csv`, com IDs `E2-…`. O registro da etapa anterior (6.661 linhas) foi preservado e não foi duplicado. Registros por fonte:
 
 | Fonte | Registros |
 |---|---:|
@@ -219,6 +219,9 @@ São 8.006 registros em `Registro_de_Buscas_Etapa2.csv`, com IDs `E2-…`. O reg
 | PGE-RJ - Legislação e regulamentação interna: Resoluções (lista do portal) | 1 |
 | PGE-RJ - Legislação correlata | 1 |
 | PGE-RJ - Checklists | 1 |
+| CGE-RJ (www.cge.rj.gov.br, liberado em 19/12/2026) | 1 |
+| CGE-RJ - SISGED (sisged.cge.rj.gov.br, liberado em 19/12/2026) | 1 |
+| Tesouro Nacional - Manual SIAFI (conteudo.tesouro.gov.br, liberado em 19/12/2026) | 1 |
 | SEFAZ-RJ | 1 |
 | TCE-RJ | 1 |
 | ALERJ - base de legislação estadual | 1 |
@@ -234,7 +237,7 @@ São 8.006 registros em `Registro_de_Buscas_Etapa2.csv`, com IDs `E2-…`. O reg
 
 ## 18. Pendências
 
-1. **Acesso:** SEFAZ-RJ (antibot), TCE-RJ, ALERJ, DOU, www.cge.rj.gov.br, sisged.cge.rj.gov.br e conteudo.tesouro.gov.br. A liberação dos três últimos hosts depende de autorização na configuração do ambiente; os demais bloqueiam o acesso automatizado.
+1. **Acesso:** SEFAZ-RJ (antibot), TCE-RJ, ALERJ e DOU bloqueiam o acesso automatizado; o SISGED da CGE-RJ exige login; o Manual SIAFI (Tesouro) respondeu HTTP 503.
 2. Confirmar a vigência em 31/12/2023 dos Decretos 46.991/2020 e 47.051/2020 (pendência herdada).
 3. Situação de vigência dos atos federais em que a página não indica revogação (ver coluna "Situação no período").
 4. Conferir manualmente o texto integral dos enunciados da PGE-RJ e os anexos dos atos marcados como "Parcialmente validado".
