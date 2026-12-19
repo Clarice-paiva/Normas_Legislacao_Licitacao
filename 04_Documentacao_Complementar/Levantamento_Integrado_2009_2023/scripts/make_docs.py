@@ -44,6 +44,10 @@ for (area, esf), lst in sorted(grp.items()):
         em = em[:220] + ("…" if len(em) > 220 else "")
         p = r["Caminho no repositório"]
         link = f"[{os.path.basename(p)}](../../{p})" if p else ""
+        if p and p.lower().endswith((".doc", ".docx")):
+            cpl = os.path.dirname(p) + "/Copias_PDF_Leitura/" + os.path.basename(p).rsplit(".", 1)[0] + "_CopiaLeitura.pdf"
+            if os.path.exists(f"{REPO}/{cpl}"):
+                link += f" ([ler em PDF](../../{cpl}))"
         eixo = "; ".join(e.split(" ")[0] for e in r["Eixo temático (A-E)"].split("; "))
         md.append(f"| {r['Título']} | {em} | {eixo} | {stat(r['Status de validação'])} | {link} |")
     md.append("")
@@ -58,7 +62,7 @@ _base_files = set(subprocess.run(["git", "-C", REPO, "ls-tree", "-r", "--name-on
 mod = sorted((set(l[3:] for l in st if not l.startswith("??")) & _base_files) | set(subprocess.run(["git", "-C", REPO, "diff", "--name-only", "--diff-filter=MDR", BASE], capture_output=True, text=True).stdout.splitlines()))
 def h(p):
     return hashlib.sha256(open(f"{REPO}/{p}", "rb").read()).hexdigest()
-pdfs = [p for p in new if p.lower().endswith((".pdf", ".doc", ".docx"))]
+pdfs = [p for p in new if p.lower().endswith((".pdf", ".doc", ".docx")) and "/Copias_PDF_Leitura/" not in p]
 with open(f"{OUT}/MANIFESTO_SHA256_Etapa2.txt", "w") as f:
     for p in pdfs:
         f.write(f"{h(p)}  {p}\n")

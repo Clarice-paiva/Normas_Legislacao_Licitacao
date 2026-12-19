@@ -38,9 +38,9 @@ Documentos relacionados: [Metodologia](Metodologia_Etapa2.md) · [Controle de pr
 | Resolução CGE | — | 4 |
 | Resolução SECCG | — | 3 |
 | Resolução Secc | — | 2 |
+| Portaria Interministerial | 1 | — |
 | Decreto-Lei | 1 | — |
 | Resolução | 1 | — |
-| Portaria Interministerial | 1 | — |
 
 Natureza: 304 normas jurídicas, 431 atos administrativos normativos e 85 documentos de orientação (minutas-padrão, enunciados e orientações administrativas da PGE-RJ).
 
