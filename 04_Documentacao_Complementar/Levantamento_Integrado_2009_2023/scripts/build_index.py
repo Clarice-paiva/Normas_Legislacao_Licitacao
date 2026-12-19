@@ -762,6 +762,16 @@ for r in rows:
     _novos.append(n)
 rows.extend(_novos)
 
+# Cópias em PDF, só para leitura, das minutas-padrão em DOC/DOCX (o GitHub não exibe arquivos do Word no navegador)
+for r in rows:
+    if r["Espécie normativa"] != "Minuta-padrão (PGE-RJ)":
+        continue
+    p = r["Caminho no repositório"]
+    cp = os.path.dirname(p) + "/Copias_PDF_Leitura/" + os.path.basename(p).rsplit(".", 1)[0] + "_CopiaLeitura.pdf"
+    if os.path.exists(f"{REPO}/{cp}"):
+        r["Observações"] = (r["Observações"] + " " if r["Observações"] else "") + (
+            f"Cópia em PDF só para leitura, gerada a partir do arquivo original com LibreOffice (não é documento oficial; a formatação pode diferir): {gh(f'{REPO}/{cp}')}")
+
 rows.sort(key=lambda r: (r["Esfera"], r["Área do acervo"], r["Espécie normativa"], r["Ano"], r["Número"]))
 wcsv(f"{OUT}/Indice_Documental_Consolidado.csv", rows, COLS)
 wcsv(f"{OUT}/Reavaliacao_Normas_Excluidas.csv", reav, list(reav[0].keys()))
