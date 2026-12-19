@@ -208,15 +208,18 @@ EXEC = "02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ"
 LIC = "01_Normas_Licitacao/02_Estadual_RJ"
 res = []
 for f in ["rj_reinc_result.json", "rj_pre2009_result.json", "rj_batch3_result.json", "rj_batch4_result.json",
-          "rj_batch5_result.json", "rj_batch6_result.json", "rj_batch7_all_result.json", "rj_batch8_all_result.json"]:
+          "rj_batch5_result.json", "rj_batch6_result.json", "rj_batch7_all_result.json", "rj_batch8_all_result.json", "rj_batch9_result.json"]:
     if os.path.exists(f"{W}/{f}"):
         for r in json.load(open(f"{W}/{f}")):
             r["_lote"] = f
             res.append(r)
 B7 = json.load(open(f"{W}/rj_batch7_eixos.json"))  # Lote 2: eixo atribuído na triagem manual
 B8 = json.load(open(f"{W}/rj_batch8_eixos.json"))  # Lote 2 (2ª extração): eixo por arquivo
+B8.update(json.load(open(f"{W}/rj_batch9_eixos.json")))  # Lote 3: resoluções listadas no portal da PGE-RJ, recortadas do DOERJ
 SETORIAL = {"Resolucao_SEFAZ_RJ_377_2011_Original.pdf": "Setorial (contratos e instrumentos congêneres firmados pela SEFAZ-RJ)",
             "Resolucao_SEFAZ_RJ_401_2022_Original.pdf": "Setorial (contratações da SEFAZ-RJ)",
+            "Resolucao_PGE_RJ_4128_2017_Original.pdf": "Setorial (contratações da PGE-RJ)",
+            "Resolucao_PGE_RJ_4279_2018_Original.pdf": "Setorial (contratações da PGE-RJ)",
             "Resolucao_SECCG_RJ_57_2019_Original.pdf": "Órgãos e entidades integrantes do SISGETRANSP (participantes e aderentes de atas de registro de preços)"}
 reinc_desc = {l.split("\t")[0]: l.rstrip("\n").split("\t")[3] for l in open(f"{W}/rj_reinc.tsv")}
 seen = set()
@@ -252,9 +255,10 @@ for r in res:
     anexo_ref = bool(re.search(r"\b(?:conforme|constante|na forma|nos termos|previst[oa]s?|integrante|consoante|do|no|ao|em)\s+(?:o\s+|ao\s+|do\s+)?Anexos?\b", seg_ato, re.I))
     desc = (reinc_desc.get(num) or r.get("descricao") or "").lower()
     # classificação
+    lote3 = r.get("_lote") == "rj_batch9_result.json"
     lote2 = r.get("_lote") in ("rj_batch7_all_result.json", "rj_batch8_all_result.json")
-    if lote2:
-        eixo = B8[base] if r["_lote"] == "rj_batch8_all_result.json" else B7[num]
+    if lote2 or lote3:
+        eixo = B7[num] if r["_lote"] == "rj_batch7_all_result.json" else B8[base]
         area = EXEC if eixo.startswith("C") else LIC
         if is_lei:
             sub = "01_Leis"
@@ -315,6 +319,7 @@ for r in res:
            "Observações": ("Ementa transcrita da extração de texto do PDF, com espaçamento irregular de origem; conferir no documento. " if garbled else "") + (f"Recorte das páginas {r.get('paginas')} da edição (PDF integral da edição: SHA-256 {r.get('pdf_edicao_sha256', '')}). Lista de edições: {r.get('lista_url', '')}."
                            + (" Anterior a 2009: Parte I do DOERJ digital disponível no portal IOERJ a partir de 03/03/2008." if ano < "2009" else "")
                            + (" Identificado no Lote 2 (varredura temática do DOERJ por expressão exata)." if lote2 else "")
+                           + (" Identificado no Lote 3 (lista de resoluções do portal da PGE-RJ); texto recortado da edição oficial do DOERJ." if lote3 else "")
                            + (" Número conforme impresso no cabeçalho do DOERJ (47.4887); provável erro tipográfico; número correto não confirmado." if num == "47.4887" else ""))})
 
 # Retificações das Resoluções SEPLAG 179 e 180/2023 (páginas do DOERJ hospedadas no portal oficial REDELOG/SEPLAG)
@@ -602,6 +607,7 @@ NL = [("Lei estadual nº 287, de 04/12/1979 (Código de Administração Financei
       ("Enunciado PGE-RJ nº 11 (informática e licitação), publicado em 18/11/2004", "Norma identificada mas documento integral não localizado", "Idem (2004)."),
       ("Enunciado PGE-RJ nº 17 (contratação direta com fundamento no art. 24, I e II, da Lei 8.666/93), publicado em 06/02/2007", "Norma identificada mas documento integral não localizado", "Idem (2007)."),
       ("Enunciado PGE-RJ nº 19 (competência para assinatura dos editais de licitação), publicado em 13/12/2007", "Norma identificada mas documento integral não localizado", "Idem (2007)."),
+      ("Decreto estadual nº 40.500, de 01/01/2007 (Sistema Jurídico estadual; supervisão das minutas-padrão pela PGE)", "Norma identificada mas documento integral não localizado", "Publicação anterior à Parte I digital do DOERJ (03/03/2008). O portal da PGE-RJ oferece apenas versão compilada atualizada em 2026 (fora do recorte; não incorporada)."),
       ("Anexo I do Decreto estadual nº 47.285/2020 (Central de Compras)", "Documento inacessível / não localizado", "Matéria 2271047 (edição extra de 18/09/2020) termina no art. 21 sem anexo; buscas por \"Central de Compras\" (09/2020 a 03/2021) sem anexo publicado separadamente."),
       ]
 for nome, cat, motivo in NL:

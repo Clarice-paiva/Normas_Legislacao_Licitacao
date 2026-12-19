@@ -2,8 +2,8 @@
 
 Gerado em 19/12/2026 a partir de `Indice_Documental_Consolidado.csv` (mesmo conteúdo da planilha `.xlsx`). Esta versão em Markdown traz os quadros-resumo e uma lista de consulta rápida; os campos completos (vigência, alterações, fonte, hash etc.) estão no CSV e no XLSX.
 
-- Documentos (arquivos) indexados: **682**
-- Normas distintas: **665**
+- Documentos (arquivos) indexados: **688**
+- Normas distintas: **671**
 
 ## Quadros-resumo
 
@@ -11,14 +11,14 @@ Gerado em 19/12/2026 a partir de `Indice_Documental_Consolidado.csv` (mesmo cont
 
 | Categoria | Documentos |
 |---|---:|
-| Estadual (RJ) | 438 |
+| Estadual (RJ) | 444 |
 | Federal | 244 |
 
 ### Por área do acervo
 
 | Categoria | Documentos |
 |---|---:|
-| Licitações e contratos | 534 |
+| Licitações e contratos | 540 |
 | Execução orçamentária e financeira | 148 |
 
 ### Por espécie normativa
@@ -26,8 +26,8 @@ Gerado em 19/12/2026 a partir de `Indice_Documental_Consolidado.csv` (mesmo cont
 | Categoria | Documentos |
 |---|---:|
 | Decreto | 216 |
+| Resolução PGE | 104 |
 | Instrução Normativa | 101 |
-| Resolução PGE | 98 |
 | Portaria | 53 |
 | Minuta-padrão (PGE-RJ) | 49 |
 | Lei | 36 |
@@ -54,7 +54,7 @@ Gerado em 19/12/2026 a partir de `Indice_Documental_Consolidado.csv` (mesmo cont
 
 | Categoria | Documentos |
 |---|---:|
-| Ato administrativo normativo | 336 |
+| Ato administrativo normativo | 342 |
 | Norma jurídica (decreto) | 120 |
 | Norma jurídica (decreto regulamentar) | 96 |
 | Documento de orientação (minuta-padrão) | 49 |
@@ -68,17 +68,17 @@ Gerado em 19/12/2026 a partir de `Indice_Documental_Consolidado.csv` (mesmo cont
 
 | Categoria | Documentos |
 |---|---:|
-| A - Planejamento, licitações e contratações | 398 |
+| A - Planejamento, licitações e contratações | 403 |
 | B - Formalização e execução contratual | 159 |
 | C - Execução orçamentária e financeira | 150 |
-| E - Governança, controle e responsabilização | 51 |
+| E - Governança, controle e responsabilização | 54 |
 | D - Sistemas | 47 |
 
 ### Por origem no levantamento
 
 | Categoria | Documentos |
 |---|---:|
-| Novo nesta etapa | 541 |
+| Novo nesta etapa | 547 |
 | Etapa anterior (reaproveitado) | 101 |
 | Reincorporado da lista de excluídas da etapa anterior | 40 |
 
@@ -87,7 +87,7 @@ Gerado em 19/12/2026 a partir de `Indice_Documental_Consolidado.csv` (mesmo cont
 | Categoria | Documentos |
 |---|---:|
 | Parcialmente validado | 488 |
-| Integralmente validado | 94 |
+| Integralmente validado | 100 |
 | Validado em fonte oficial | 94 |
 | Reaproveitado da etapa anterior | 5 |
 | Validado parcialmente | 1 |
@@ -96,7 +96,7 @@ Gerado em 19/12/2026 a partir de `Indice_Documental_Consolidado.csv` (mesmo cont
 
 | Categoria | Documentos |
 |---|---:|
-| Publicação original | 277 |
+| Publicação original | 283 |
 | Texto publicado no portal | 160 |
 | Arquivo disponibilizado no portal da PGE-RJ | 91 |
 | Página oficial do Planalto (pode conter texto atualizado com redações tachadas) | 55 |
@@ -115,11 +115,11 @@ Gerado em 19/12/2026 a partir de `Indice_Documental_Consolidado.csv` (mesmo cont
 
 | Ano | Documentos |
 |---|---:|
-| 2020 | 75 |
-| 2023 | 55 |
-| 2019 | 50 |
-| 2017 | 44 |
-| 2018 | 44 |
+| 2020 | 76 |
+| 2023 | 56 |
+| 2019 | 51 |
+| 2017 | 45 |
+| 2018 | 45 |
 | 2022 | 43 |
 | 2009 | 41 |
 | 2016 | 41 |
@@ -129,7 +129,7 @@ Gerado em 19/12/2026 a partir de `Indice_Documental_Consolidado.csv` (mesmo cont
 | 2015 | 33 |
 | 2021 | 33 |
 | 2014 | 29 |
-| 2010 | 24 |
+| 2010 | 25 |
 | 2008 | 9 |
 | 2005 | 7 |
 | 2001 | 6 |
@@ -313,7 +313,7 @@ Os links levam ao arquivo dentro do repositório (caminho relativo a partir dest
 | PORTARIA INTERMINISTERIAL Nº 441, DE 20 DE NOVEMBRO DE 2014 | [Trecho inicial do texto; a página não traz ementa destacada] OS MINISTROS DE ESTADO DO PLANEJAMENTO, ORÇAMENTO E GESTÃO E DA FAZENDA , no uso das atribuições que lhes confere o parágrafo único do art. 2º do Decreto nº 5… | C | Parcialmente validado | [Federal_Portaria_Interministerial_441_2014_CopiaHTML.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/01_Federal/05_Portarias/Federal_Portaria_Interministerial_441_2014_CopiaHTML.pdf) |
 | PORTARIA NORMATIVA MF Nº 1.344, DE 31 DE OUTUBRO DE 2023 - Revoga a Portaria MF n.º 95, de 19 de abril de 2002 | Fixa limites financeiros para as despesas processadas por suprimento de fundos. | C | Parcialmente validado | [Federal_Portaria_Normativa_MF_1344_2023_CopiaHTML.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/01_Federal/05_Portarias/Federal_Portaria_Normativa_MF_1344_2023_CopiaHTML.pdf) |
 
-### Licitações e contratos — Estadual (RJ) (323)
+### Licitações e contratos — Estadual (RJ) (329)
 
 | Norma | Ementa (resumida) | Eixo | Status | Arquivo |
 |---|---|---|---|---|
@@ -537,6 +537,7 @@ Os links levam ao arquivo dentro do repositório (caminho relativo a partir dest
 | Resolução PGE nº 2.798, de 27/04/2010 | APROVA MINUTA-PADRÃO DE EDITAL DE TOMADA DE PREÇOS PARA CONTRATAÇÃO DE COMPRAS PELA ADMINISTRAÇÃO PÚBLICA ESTADUAL. (P-04/10) | A; B | Parcialmente validado | [Resolucao_PGE_RJ_2798_2010_PortalPGE.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/04_Resolucoes/PGE_Minutas_Padrao/Resolucao_PGE_RJ_2798_2010_PortalPGE.pdf) |
 | Resolução PGE nº 2.799, de 27/04/2010 | APROVA MINUTA-PADRÃO DE EDITAL DE CARTA-CONVITE PARA A CONTRATAÇÃO DE SERVIÇOS PELA ADMINISTRAÇÃO PÚBLICA ESTADUAL. (P-05/10) | A; B | Parcialmente validado | [Resolucao_PGE_RJ_2799_2010_PortalPGE.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/04_Resolucoes/PGE_Minutas_Padrao/Resolucao_PGE_RJ_2799_2010_PortalPGE.pdf) |
 | Resolução PGE nº 2.800, de 27/04/2010 | APROVA MINUTA-PADRÃO DE EDITAL DE CARTA-CONVITE PARA CONTRATAÇÃO DE COMPRAS PELA ADMINISTRAÇÃO PÚBLICA ESTADUAL. (P-06/10) | A; B | Parcialmente validado | [Resolucao_PGE_RJ_2800_2010_PortalPGE.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/04_Resolucoes/PGE_Minutas_Padrao/Resolucao_PGE_RJ_2800_2010_PortalPGE.pdf) |
+| Resolução PGE nº 2.818, de 01/06/2010 | DISPÕE SOBRE A ATIVIDADE CONSULTIVA DA PROCURADORIA GERAL DO ESTADO. | E | Integralmente validado | [Resolucao_PGE_RJ_2818_2010_Original.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/04_Resolucoes/Resolucao_PGE_RJ_2818_2010_Original.pdf) |
 | Resolução PGE nº 2.838, de 14/07/2010 | [ementa não extraída automaticamente; ver documento] | A | Parcialmente validado | [Resolucao_PGE_RJ_2838_2010_PortalPGE.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/04_Resolucoes/PGE_Minutas_Padrao/Resolucao_PGE_RJ_2838_2010_PortalPGE.pdf) |
 | Resolução PGE nº 2.839, de 14/07/2010 | [ementa não extraída automaticamente; ver documento] | A | Parcialmente validado | [Resolucao_PGE_RJ_2839_2010_PortalPGE.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/04_Resolucoes/PGE_Minutas_Padrao/Resolucao_PGE_RJ_2839_2010_PortalPGE.pdf) |
 | Resolução PGE nº 2.946, de 06/04/2011 | APROVA A INCLUSÃO DE CLÁUSULA PADRÃO DE HABILITAÇÃO NOS EDITAIS DE LICITAÇÃO DE CONCORRÊNCIA, TOMADA DE PREÇOS, CONVITE E PREGÃO, PARA AQUISIÇÃO DE BENS E SERVIÇOS | A | Parcialmente validado | [Resolucao_PGE_RJ_2946_2011_PortalPGE.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/04_Resolucoes/PGE_Minutas_Padrao/Resolucao_PGE_RJ_2946_2011_PortalPGE.pdf) |
@@ -603,21 +604,26 @@ Os links levam ao arquivo dentro do repositório (caminho relativo a partir dest
 | Resolução PGE nº 4.146, de 16/10/2017 | PROMOVE ALTERAÇÕES NAS MINUTAS-PADRÃO DE EDITAIS ONDE SEJA ESTABELECIDA A REALIZAÇÃO DE VISTORIA TÉCNICA | A | Parcialmente validado | [Resolucao_PGE_RJ_4146_2017_PortalPGE.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/04_Resolucoes/PGE_Minutas_Padrao/Resolucao_PGE_RJ_4146_2017_PortalPGE.pdf) |
 | Resolução PGE nº 4.148, de 24/10/2017 | [ementa não extraída automaticamente; ver documento] | A | Parcialmente validado | [Resolucao_PGE_RJ_4148_2017_PortalPGE.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/04_Resolucoes/PGE_Minutas_Padrao/Resolucao_PGE_RJ_4148_2017_PortalPGE.pdf) |
 | Resolução PGE nº 4.163, de 27/12/2017 | INCLUI DISPOSITIVOS NAS MINUTASPADRÃO DE EDITAL E DE CONTRATO | A; B | Parcialmente validado | [Resolucao_PGE_RJ_4163_2017_PortalPGE.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/04_Resolucoes/PGE_Minutas_Padrao/Resolucao_PGE_RJ_4163_2017_PortalPGE.pdf) |
+| Resolução PGE nº 4128, de 05/09/2017 | REGULAMENTA A FASE PREPARATÓRIA DAS CONTRATAÇÕES, NO ÂMBITO DA PROCURADORIA GERAL DO ESTADO DO RIO DE JANEIRO. | A | Integralmente validado | [Resolucao_PGE_RJ_4128_2017_Original.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/04_Resolucoes/Resolucao_PGE_RJ_4128_2017_Original.pdf) |
 | Resolução PGE nº 4.202, de 17/04/2018 | INCLUI E EXCLUI DISPOSITIVOS NAS MINUTAS-PADRÃO DE EDITAL E DE CONTRATO | A; B | Parcialmente validado | [Resolucao_PGE_RJ_4202_2018_PortalPGE.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/04_Resolucoes/PGE_Minutas_Padrao/Resolucao_PGE_RJ_4202_2018_PortalPGE.pdf) |
 | Resolução PGE nº 4.212, de 21/05/2018 | DESPACHOS DA CHEFE DE 21.05.2018 APROVA MINUTA-PADRÃO COMPROMISSÓRIA PROCESSO Nº E-18/450596/2007 - EUGENIO KUNDERT RANEVSKY, Identidade Funcional 2866508-2. CONCEDO 03 (três) meses de licença especial relativa ao períod… | A | Parcialmente validado | [Resolucao_PGE_RJ_4212_2018_PortalPGE.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/04_Resolucoes/PGE_Minutas_Padrao/Resolucao_PGE_RJ_4212_2018_PortalPGE.pdf) |
 | Resolução PGE nº 4.236, de 23/07/2018 | ALTERA AS MINUTAS-PADRÃO DE EDITAL DE PREGÃO E DE CONTRATOS DE PRESTAÇÃO DE SERVIÇOS E DE AQUISIÇÕES, NA FORMA QUE MENCIONA | A; B | Parcialmente validado | [Resolucao_PGE_RJ_4236_2018_PortalPGE.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/04_Resolucoes/PGE_Minutas_Padrao/Resolucao_PGE_RJ_4236_2018_PortalPGE.pdf) |
 | Resolução PGE nº 4.269, de 24/09/2018 | ALTERA A REDAÇÃO DE DISPOSITIVOS REFERENTES À COMPROVAÇÃO DA REGULARIDADE FISCAL E TRABALHISTA DAS MICROEMPRESAS E EMPRESAS DE PEQUENO PORTE NAS MINUTAS-PADRÃO DE EDITAL | A | Parcialmente validado | [Resolucao_PGE_RJ_4269_2018_PortalPGE.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/04_Resolucoes/PGE_Minutas_Padrao/Resolucao_PGE_RJ_4269_2018_PortalPGE.pdf) |
 | Resolução PGE nº 4.296, de 27/11/2018 | ALTERA A RESOLUÇÃO PGE Nº 3.735/2015 PARA MODIFICAR DISPOSITIVO DAS MINUTAS-PADRÃO DE EDITAL RELATIVO À DEMONSTRAÇÃO DA REGULARIDADE FISCAL E TRABALHISTA, NA FORMA QUE MENCIONA | A | Parcialmente validado | [Resolucao_PGE_RJ_4296_2018_PortalPGE.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/04_Resolucoes/PGE_Minutas_Padrao/Resolucao_PGE_RJ_4296_2018_PortalPGE.pdf) |
 | Resolução PGE nº 4.308, de 14/12/2018 | ALTERA DISPOSITIVOS EM MINUTASPADRÃO DE EDITAL E DE CONTRATO QUE TRATAM DA PARTICIPAÇÃO DE COOPERATIVAS DE TRABALHO NAS LICITAÇÕES PÚBLICAS | A; B | Parcialmente validado | [Resolucao_PGE_RJ_4308_2018_PortalPGE.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/04_Resolucoes/PGE_Minutas_Padrao/Resolucao_PGE_RJ_4308_2018_PortalPGE.pdf) |
+| Resolução PGE nº 4279, de 18/10/2018 | ALTERA A RESOLUÇÃO PGE Nº 4.128/2017, QUE REGULAMENTA A FASE PREPARATÓRIA DAS CONTRATAÇÕES NO ÂMBITO DA PROCURADORIA GERAL DO ESTADO DO RIO DE JANEIRO. | A | Integralmente validado | [Resolucao_PGE_RJ_4279_2018_Original.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/04_Resolucoes/Resolucao_PGE_RJ_4279_2018_Original.pdf) |
 | Resolução PGE nº 4.346, de 30/01/2019 | ALTERA DISPOSIÇÕES DAS MINUTASPADRÃO DE EDITAIS DE LICITAÇÃO RELATIVOS ÀS OBRIGAÇÕES A SEREM CUMPRIDAS PELA VENCEDORA DO CERTAME, QUANDO DA CONTRATAÇÃO, NA QUE FORMA MENCIONA. LEI N° 7.258/2016 E LEI N° 7.753/2017 | A; B | Parcialmente validado | [Resolucao_PGE_RJ_4346_2019_PortalPGE.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/04_Resolucoes/PGE_Minutas_Padrao/Resolucao_PGE_RJ_4346_2019_PortalPGE.pdf) |
 | Resolução PGE nº 4.348, de 30/01/2019 | REVOGA AS RESOLUÇÕES PGE N°S 2.569 E 2.570, DE 14 DE JANEIRO DE 2009 | A | Parcialmente validado | [Resolucao_PGE_RJ_4348_2019_PortalPGE.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/04_Resolucoes/PGE_Minutas_Padrao/Resolucao_PGE_RJ_4348_2019_PortalPGE.pdf) |
 | Resolução PGE nº 4.447, de 09/09/2019 | ALTERA DISPOSITIVOS DAS MINUTASPADRÃO DE EDITAIS DE LICITAÇÃO E DE CONTRATOS RELATIVOS ÀS CONDIÇÕES DE PARTICIPAÇÃO, APLICAÇÃO DE SANÇÕES E PENALIDADES E ITEM DA O K RESOLUÇÃO PGE N° 3603/2014, NA FORMA QUE MENCIONA | A; B | Parcialmente validado | [Resolucao_PGE_RJ_4447_2019_PortalPGE.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/04_Resolucoes/PGE_Minutas_Padrao/Resolucao_PGE_RJ_4447_2019_PortalPGE.pdf) |
 | Resolução PGE nº 4345, de 30/01/2019 | ALTERA DISPOSIÇÕES DAS MINUTAS-PADRÃO DE EDITAIS DE LICITAÇÃO E DE CONTRATOS RELATIVOS À PARTICIPAÇÃO DE CONSÓRCIOS, PREÇO OFERTADO PELA LICITANTE, GARANTIA E ACEITAÇÃO DO OBJETO DO CONTRATO, NA FORMA QUE MENCIONA. | A | Integralmente validado | [Resolucao_PGE_RJ_4345_2019_Original.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/04_Resolucoes/Resolucao_PGE_RJ_4345_2019_Original.pdf) |
 | Resolução PGE nº 4459, de 02/09/2019 | Consulta pública de cláusula-padrão sobre prazo de pedido de reajuste nas minutas-padrão [resumo do levantamento; ementa oficial não extraída automaticamente] | A; B | Integralmente validado | [Resolucao_PGE_RJ_4459_2019_Original.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/04_Resolucoes/Resolucao_PGE_RJ_4459_2019_Original.pdf) |
+| Resolução PGE nº 4475, de 14/11/2019 | REGULAMENTA A ELABORAÇÃO E UTILIZAÇÃO DE PARECERES REFERENCIAIS NO ÂMBITO DO SISTEMA JURÍDICO ESTADUAL. | A; E | Integralmente validado | [Resolucao_PGE_RJ_4475_2019_Original.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/04_Resolucoes/Resolucao_PGE_RJ_4475_2019_Original.pdf) |
 | Resolução PGE nº 4.506, de 31/01/2020 | [ementa não extraída automaticamente; ver documento] | A | Parcialmente validado | [Resolucao_PGE_RJ_4506_2020_PortalPGE.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/04_Resolucoes/PGE_Minutas_Padrao/Resolucao_PGE_RJ_4506_2020_PortalPGE.pdf) |
 | Resolução PGE nº 4496, de 14/01/2020 | Consulta pública de cláusulas-padrão (Lei 6.019/1974 e Simples Nacional) nas minutas-padrão [resumo do levantamento; ementa oficial não extraída automaticamente] | A; B | Integralmente validado | [Resolucao_PGE_RJ_4496_2020_Original.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/04_Resolucoes/Resolucao_PGE_RJ_4496_2020_Original.pdf) |
+| Resolução PGE nº 4516, de 20/02/2020 | DISCIPLINA E AMPLIA A COMPETÊNCIA DA PROCURADORIA DE SERVIÇOS DE SAÚDE (PG-16) NOS PROCESSOS JUDICIAIS ELETRÔNICOS DISTRIBUÍDOS NO INTERIOR DO ESTADO DO RIO DE JANEIRO, E DÁ OUTRAS PROVIDÊNCIAS. | A | Integralmente validado | [Resolucao_PGE_RJ_4516_2020_Original.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/04_Resolucoes/Resolucao_PGE_RJ_4516_2020_Original.pdf) |
 | Resolução PGE nº 4.686, de 23/03/2021 | ALTERA AS MINUTAS-PADRÃO DE EDITAIS DE LICITAÇÃO DE PREGÃO ELETRÔNICO E PRESENCIAL, NA FORMA QUE MENCIONA. Art. 2º - A carta de fiança bancária deverá conter, no mínimo, os seguintes requisitos: I - valor suficiente para… | A; B | Parcialmente validado | [Resolucao_PGE_RJ_4686_2021_PortalPGE.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/04_Resolucoes/PGE_Minutas_Padrao/Resolucao_PGE_RJ_4686_2021_PortalPGE.pdf) |
 | Resolução PGE nº 4.814, de 15/02/2022 | ALTERA DISPOSIÇÕES DAS MINUTAS-PADRÃO DE EDITAIS DE LICITAÇÃO NAS MODALIDADES CONCORRÊNCIA E TOMADA DE PREÇOS RELATIVAS AO REGIME DE EXECUÇÃO, NA FORMA QUE MENCIONA. DE 10.02.2022 PROCESSO Nº SEI-330026/000064/2022 - Con… | A; B | Parcialmente validado | [Resolucao_PGE_RJ_4814_2022_PortalPGE.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/04_Resolucoes/PGE_Minutas_Padrao/Resolucao_PGE_RJ_4814_2022_PortalPGE.pdf) |
+| Resolução PGE nº 4937, de 30/03/2023 | Comissão para acompanhar a regulamentação e implantação da Lei 14.133/2021 [resumo do levantamento; ementa oficial não extraída automaticamente] | A; E | Integralmente validado | [Resolucao_PGE_RJ_4937_2023_Original.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/04_Resolucoes/Resolucao_PGE_RJ_4937_2023_Original.pdf) |
 | Resolução PGE que revoga o Enunciado PGE nº 07 — DOERJ de 15/01/2010 | Enunciado PGE nº 07: A contratação direta com fundamento no artigo 24, incisos VIII e XVI da Lei 8.666/93 somente pode ser efetivada com entidades integrantes da própria Administraç… (revogação (Resolução PGE nº 2.747/20… | A | Parcialmente validado | [PGE_RJ_Enunciado07_DOERJ_20100115.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/06_Outros_Normativos/Enunciados_Orientacoes_PGE/PGE_RJ_Enunciado07_DOERJ_20100115.pdf) |
 | Resolução SECCG nº 57, de 27/08/2019 | DEFINE OS PROCEDIMENTOS A SEREM OBSERVADOS PELOS ÓRGÃOS E ENTIDADES DO SISGETRANSP , PARTICIPANTES E ADERENTES DE ATAS DE REGISTRO DE PREÇOS REFERENTES A FORNECIMENTO DE COMBUSTÍVEIS REALIZADAS PELO ÓRGÃO CENTRAL, DO SIS… | A | Parcialmente validado | [Resolucao_SECCG_RJ_57_2019_Original.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/04_Resolucoes/Resolucao_SECCG_RJ_57_2019_Original.pdf) |
 | Resolução SECCG nº 61, de 16/09/2019 | DISCIPLINA A GESTÃO DO CADASTRO DE FORNECEDORES NO ÂMBITO DO PODER EXECUTIVO DO ESTADO DO RIO DE JANEIRO. | A; D | Parcialmente validado | [Resolucao_SECCG_RJ_61_2019_Original.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/04_Resolucoes/Resolucao_SECCG_RJ_61_2019_Original.pdf) |
