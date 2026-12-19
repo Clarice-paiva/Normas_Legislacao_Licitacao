@@ -208,12 +208,16 @@ EXEC = "02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ"
 LIC = "01_Normas_Licitacao/02_Estadual_RJ"
 res = []
 for f in ["rj_reinc_result.json", "rj_pre2009_result.json", "rj_batch3_result.json", "rj_batch4_result.json",
-          "rj_batch5_result.json", "rj_batch6_result.json", "rj_batch7_all_result.json"]:
+          "rj_batch5_result.json", "rj_batch6_result.json", "rj_batch7_all_result.json", "rj_batch8_all_result.json"]:
     if os.path.exists(f"{W}/{f}"):
         for r in json.load(open(f"{W}/{f}")):
             r["_lote"] = f
             res.append(r)
 B7 = json.load(open(f"{W}/rj_batch7_eixos.json"))  # Lote 2: eixo atribuído na triagem manual
+B8 = json.load(open(f"{W}/rj_batch8_eixos.json"))  # Lote 2 (2ª extração): eixo por arquivo
+SETORIAL = {"Resolucao_SEFAZ_RJ_377_2011_Original.pdf": "Setorial (contratos e instrumentos congêneres firmados pela SEFAZ-RJ)",
+            "Resolucao_SEFAZ_RJ_401_2022_Original.pdf": "Setorial (contratações da SEFAZ-RJ)",
+            "Resolucao_SECCG_RJ_57_2019_Original.pdf": "Órgãos e entidades integrantes do SISGETRANSP (participantes e aderentes de atas de registro de preços)"}
 reinc_desc = {l.split("\t")[0]: l.rstrip("\n").split("\t")[3] for l in open(f"{W}/rj_reinc.tsv")}
 seen = set()
 for r in res:
@@ -248,9 +252,9 @@ for r in res:
     anexo_ref = bool(re.search(r"\b(?:conforme|constante|na forma|nos termos|previst[oa]s?|integrante|consoante|do|no|ao|em)\s+(?:o\s+|ao\s+|do\s+)?Anexos?\b", seg_ato, re.I))
     desc = (reinc_desc.get(num) or r.get("descricao") or "").lower()
     # classificação
-    lote2 = r.get("_lote") == "rj_batch7_all_result.json"
+    lote2 = r.get("_lote") in ("rj_batch7_all_result.json", "rj_batch8_all_result.json")
     if lote2:
-        eixo = B7[num]
+        eixo = B8[base] if r["_lote"] == "rj_batch8_all_result.json" else B7[num]
         area = EXEC if eixo.startswith("C") else LIC
         if is_lei:
             sub = "01_Leis"
@@ -298,7 +302,7 @@ for r in res:
            "Esfera": "Estadual (RJ)", "Espécie normativa": kind_t, "Número": num, "Ano": ano,
            "Data de assinatura": data_titulo(r.get("cabecalho", "")), "Data de publicação": dmy(r["data_edicao"]), "Órgão emissor": orgao,
            "Ementa": em, "Eixo temático (A-E)": "; ".join(EIXO_NOME[e] for e in eix), "Etapas do ciclo": "; ".join(ETAPAS[e] for e in eix),
-           "Âmbito de aplicação": "Estadual (Poder Executivo do Estado do Rio de Janeiro; abrangência conforme o texto)",
+           "Âmbito de aplicação": SETORIAL.get(base, "Estadual (Poder Executivo do Estado do Rio de Janeiro; abrangência conforme o texto)"),
            "Natureza do documento": "Norma jurídica (" + ("lei" if is_lei else "decreto") + ")" if (is_lei or is_dec) else "Ato administrativo normativo",
            "Início da vigência": vig_ini, "Fim da vigência": "Não conferido",
            "Situação no período 2009-2023": ("Anterior a 2009; aplicabilidade no período indicada por remissões de atos posteriores (ver observações)" if ano < "2009"

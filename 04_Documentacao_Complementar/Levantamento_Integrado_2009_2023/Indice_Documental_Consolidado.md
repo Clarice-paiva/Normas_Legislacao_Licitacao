@@ -2,8 +2,8 @@
 
 Gerado em 19/12/2026 a partir de `Indice_Documental_Consolidado.csv` (mesmo conteúdo da planilha `.xlsx`). Esta versão em Markdown traz os quadros-resumo e uma lista de consulta rápida; os campos completos (vigência, alterações, fonte, hash etc.) estão no CSV e no XLSX.
 
-- Documentos (arquivos) indexados: **600**
-- Normas distintas: **588**
+- Documentos (arquivos) indexados: **646**
+- Normas distintas: **634**
 
 ## Quadros-resumo
 
@@ -11,50 +11,50 @@ Gerado em 19/12/2026 a partir de `Indice_Documental_Consolidado.csv` (mesmo cont
 
 | Categoria | Documentos |
 |---|---:|
-| Estadual (RJ) | 356 |
+| Estadual (RJ) | 402 |
 | Federal | 244 |
 
 ### Por área do acervo
 
 | Categoria | Documentos |
 |---|---:|
-| Licitações e contratos | 486 |
-| Execução orçamentária e financeira | 114 |
+| Licitações e contratos | 498 |
+| Execução orçamentária e financeira | 148 |
 
 ### Por espécie normativa
 
 | Categoria | Documentos |
 |---|---:|
-| Decreto | 205 |
+| Decreto | 216 |
 | Instrução Normativa | 101 |
-| Resolução PGE | 94 |
+| Resolução PGE | 98 |
 | Portaria | 53 |
 | Minuta-padrão (PGE-RJ) | 49 |
-| Lei | 35 |
+| Lei | 36 |
+| Resolução SEFAZ | 29 |
 | Resolução SEPLAG | 18 |
-| Resolução SEFAZ | 15 |
+| Resolução Conjunta SEFAZ/SEPLAG | 14 |
 | Orientação Normativa | 7 |
 | Lei Complementar | 5 |
 | Portaria Normativa | 5 |
+| Resolução CGE | 4 |
 | Medida Provisória | 3 |
-| Resolução CGE | 2 |
-| Resolução SECCG | 2 |
+| Resolução SECCG | 3 |
 | Decreto-Lei | 1 |
 | Portaria Interministerial | 1 |
 | Resolução | 1 |
 | Resolução Conjunta PGE/SEPLAG | 1 |
-| Resolução Conjunta SEFAZ/SEPLAG | 1 |
 | Resolução Conjunta SEPLAG/SEFAZ | 1 |
 
 ### Por natureza do documento
 
 | Categoria | Documentos |
 |---|---:|
-| Ato administrativo normativo | 302 |
-| Norma jurídica (decreto) | 109 |
+| Ato administrativo normativo | 336 |
+| Norma jurídica (decreto) | 120 |
 | Norma jurídica (decreto regulamentar) | 96 |
 | Documento de orientação (minuta-padrão) | 49 |
-| Norma jurídica (lei) | 35 |
+| Norma jurídica (lei) | 36 |
 | Norma jurídica (lei complementar) | 5 |
 | Norma jurídica (medida provisória) | 3 |
 | Norma jurídica (decreto-lei) | 1 |
@@ -63,17 +63,17 @@ Gerado em 19/12/2026 a partir de `Indice_Documental_Consolidado.csv` (mesmo cont
 
 | Categoria | Documentos |
 |---|---:|
-| A - Planejamento, licitações e contratações | 372 |
-| B - Formalização e execução contratual | 137 |
-| C - Execução orçamentária e financeira | 115 |
-| D - Sistemas | 45 |
-| E - Governança, controle e responsabilização | 43 |
+| A - Planejamento, licitações e contratações | 376 |
+| C - Execução orçamentária e financeira | 149 |
+| B - Formalização e execução contratual | 143 |
+| E - Governança, controle e responsabilização | 48 |
+| D - Sistemas | 47 |
 
 ### Por origem no levantamento
 
 | Categoria | Documentos |
 |---|---:|
-| Novo nesta etapa | 459 |
+| Novo nesta etapa | 505 |
 | Etapa anterior (reaproveitado) | 101 |
 | Reincorporado da lista de excluídas da etapa anterior | 40 |
 
@@ -81,9 +81,9 @@ Gerado em 19/12/2026 a partir de `Indice_Documental_Consolidado.csv` (mesmo cont
 
 | Categoria | Documentos |
 |---|---:|
-| Parcialmente validado | 427 |
+| Parcialmente validado | 452 |
+| Integralmente validado | 94 |
 | Validado em fonte oficial | 94 |
-| Integralmente validado | 73 |
 | Reaproveitado da etapa anterior | 5 |
 | Validado parcialmente | 1 |
 
@@ -91,7 +91,7 @@ Gerado em 19/12/2026 a partir de `Indice_Documental_Consolidado.csv` (mesmo cont
 
 | Categoria | Documentos |
 |---|---:|
-| Publicação original | 207 |
+| Publicação original | 253 |
 | Texto publicado no portal | 160 |
 | Arquivo disponibilizado no portal da PGE-RJ | 91 |
 | Página oficial do Planalto (pode conter texto atualizado com redações tachadas) | 55 |
@@ -107,21 +107,21 @@ Gerado em 19/12/2026 a partir de `Indice_Documental_Consolidado.csv` (mesmo cont
 
 | Ano | Documentos |
 |---|---:|
-| 2020 | 70 |
+| 2020 | 72 |
 | 2023 | 55 |
-| 2019 | 43 |
-| 2022 | 40 |
-| 2011 | 36 |
+| 2019 | 49 |
+| 2022 | 42 |
+| 2017 | 39 |
+| 2009 | 38 |
+| 2011 | 38 |
+| 2013 | 37 |
 | 2016 | 36 |
-| 2017 | 35 |
-| 2013 | 33 |
+| 2018 | 35 |
 | 2012 | 32 |
-| 2018 | 32 |
-| 2021 | 31 |
-| 2014 | 28 |
-| 2015 | 28 |
+| 2021 | 32 |
+| 2015 | 31 |
+| 2014 | 29 |
 | 2010 | 23 |
-| 2009 | 20 |
 | 2008 | 8 |
 | 2005 | 7 |
 | 2001 | 6 |
@@ -147,12 +147,14 @@ Gerado em 19/12/2026 a partir de `Indice_Documental_Consolidado.csv` (mesmo cont
 
 Os links levam ao arquivo dentro do repositório (caminho relativo a partir desta pasta).
 
-### Execução orçamentária e financeira — Estadual (RJ) (81)
+### Execução orçamentária e financeira — Estadual (RJ) (115)
 
 | Norma | Ementa (resumida) | Eixo | Status | Arquivo |
 |---|---|---|---|---|
 | Decreto nº 41.682, de 09/02/2009 | DISPÕE SOBRE A PROGRAMAÇÃO ORÇAMENTÁRIA E FINANCEIRA, ESTABELECE NORMAS PARA EXECUÇÃO ORÇAMENTÁRIA DO PODER EXECUTIVO PARA O EXERCÍCIO DE 2009, E DÁ OUTRAS PROVIDÊNCIAS. | C | Parcialmente validado | [Decreto_RJ_41682_2009_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/02_Decretos/2009/Decreto_RJ_41682_2009_Original.pdf) |
 | Decreto nº 41.707, de 19/02/2009 | ALTERA A REDAÇÃO DO ART . 14 DO DECRETO ESTADUAL Nº 41.682, DE 09 DE FEVEREIRO DE 2009, QUE DISPÕE SOBRE A PROGRAMAÇÃO ORÇAMENTÁRIA E FINANCEIRA, ESTABELECE NORMAS PARA A EXECUÇÃO ORÇAMENTÁRIA DO PODER EXECUTIVO PARA O E… | C | Integralmente validado | [Decreto_RJ_41707_2009_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/02_Decretos/2009/Decreto_RJ_41707_2009_Original.pdf) |
+| Decreto nº 41.880, de 25/05/2009 | DISPÕE SOBRE AS ATRIBUIÇÕES E OS PROCEDIMENTOS PARA A PROGRAMAÇÃO E EXECUÇÃO ORÇAMENTÁRIA E FINANCEIRA DO ESTADO DO RIO DE JANEIRO E DÁ OUTRAS PROVIDÊNCIAS. | C | Integralmente validado | [Decreto_RJ_41880_2009_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/02_Decretos/2009/Decreto_RJ_41880_2009_Original.pdf) |
+| Decreto nº 41.972, de 30/07/2009 | ALTERA A REDAÇÃO DO ART . 24 DO DECRETO Nº 41.880, DE 25 DE MAIO DE 2009, QUE DISPÕE SOBRE OS PROCEDIMENTOS PARA A PROGRAMAÇÃO E EXECUÇÃO ORÇAMENTÁRIA E FINANCEIRA DO ESTADO DO RIO DE JANEIRO E DA OUTRAS PROVIDÊNCIAS. | C | Integralmente validado | [Decreto_RJ_41972_2009_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/02_Decretos/2009/Decreto_RJ_41972_2009_Original.pdf) |
 | Decreto nº 42.129, de 19/11/2009 | DISPÕE SOBRE O ENCERRAMENTO DO EXERCÍCIO FINANCEIRO DE 2009 E DÁ OUTRAS PROVIDÊNCIAS. | C | Integralmente validado | [Decreto_RJ_42129_2009_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/02_Decretos/2009/Decreto_RJ_42129_2009_Original.pdf) |
 | Decreto nº 42.199, de 21/12/2009 | ALTERA A REDAÇÃO DO DECRETO ESTADUAL Nº 42.129, DE 19 DE NOVEMBRO DE 2009, QUE DISPÕE SOBRE O ENCERRAMENTO DO EXERCÍCIO FINANCEIRO DE 2009, E DÁ OUTRAS PROVIDÊNCIAS. | C | Integralmente validado | [Decreto_RJ_42199_2009_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/02_Decretos/2009/Decreto_RJ_42199_2009_Original.pdf) |
 | Decreto nº 42.200, de 21/12/2009 | AUTORIZA O PAGAMENTO DAS PROGRAMAÇÕES DE DESEMBOLSO (PD´S) PERTINENTES A RESTOS A PAGAR PROCESSADOS RELATIVOS AOS EXERCÍCIOS DE 2003 E 2004, ABARCADOS PELA FONTE DE RECURSOS 22 - FECP , QUE TENHAM PASSADO PELO MÓDULO “AU… | C | Integralmente validado | [Decreto_RJ_42200_2009_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/02_Decretos/2009/Decreto_RJ_42200_2009_Original.pdf) |
@@ -165,6 +167,7 @@ Os links levam ao arquivo dentro do repositório (caminho relativo a partir dest
 | Decreto nº 43.515, de 15/03/2012 | ESTABELECE DIRETRIZES PARA O EXERCÍCIO FINANCEIRO DE 2012, APLICÁVEIS ÀS EMPRESAS PÚBLICAS E ÀS SOCIEDADES DE ECONOMIA MISTA, NO ÂMBITO DO ORÇAMENTO DE INVESTIMENTO DO ESTADO DO RIO DE JANEIRO. | C | Parcialmente validado | [Decreto_RJ_43515_2012_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/02_Decretos/2012/Decreto_RJ_43515_2012_Original.pdf) |
 | Decreto nº 43.576, de 07/05/2012 | INSTITUI O SISTEMA DESCENTRALIZADO DE PAGAMENTO PARA ATENDER DESPESAS DAS UNIDADES ADMINISTRATIVAS DA POLÍCIA MILITAR DO ESTADO DO RIO DE JANEIRO E DÁ OUTRAS PROVIDÊNCIAS. | C | Integralmente validado | [Decreto_RJ_43576_2012_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/02_Decretos/2012/Decreto_RJ_43576_2012_Original.pdf) |
 | Decreto nº 43.924, de 05/11/2012 | DISPÕE SOBRE O ENCERRAMENTO DO EXERCÍCIO FINANCEIRO DE 2012 E DÁ OUTRAS PROVIDÊNCIAS | C | Integralmente validado | [Decreto_RJ_43924_2012_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/02_Decretos/2012/Decreto_RJ_43924_2012_Original.pdf) |
+| Decreto nº 44.040, de 08/07/2013 | DISPÕE SOBRE A PROGRAMAÇÃO ORÇAMENTÁRIA E FINANCEIRA, ESTABELECE NORMAS PARA EXECUÇÃO ORÇAMENTÁRIA DO PODER EXECUTIVO PARA O EXERCÍCIO DE 2013 E DÁ OUTRAS PROVIDÊNCIAS. | C | Parcialmente validado | [Decreto_RJ_44040_2013_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/02_Decretos/2013/Decreto_RJ_44040_2013_Original.pdf) |
 | Decreto nº 44.189, de 07/05/2013 | ESTABELECE DIRETRIZES PARA O EXERCÍCIO FINANCEIRO DE 2013, APLICÁVEIS ÀS EMPRESAS PÚBLICAS E ÀS SOCIEDADES DE ECONOMIA MISTA, NO ÂMBITO DO ORÇAMENTO DE INVESTIMENTO DO ESTADO DO RIO DE JANEIRO. | C | Parcialmente validado | [Decreto_RJ_44189_2013_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/02_Decretos/2013/Decreto_RJ_44189_2013_Original.pdf) |
 | Decreto nº 44.468, de 07/11/2013 | DISPÕE SOBRE O ENCERRAMENTO DO EXERCÍCIO FINANCEIRO DE 2013 E DÁ OUTRAS PROVIDÊNCIAS. | C | Integralmente validado | [Decreto_RJ_44468_2013_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/02_Decretos/2013/Decreto_RJ_44468_2013_Original.pdf) |
 | Decreto nº 44.567, de 16/01/2014 | DISPÕE SOBRE A PROGRAMAÇÃO ORÇAMENTÁRIA E FINANCEIRA, ESTABELECE NORMAS PARA EXECUÇÃO ORÇAMENTÁRIA DO PODER EXECUTIVO PARA O EXERCÍCIO DE 2014 E DÁ OUTRAS PROVIDÊNCIAS. | C | Parcialmente validado | [Decreto_RJ_44567_2014_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/02_Decretos/2014/Decreto_RJ_44567_2014_Original.pdf) |
@@ -181,8 +184,13 @@ Os links levam ao arquivo dentro do repositório (caminho relativo a partir dest
 | Decreto nº 45.898, de 31/01/2017 | ALTERA O DECRETO Nº 45.811, DE 04 DE NOVEMBRO DE 2016, QUE DISPÕE SOBRE O ENCERRAMENTO DO EXERCÍCIO FINANCEIRO DE 2016, E DÁ OUTRAS PROVIDÊNCIAS. | C | Integralmente validado | [Decreto_RJ_45898_2017_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/02_Decretos/2017/Decreto_RJ_45898_2017_Original.pdf) |
 | Decreto nº 45.934, de 21/02/2017 | ESTABELECE DIRETRIZES DE EXECUÇÃO PARA O EXERCÍCIO FINANCEIRO DE 2017, APLICÁVEIS ÀS EMPRESAS PÚBLICAS E ÀS SOCIEDADES DE ECONOMIA MISTA, NO ÂMBITO DO ORÇAMENTO DE INVESTIMENTO DO ESTADO DO RIO DE JANEIRO. | C | Parcialmente validado | [Decreto_RJ_45934_2017_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/02_Decretos/2017/Decreto_RJ_45934_2017_Original.pdf) |
 | Decreto nº 45.938, de 22/02/2017 | DISPÕE SOBRE A PROGRAMAÇÃO ORÇAMENTÁRIA E FINANCEIRA, ESTABELECE NORMAS PARA EXECUÇÃO ORÇAMENTÁRIA DO PODER EXECUTIVO PARA O EXERCÍCIO DE 2017 E DÁ OUTRAS PROVIDÊNCIAS. | C | Parcialmente validado | [Decreto_RJ_45938_2017_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/02_Decretos/2017/Decreto_RJ_45938_2017_Original.pdf) |
+| Decreto nº 46.022, de 13/06/2017 | DISPÕE SOBRE A CONSOLIDAÇÃO DE DÍVIDAS RECONHECIDAS COM AS CONCESSIONÁRIAS DE SERVIÇO PÚBLICO E FORNECEDORAS DE COMBUSTÍVEIS COM CRÉDITOS TRIBUTÁRIOS, INSTITUÍDA PELA LEI Nº 7.626 DE 09 DE JUNHO DE 2017, E DÁ OUTRAS PROV… | C | Parcialmente validado | [Decreto_RJ_46022_2017_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/02_Decretos/2017/Decreto_RJ_46022_2017_Original.pdf) |
+| Decreto nº 46.139/2017 | DISPÕE SOBRE O ENCERRAMENTO DO EXERCÍCIO FINANCEIRO DE 2017, E DÁ OUTRAS PROVIDÊNCIAS. | C | Integralmente validado | [Decreto_RJ_46139_2017_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/02_Decretos/2017/Decreto_RJ_46139_2017_Original.pdf) |
+| Decreto nº 46.166, de 17/11/2017 | ALTERA A REDAÇÃO DO INCISO II, DO ARTIGO 6º, DO DECRETO Nº 46.139, DE 30 DE OUTUBRO DE 2017, QUE TRATA DO ENCERRAMENTO DO EXERCÍCIO FINANCEIRO DE 2017, E DÁ OUTRAS PROVIDÊNCIAS. | C | Integralmente validado | [Decreto_RJ_46166_2017_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/02_Decretos/2017/Decreto_RJ_46166_2017_Original.pdf) |
 | Decreto nº 46.230/2018 | DISPÕE SOBRE A PROGRAMAÇÃO ORÇAMENTÁRIA E FINANCEIRA, ESTABELECE NORMAS PARA EXECUÇÃO ORÇAMENTÁRIA DO PODER EXECUTIVO PARA O EXERCÍCIO DE 2018, E DÁ OUTRAS PROVIDÊNCIAS. | C | Parcialmente validado | [Decreto_RJ_46230_2018_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/02_Decretos/2018/Decreto_RJ_46230_2018_Original.pdf) |
 | Decreto nº 46.242, de 07/02/2018 | ESTABELECE DIRETRIZES DE EXECUÇÃO PARA O EXERCÍCIO FINANCEIRO DE 2018, APLICÁVEIS ÀS EMPRESAS PÚBLICAS E ÀS SOCIEDADES DE ECONOMIA MISTA, NO ÂMBITO DO ORÇAMENTO DE INVESTIMENTO DO ESTADO DO RIO DE JANEIRO. | C | Integralmente validado | [Decreto_RJ_46242_2018_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/02_Decretos/2018/Decreto_RJ_46242_2018_Original.pdf) |
+| Decreto nº 46.289, de 20/04/2018 | ESTABELECE A OBRIGATORIEDADE DA TIPIFICAÇÃO DA DESPESA ORÇAMENTÁRIA NO DOCUMENTO NOTA DE EMPENHO - NE, DO SIAFE-RIO, PARA OS ÓRGÃOS E ENTIDADES DO PODER EXECUTIVO ESTADUAL. | C; D | Integralmente validado | [Decreto_RJ_46289_2018_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/02_Decretos/2018/Decreto_RJ_46289_2018_Original.pdf) |
+| Decreto nº 46.301, de 04/05/2018 | ALTERA O DECRETO Nº 46.289, DE 20 DE ABRIL DE 2018, QUE ESTABELECE A OBRIGATORIEDADE DA TIPIFICAÇÃO DA DESPESA ORÇAMENTÁRIA NO DOCUMENTO NOTA DE EMPENHO - NE, DO SIAFE-RIO, PARA OS ÓRGÃOS E ENTIDADES DO PODER EXECUTIVO E… | C; D | Integralmente validado | [Decreto_RJ_46301_2018_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/02_Decretos/2018/Decreto_RJ_46301_2018_Original.pdf) |
 | Decreto nº 46.472, de 24/10/2018 | DISPÕE SOBRE O ENCERRAMENTO DO EXERCÍCIO FINANCEIRO DE 2018, E DÁ OUTRAS PROVIDÊNCIAS. | C | Integralmente validado | [Decreto_RJ_46472_2018_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/02_Decretos/2018/Decreto_RJ_46472_2018_Original.pdf) |
 | Decreto nº 46.566, de 01/02/2019 | DISPÕE SOBRE A PROGRAMAÇÃO ORÇAMENTÁRIA E FINANCEIRA, ESTABELECE NORMAS PARA EXECUÇÃO ORÇAMENTÁRIA DO PODER EXECUTIVO PARA O EXERCÍCIO DE 2019, E DÁ OUTRAS PROVIDÊNCIAS. | C | Parcialmente validado | [Decreto_RJ_46566_2019_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/02_Decretos/2019/Decreto_RJ_46566_2019_Original.pdf) |
 | Decreto nº 46.574, de 13/02/2019 | Comissão Consultiva de Programação e Controle de Despesas (CODERJ) [resumo do levantamento; ementa oficial não extraída automaticamente] | C; E | Integralmente validado | [Decreto_RJ_46574_2019_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/02_Decretos/2019/Decreto_RJ_46574_2019_Original.pdf) |
@@ -205,6 +213,7 @@ Os links levam ao arquivo dentro do repositório (caminho relativo a partir dest
 | Decreto nº 47.938, de 01/02/2022 | ESTABELECE NORMAS COMPLEMENTARES DE PROGRAMAÇÃO E EXECUÇÃO ORÇAMENTÁRIA, FINANCEIRA E CONTÁBIL PARA O EXERCÍCIO DE 2022 E DÁ OUTRAS PROVIDÊNCIAS. | C | Parcialmente validado | [Decreto_RJ_47938_2022_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/02_Decretos/2022/Decreto_RJ_47938_2022_Original.pdf) |
 | Decreto nº 47.939, de 01/02/2022 | ESTABELECE DIRETRIZES DE EXECUÇÃO PARA O EXERCÍCIO FINANCEIRO DE 2022 APLICÁVEIS ÀS EMPRESAS PÚBLICAS E ÀS SOCIEDADES DE ECONOMIA MISTA, NO ÂMBITO DO ORÇAMENTO DE INVESTIMENTO DO ESTADO DO RIO DE JANEIRO. | C | Parcialmente validado | [Decreto_RJ_47939_2022_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/02_Decretos/2022/Decreto_RJ_47939_2022_Original.pdf) |
 | Decreto nº 48.052, de 28/04/2022 | ESTABELECE A OBRIGATORIEDADE DA TIPIFICAÇÃO DA DESPESA ORÇAMENTÁRIA NO DOCUMENTO NOTA DE EMPENHO - NE, DO SIAFE-RIO, PARA OS ÓRGÃOS E ENTIDADES DO PODER EXECUTIVO ESTADUAL. | C; D | Integralmente validado | [Decreto_RJ_48052_2022_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/02_Decretos/2022/Decreto_RJ_48052_2022_Original.pdf) |
+| Decreto nº 48.079, de 11/05/2022 | AUTORIZA A SECRETARIA DE ESTADO DE FA Z E N D A A RECOMPOR RECURSOS BLOQUEADOS E TRANSFERIDOS POR DECISÃO JUDICIAL DAS CONTAS DE CONVÊNIOS CELEBRADOS PELO ESTADO DO RIO DE JANEIRO. | C | Integralmente validado | [Decreto_RJ_48079_2022_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/02_Decretos/2022/Decreto_RJ_48079_2022_Original.pdf) |
 | Decreto nº 48.242, de 01/11/2022 | DISPÕE SOBRE O ENCERRAMENTO DO EXERCÍCIO FINANCEIRO DE 2022, E DÁ OUTRAS PROVIDÊNCIAS. | C | Integralmente validado | [Decreto_RJ_48242_2022_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/02_Decretos/2022/Decreto_RJ_48242_2022_Original.pdf) |
 | Decreto nº 48.287, de 27/12/2022 | DISPÕE SOBRE A EXECUÇÃO ANTECIPADA DO ORÇAMENTO ANUAL DO PODER EXECUTIVO PARA O EXERCÍCIO DE 2023 E DÁ OUTRAS PROVIDÊNCIAS. | C | Parcialmente validado | [Decreto_RJ_48287_2022_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/02_Decretos/2022/Decreto_RJ_48287_2022_Original.pdf) |
 | Decreto nº 48.290, de 28/12/2022 | INSTITUI O REGIME DE DESEMBOLSO DESCENTRALIZADO PARA ATENDER AS DESPESAS DAS UNIDADES DA SECRETARIA DE ESTADO DE DEFESA CIVIL E DO CORPO DE BOMBEIROS MILITAR DO ESTADO DO RIO DE JANEIRO, E DÁ OUTRAS PROVIDÊNCIAS. | C | Integralmente validado | [Decreto_RJ_48290_2022_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/02_Decretos/2022/Decreto_RJ_48290_2022_Original.pdf) |
@@ -215,18 +224,43 @@ Os links levam ao arquivo dentro do repositório (caminho relativo a partir dest
 | Decreto nº 48.793, de 13/11/2023 | DISPÕE SOBRE O ENCERRAMENTO DO EXERCÍCIO FINANCEIRO DE 2023 E DÁ OUTRAS PROVIDÊNCIAS. | C | Integralmente validado | [Decreto_RJ_48793_2023_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/02_Decretos/2023/Decreto_RJ_48793_2023_Original.pdf) |
 | Decreto nº 48.866, de 26/12/2023 | DISPÕE SOBRE A EXECUÇÃO ANTECIPADA DO ORÇAMENTO ANUAL DO PODER EXECUTIVO PARA O EXERCÍCIO DE 2024 E DÁ OUTRAS PROVIDÊNCIAS. | C | Integralmente validado | [Decreto_RJ_48866_2023_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/02_Decretos/2023/Decreto_RJ_48866_2023_Original.pdf) |
 | Resolução Conjunta SEFAZ/SEPLAG nº 55, de 19/02/2009 | FIXA POR UNIDADE ORÇAMENTÁRIA A COTA FINANCEIRA MENSAL PARA PROGRAMAÇÃO DE DESEMBOLSO E DÁ OUTRAS PROVIDÊNCIAS. | C; D | Parcialmente validado | [Resolucao_Conjunta_SEFAZ-SEPLAG_RJ_55_2009_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/04_Resolucoes/Resolucao_Conjunta_SEFAZ-SEPLAG_RJ_55_2009_Original.pdf) |
+| Resolução Conjunta SEFAZ/SEPLAG nº 61, de 17/03/2009 | Cota financeira mensal por UO para programação de desembolso [resumo do levantamento; ementa oficial não extraída automaticamente] | C | Parcialmente validado | [Resolucao_Conjunta_SEFAZ-SEPLAG_RJ_61_2009_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/04_Resolucoes/Resolucao_Conjunta_SEFAZ-SEPLAG_RJ_61_2009_Original.pdf) |
+| Resolução Conjunta SEFAZ/SEPLAG nº 67, de 02/04/2009 | Cota financeira mensal por UO para programação de desembolso [resumo do levantamento; ementa oficial não extraída automaticamente] | C | Parcialmente validado | [Resolucao_Conjunta_SEFAZ-SEPLAG_RJ_67_2009_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/04_Resolucoes/Resolucao_Conjunta_SEFAZ-SEPLAG_RJ_67_2009_Original.pdf) |
+| Resolução Conjunta SEFAZ/SEPLAG nº 69, de 12/05/2009 | Cota financeira mensal por UO para programação de desembolso [resumo do levantamento; ementa oficial não extraída automaticamente] | C | Parcialmente validado | [Resolucao_Conjunta_SEFAZ-SEPLAG_RJ_69_2009_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/04_Resolucoes/Resolucao_Conjunta_SEFAZ-SEPLAG_RJ_69_2009_Original.pdf) |
+| Resolução Conjunta SEFAZ/SEPLAG nº 71, de 21/05/2009 | Cota financeira mensal por UO para programação de desembolso [resumo do levantamento; ementa oficial não extraída automaticamente] | C | Parcialmente validado | [Resolucao_Conjunta_SEFAZ-SEPLAG_RJ_71_2009_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/04_Resolucoes/Resolucao_Conjunta_SEFAZ-SEPLAG_RJ_71_2009_Original.pdf) |
+| Resolução Conjunta SEFAZ/SEPLAG nº 73/2009 | Cota financeira mensal por UO para programação de desembolso [resumo do levantamento; ementa oficial não extraída automaticamente] | C | Integralmente validado | [Resolucao_Conjunta_SEFAZ-SEPLAG_RJ_73_2009_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/04_Resolucoes/Resolucao_Conjunta_SEFAZ-SEPLAG_RJ_73_2009_Original.pdf) |
+| Resolução Conjunta SEFAZ/SEPLAG nº 74/2009 | Cota financeira mensal por UO para programação de desembolso [resumo do levantamento; ementa oficial não extraída automaticamente] | C | Parcialmente validado | [Resolucao_Conjunta_SEFAZ-SEPLAG_RJ_74_2009_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/04_Resolucoes/Resolucao_Conjunta_SEFAZ-SEPLAG_RJ_74_2009_Original.pdf) |
+| Resolução Conjunta SEFAZ/SEPLAG nº 77, de 19/08/2009 | Cota financeira mensal por UO para programação de desembolso [resumo do levantamento; ementa oficial não extraída automaticamente] | C | Parcialmente validado | [Resolucao_Conjunta_SEFAZ-SEPLAG_RJ_77_2009_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/04_Resolucoes/Resolucao_Conjunta_SEFAZ-SEPLAG_RJ_77_2009_Original.pdf) |
+| Resolução Conjunta SEFAZ/SEPLAG nº 79, de 21/09/2009 | Cota financeira mensal por UO para programação de desembolso [resumo do levantamento; ementa oficial não extraída automaticamente] | C | Parcialmente validado | [Resolucao_Conjunta_SEFAZ-SEPLAG_RJ_79_2009_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/04_Resolucoes/Resolucao_Conjunta_SEFAZ-SEPLAG_RJ_79_2009_Original.pdf) |
+| Resolução Conjunta SEFAZ/SEPLAG nº 81, de 24/09/2009 | Cota financeira mensal por UO para programação de desembolso [resumo do levantamento; ementa oficial não extraída automaticamente] | C | Parcialmente validado | [Resolucao_Conjunta_SEFAZ-SEPLAG_RJ_81_2009_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/04_Resolucoes/Resolucao_Conjunta_SEFAZ-SEPLAG_RJ_81_2009_Original.pdf) |
+| Resolução Conjunta SEFAZ/SEPLAG nº 85, de 27/11/2009 | Cota financeira mensal por UO para programação de desembolso [resumo do levantamento; ementa oficial não extraída automaticamente] | C | Parcialmente validado | [Resolucao_Conjunta_SEFAZ-SEPLAG_RJ_85_2009_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/04_Resolucoes/Resolucao_Conjunta_SEFAZ-SEPLAG_RJ_85_2009_Original.pdf) |
+| Resolução Conjunta SEFAZ/SEPLAG nº 88, de 10/12/2009 | Cota financeira mensal por UO para programação de desembolso [resumo do levantamento; ementa oficial não extraída automaticamente] | C | Parcialmente validado | [Resolucao_Conjunta_SEFAZ-SEPLAG_RJ_88_2009_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/04_Resolucoes/Resolucao_Conjunta_SEFAZ-SEPLAG_RJ_88_2009_Original.pdf) |
+| Resolução Conjunta SEFAZ/SEPLAG nº 91, de 22/12/2009 | Cota financeira mensal por UO para programação de desembolso [resumo do levantamento; ementa oficial não extraída automaticamente] | C | Parcialmente validado | [Resolucao_Conjunta_SEFAZ-SEPLAG_RJ_91_2009_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/04_Resolucoes/Resolucao_Conjunta_SEFAZ-SEPLAG_RJ_91_2009_Original.pdf) |
+| Resolução Conjunta SEFAZ/SEPLAG nº 92, de 29/12/2009 | Cota financeira mensal por UO para programação de desembolso [resumo do levantamento; ementa oficial não extraída automaticamente] | C | Parcialmente validado | [Resolucao_Conjunta_SEFAZ-SEPLAG_RJ_92_2009_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/04_Resolucoes/Resolucao_Conjunta_SEFAZ-SEPLAG_RJ_92_2009_Original.pdf) |
 | Resolução SECCG nº 89, de 25/03/2020 | FACULTA O PROCESSAMENTO E O REGISTRO DE DESPESAS NO SIGA E A UTILIZAÇÃO DO CÓDIGO DENOMINADO CHAVE SIGA PARA O EMPENHAMENTO DE DESPESA ATRAVÉS DO SIAFE-RIO. | C; D | Parcialmente validado | [Resolucao_SECCG_RJ_89_2020_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/04_Resolucoes/Resolucao_SECCG_RJ_89_2020_Original.pdf) |
 | Resolução SEFAZ nº 279, de 09/02/2010 | ESTABELECE POR UNIDADE ORÇAMENTÁRIA A COTA FINANCEIRA MENSAL PARA PROGRAMAÇÃO DE DESEMBOLSO E DÁ OUTRAS PROVIDÊNCIAS. | C | Parcialmente validado | [Resolucao_SEFAZ_RJ_279_2010_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/04_Resolucoes/Resolucao_SEFAZ_RJ_279_2010_Original.pdf) |
 | Resolução SEFAZ nº 370, de 18/01/2011 | Atualiza cota financeira mensal [resumo do levantamento; ementa oficial não extraída automaticamente] | C | Parcialmente validado | [Resolucao_SEFAZ_RJ_370_2011_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/04_Resolucoes/Resolucao_SEFAZ_RJ_370_2011_Original.pdf) |
 | Resolução SEFAZ nº 379, de 15/02/2011 | ESTABELECE POR UNIDADE ORÇAMENTÁRIA A COTA FINANCEIRA MENSAL PARA PROGRAMAÇÃO DE DESEMBOLSO E DÁ OUTRAS PROVIDÊNCIAS. | C | Parcialmente validado | [Resolucao_SEFAZ_RJ_379_2011_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/04_Resolucoes/Resolucao_SEFAZ_RJ_379_2011_Original.pdf) |
+| Resolução SEFAZ nº 415, de 29/06/2011 | ESTABELECE POR UNIDADE ORÇAMENTÁRIA A COTA FINANCEIRA MENSAL PARA PROGRAMAÇÃO DE DESEMBOLSO E DÁ OUTRAS PROVIDÊNCIAS. | C | Integralmente validado | [Resolucao_SEFAZ_RJ_415_2011_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/04_Resolucoes/Resolucao_SEFAZ_RJ_415_2011_Original.pdf) |
 | Resolução SEFAZ nº 481, de 14/02/2012 | ESTABELECE POR UNIDADE ORÇAMENTÁRIA A COTA FINANCEIRA MENSAL PARA PROGRAMAÇÃO DE DESEMBOLSO E DÁ OUTRAS PROVIDÊNCIAS. | C | Parcialmente validado | [Resolucao_SEFAZ_RJ_481_2012_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/04_Resolucoes/Resolucao_SEFAZ_RJ_481_2012_Original.pdf) |
+| Resolução SEFAZ nº 582, de 25/01/2013 | DIVULGA POR UNIDADE ORÇAMENTÁRIA A COTA FINANCEIRA PARA PROGRAMAÇÃO DE DESEMBOLSO DO EXERCÍCIO DE 2012 E DÁ OUTRAS PROVIDÊNCIAS. | C | Parcialmente validado | [Resolucao_SEFAZ_RJ_582_2013_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/04_Resolucoes/Resolucao_SEFAZ_RJ_582_2013_Original.pdf) |
+| Resolução SEFAZ nº 587, de 31/01/2013 | ESTABELECE A PROGRAMAÇÃO FINANCEIRA E O CRONOGRAMA DE DESEMBOLSO. | C | Integralmente validado | [Resolucao_SEFAZ_RJ_587_2013_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/04_Resolucoes/Resolucao_SEFAZ_RJ_587_2013_Original.pdf) |
+| Resolução SEFAZ nº 592, de 06/02/2013 | ESTABELECE POR UNIDADE ORÇAMENTÁRIA A COTA FINANCEIRA MENSAL PARA PROGRAMAÇÃO DE DESEMBOLSO E DÁ OUTRAS PROVIDÊNCIAS. | C | Parcialmente validado | [Resolucao_SEFAZ_RJ_592_2013_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/04_Resolucoes/Resolucao_SEFAZ_RJ_592_2013_Original.pdf) |
 | Resolução SEFAZ nº 619, de 06/05/2013 | ESTABELECE POR UNIDADE ORÇAMENTÁRIA A COTA FINANCEIRA MENSAL PARA PROGRAMAÇÃO DE DESEMBOLSO, E DÁ OUTRAS PROVIDÊNCIAS. | C | Integralmente validado | [Resolucao_SEFAZ_RJ_619_2013_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/04_Resolucoes/Resolucao_SEFAZ_RJ_619_2013_Original.pdf) |
 | Resolução SEFAZ nº 722, de 10/02/2014 | ESTABELECE POR UNIDADE ORÇAMENTÁRIA A COTA FINANCEIRA MENSAL PARA PROGRAMAÇÃO DE DESEMBOLSO, E DÁ OUTRAS PROVIDÊNCIAS. | C | Parcialmente validado | [Resolucao_SEFAZ_RJ_722_2014_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/04_Resolucoes/Resolucao_SEFAZ_RJ_722_2014_Original.pdf) |
 | Resolução SEFAZ nº 724, de 12/02/2014 | ESTABELECE A PROGRAMAÇÃO FINANCEIRA E O CRONOGRAMA DE DESEMBOLSO. | C | Integralmente validado | [Resolucao_SEFAZ_RJ_724_2014_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/04_Resolucoes/Resolucao_SEFAZ_RJ_724_2014_Original.pdf) |
+| Resolução SEFAZ nº 736, de 03/04/2014 | ESTABELECE POR UNIDADE ORÇAMENTÁRIA A COTA FINANCEIRA MENSAL PARA PROGRAMAÇÃO DE DESEMBOLSO, E DÁ OUTRAS PROVIDÊNCIAS. | C | Parcialmente validado | [Resolucao_SEFAZ_RJ_736_2014_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/04_Resolucoes/Resolucao_SEFAZ_RJ_736_2014_Original.pdf) |
+| Resolução SEFAZ nº 917, de 07/08/2015 | DISPÕE SOBRE NORMAS PARA A EXECUÇÃO DE PAGAMENTOS, EXCECPIONALMENTE POR OFÍCIO, PELA SUBSECRETARIA DE FINANÇAS. | C | Integralmente validado | [Resolucao_SEFAZ_RJ_917_2015_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/04_Resolucoes/Resolucao_SEFAZ_RJ_917_2015_Original.pdf) |
 | Resolução SEFAZ nº 937, de 09/10/2015 | ESTABELECE POR UNIDADE ORÇAMENTÁRIA A COTA FINANCEIRA MENSAL PARA PROGRAMAÇÃO DE DESEMBOLSO, E DÁ OUTRAS PROVIDÊNCIAS. | C | Parcialmente validado | [Resolucao_SEFAZ_RJ_937_2015_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/04_Resolucoes/Resolucao_SEFAZ_RJ_937_2015_Original.pdf) |
+| Resolução SEFAZ nº 941, de 28/10/2015 | ESTABELECE NORMA ADICIONAL AO DECRETO DE ENCERRAMENTO RELACIONADA À CONTA ÚNICA DO TESOURO ESTADUAL CUTE. | C | Integralmente validado | [Resolucao_SEFAZ_RJ_941_2015_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/04_Resolucoes/Resolucao_SEFAZ_RJ_941_2015_Original.pdf) |
 | Resolução SEFAZ nº 983, de 03/03/2016 | DIVULGA POR UNIDADE ORÇAMENTÁRIA A COTA FINANCEIRA PARA PROGRAMAÇÃO DE DESEMBOLSO DO EXERCÍCIO DE 2015, E DÁ OUTRAS PROVIDÊNCIAS. | C | Parcialmente validado | [Resolucao_SEFAZ_RJ_983_2016_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/04_Resolucoes/Resolucao_SEFAZ_RJ_983_2016_Original.pdf) |
+| Resolução SEFAZ nº 14, de 15/02/2017 | ESTABELECE A PROGRAMAÇÃO FINANCEIRA E O CRONOGRAMA MENSAL DE DESEMBOLSO PARA O EXERCÍCIO 2017. | C | Integralmente validado | [Resolucao_SEFAZ_RJ_14_2017_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/04_Resolucoes/Resolucao_SEFAZ_RJ_14_2017_Original.pdf) |
 | Resolução SEFAZ nº 210, de 06/02/2018 | Programação financeira e cronograma de desembolso 2018 [resumo do levantamento; ementa oficial não extraída automaticamente] | C | Integralmente validado | [Resolucao_SEFAZ_RJ_210_2018_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/04_Resolucoes/Resolucao_SEFAZ_RJ_210_2018_Original.pdf) |
 | Resolução SEFAZ nº 357, de 12/12/2018 | INSTITUI OS PROCEDIMENTOS PARA A EXECUÇÃO DOS PAGAMENTOS DAS DESPESAS DE CUSTEIO E INVESTIMENTOS. | C | Integralmente validado | [Resolucao_SEFAZ_RJ_357_2018_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/04_Resolucoes/Resolucao_SEFAZ_RJ_357_2018_Original.pdf) |
+| Resolução SEFAZ nº 52, de 28/06/2019 | ESTABELECE POR UNIDADE ORÇAMENTÁRIA A COTA FINANCEIRA MENSAL PARA PROGRAMAÇÃO DE DESEMBOLSO E DÁ OUTRAS PROVIDÊNCIAS. | C | Integralmente validado | [Resolucao_SEFAZ_RJ_52_2019_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/04_Resolucoes/Resolucao_SEFAZ_RJ_52_2019_Original.pdf) |
+| Resolução SEFAZ nº 61, de 05/08/2019 | ESTABELECE POR UNIDADE ORÇAMENTÁRIA A COTA FINANCEIRA MENSAL PARA PROGRAMAÇÃO DE DESEMBOLSO, E DÁ OUTRAS PROVIDÊNCIAS. | C | Parcialmente validado | [Resolucao_SEFAZ_RJ_61_2019_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/04_Resolucoes/Resolucao_SEFAZ_RJ_61_2019_Original.pdf) |
+| Resolução SEFAZ nº 73, de 04/10/2019 | ESTABELECE POR UNIDADE ORÇAMENTÁRIA A COTA FINANCEIRA MENSAL PARA PROGRAMAÇÃO DE DESEMBOLSO E DÁ OUTRAS PROVIDÊNCIAS. | C | Parcialmente validado | [Resolucao_SEFAZ_RJ_73_2019_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/04_Resolucoes/Resolucao_SEFAZ_RJ_73_2019_Original.pdf) |
+| Resolução SEFAZ nº 91, de 06/12/2019 | ESTABELECE POR UNIDADE ORÇAMENTÁRIA A COTA FINANCEIRA MENSAL PARA PROGRAMAÇÃO DE DESEMBOLSO E DÁ OUTRAS PROVIDÊNCIAS. | C | Parcialmente validado | [Resolucao_SEFAZ_RJ_91_2019_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/04_Resolucoes/Resolucao_SEFAZ_RJ_91_2019_Original.pdf) |
 | Resolução SEFAZ nº 119, de 18/02/2020 | Programação financeira e cronograma de desembolso 2020 [resumo do levantamento; ementa oficial não extraída automaticamente] | C | Integralmente validado | [Resolucao_SEFAZ_RJ_119_2020_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/04_Resolucoes/Resolucao_SEFAZ_RJ_119_2020_Original.pdf) |
 | Resolução SEFAZ nº 197, de 11/02/2021 | ESTABELECE A PROGRAMAÇÃO FINANCEIRA E O CRONOGRAMA DE DESEMBOLSO EXERCÍCIO 2021. | C | Integralmente validado | [Resolucao_SEFAZ_RJ_197_2021_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/04_Resolucoes/Resolucao_SEFAZ_RJ_197_2021_Original.pdf) |
 | Resolução SEFAZ nº 427, de 31/08/2022 | ESTABELECE POR UNIDADE ORÇAMENTÁRIA A COTA FINANCEIRA MENSAL PARA EMISSÃO DE PROGRAMAÇÃO DE DESEMBOLSO, DISPÕE SOBRE O LIMITE DE SAQUE E DÁ OUTRAS PROVIDÊNCIAS. | C | Parcialmente validado | [Resolucao_SEFAZ_RJ_427_2022_Original.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ/04_Resolucoes/Resolucao_SEFAZ_RJ_427_2022_Original.pdf) |
@@ -271,7 +305,7 @@ Os links levam ao arquivo dentro do repositório (caminho relativo a partir dest
 | PORTARIA INTERMINISTERIAL Nº 441, DE 20 DE NOVEMBRO DE 2014 | [Trecho inicial do texto; a página não traz ementa destacada] OS MINISTROS DE ESTADO DO PLANEJAMENTO, ORÇAMENTO E GESTÃO E DA FAZENDA , no uso das atribuições que lhes confere o parágrafo único do art. 2º do Decreto nº 5… | C | Parcialmente validado | [Federal_Portaria_Interministerial_441_2014_CopiaHTML.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/01_Federal/05_Portarias/Federal_Portaria_Interministerial_441_2014_CopiaHTML.pdf) |
 | PORTARIA NORMATIVA MF Nº 1.344, DE 31 DE OUTUBRO DE 2023 - Revoga a Portaria MF n.º 95, de 19 de abril de 2002 | Fixa limites financeiros para as despesas processadas por suprimento de fundos. | C | Parcialmente validado | [Federal_Portaria_Normativa_MF_1344_2023_CopiaHTML.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/01_Federal/05_Portarias/Federal_Portaria_Normativa_MF_1344_2023_CopiaHTML.pdf) |
 
-### Licitações e contratos — Estadual (RJ) (275)
+### Licitações e contratos — Estadual (RJ) (287)
 
 | Norma | Ementa (resumida) | Eixo | Status | Arquivo |
 |---|---|---|---|---|
@@ -304,6 +338,7 @@ Os links levam ao arquivo dentro do repositório (caminho relativo a partir dest
 | Decreto estadual nº 44.857, de 27/06/2014 | REGULAMENTA O SISTEMA DE REGISTRO DE PREÇOS PREVISTO NO INCISO II, DO ART. 15 DA LEI Nº 8.666, DE 21 DE JUNHO DE 1993, E DÁ OUTRAS PROVIDÊNCIAS. | A | Validado em fonte oficial | [Decreto_RJ_44857_2014_Original.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/02_Decretos/Decretos_Estaduais_RJ_2009_2023/2014/Decreto_RJ_44857_2014_Original.pdf) |
 | Decreto estadual nº 45.109, de 05/01/2015 | DISPÕE SOBRE A REAVALIAÇÃO DAS CONTRATAÇÕES DOS ÓRGÃOS E ENTIDADES DA ADMINISTRAÇÃO PÚBLICA DO ESTADO DO RIO DE JANEIRO E DÁ OUTRAS PROVIDÊNCIAS. | B | Validado em fonte oficial | [Decreto_RJ_45109_2015_Original.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/02_Decretos/Decretos_Estaduais_RJ_2009_2023/2015/Decreto_RJ_45109_2015_Original.pdf) |
 | Decreto estadual nº 45.109, de 05/01/2015 | DISPÕE SOBRE A REAVALIAÇÃO DAS CONTRATAÇÕES DOS ÓRGÃOS E ENTIDADES DA ADMINISTRAÇÃO PÚBLICA DO ESTADO DO RIO DE JANEIRO E DÁ OUTRAS PROVIDÊNCIAS. | B | Validado em fonte oficial | [Decreto_RJ_45109_2015_Republicacao.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/02_Decretos/Decretos_Estaduais_RJ_2009_2023/2015/Decreto_RJ_45109_2015_Republicacao.pdf) |
+| Decreto nº 45.387, de 28/09/2015 | DISPÕE SOBRE A DISPENSA TEMPORÁRIA DE APLICAÇÃO DE SANÇÃO ADMINISTRATIVA E RESCISÃO DOS CONTRATOS FIRMADOS PELOS ÓRGÃOS E ENTIDADES DA ADMINISTRAÇÃO PÚBLICA ESTADUAL NAS HIPÓTESES QUE ESPECIFICA E DÁ OUTRAS PROVIDÊNCIAS. | B | Parcialmente validado | [Decreto_RJ_45387_2015_Original.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/02_Decretos/Decretos_Estaduais_RJ_Etapa2_Complementares/Decreto_RJ_45387_2015_Original.pdf) |
 | Decreto estadual nº 45.472, de 27/11/2015 | ALTERA O DECRETO Nº 44.857, DE 27 DE JUNHO DE 2014, E DÁ OUTRAS PROVIDÊNCIAS. | A | Validado em fonte oficial | [Decreto_RJ_45472_2015_Original.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/02_Decretos/Decretos_Estaduais_RJ_2009_2023/2015/Decreto_RJ_45472_2015_Original.pdf) |
 | Decreto estadual nº 45.473, de 27/11/2015 | ALTERA O DECRETO N° 42.301, DE 12 DE FEVEREIRO DE 2010, E O DECRETO N° 43.189, DE 12 DE SETEMBRO DE 2011, E DÁ OUTRAS PROVIDÊNCIAS. | B | Validado em fonte oficial | [Decreto_RJ_45473_2015_Original.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/02_Decretos/Decretos_Estaduais_RJ_2009_2023/2015/Decreto_RJ_45473_2015_Original.pdf) |
 | Decreto estadual nº 45.600, de 16/03/2016 | REGULAMENTA A GESTÃO E A FISCALIZAÇÃO DAS CONTRATAÇÕES DA ADMINISTRAÇÃO, ALTERA O DECRETO Nº 42.301/2010, E DÁ OUTRAS PROVIDÊNCIAS. | B | Validado em fonte oficial | [Decreto_RJ_45600_2016_Original.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/02_Decretos/Decretos_Estaduais_RJ_2009_2023/2016/Decreto_RJ_45600_2016_Original.pdf) |
@@ -314,6 +349,7 @@ Os links levam ao arquivo dentro do repositório (caminho relativo a partir dest
 | Decreto estadual nº 46.188, de 06/12/2017 | REGULAMENTA, NO ÂMBITO DO ESTADO DO RIO DE JANEIRO, A LEI Nº 13.303, DE 30 DE JUNHO DE 2016, QUE DISPÕE SOBRE O ESTATUTO JURÍDICO DA EMPRESA PÚBLICA, DA SOCIEDADE DE ECONOMIA MISTA E DE SUAS SUBSIDIÁRIAS. | A | Validado em fonte oficial | [Decreto_RJ_46188_2017_Original.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/02_Decretos/Decretos_Estaduais_RJ_2009_2023/2017/Decreto_RJ_46188_2017_Original.pdf) |
 | Decreto estadual nº 46.235, de 05/02/2018 | DISPÕE SOBRE A ADEQUAÇÃO DO DECRETO Nº 41.368/2008 ÀS NORMAS DA COMISSÃO DE VALORES MOBILIÁRIOS SOBRE CONTRATAÇÃO DE EMPRESA DE AUDITORIA INDEPENDENTE PARA COMPANHIAS ABERTAS COM COMITÊ DE AUDITORIA ESTATUTÁRIO CONSTITUÍ… | B | Validado em fonte oficial | [Decreto_RJ_46235_2018_Original.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/02_Decretos/Decretos_Estaduais_RJ_2009_2023/2018/Decreto_RJ_46235_2018_Original.pdf) |
 | Decreto estadual nº 46.366, de 19/07/2018 | REGULAMENTA, NO ÂMBITO DO PODER EXECUTIVO ESTADUAL, A LEI FEDERAL Nº 12.846, DE 1º DE AGOSTO DE 2013, QUE DISPÕE SOBRE A RESPONSABILIZAÇÃO ADMINISTRATIVA E CIVIL DE PESSOAS JURÍDICAS PELA PRÁTICA DE ATOS CONTRA A ADMINIS… | A | Validado em fonte oficial | [Decreto_RJ_46366_2018_Original.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/02_Decretos/Decretos_Estaduais_RJ_2009_2023/2018/Decreto_RJ_46366_2018_Original.pdf) |
+| Decreto nº 46.436, de 26/09/2018 | REGULAMENTA O FUNDO DE APRIMORAMENTO DO CONTROLE INTERNO - FACI, INSTITUÍDO PELO ARTIGO 19, DA LEI ESTADUAL Nº 7.989, DE 14 DE JUNHO DE 2018. | E | Parcialmente validado | [Decreto_RJ_46436_2018_Original.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/02_Decretos/Decretos_Estaduais_RJ_Etapa2_Complementares/Decreto_RJ_46436_2018_Original.pdf) |
 | Decreto estadual nº 46.548, de 01/01/2019 | DISPÕE SOBRE O PROGRAMA DE REAVALIAÇÃO DE DESPESAS OPERACIONAIS NO QUE TANGE À REVISÃO, AO REAJUSTE E À REPACTUAÇÃO DOS CONTRATOS ADMINISTRATIVOS NO ÂMBITO DOS ÓRGÃOS E ENTIDADES DA ADMINISTRAÇÃO PÚBLICA DIRETA, INDIRETA… | B | Validado em fonte oficial | [Decreto_RJ_46548_2019_Original.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/02_Decretos/Decretos_Estaduais_RJ_2009_2023/2019/Decreto_RJ_46548_2019_Original.pdf) |
 | Decreto estadual nº 46.550, de 01/01/2019 | ESTABELECE DIRETRIZES DA POLÍTICA DE COMUNICAÇÃO SOCIAL E NORMAS PARA A LICITAÇÃO, CONTRATAÇÃO E EXECUÇÃO DE SERVIÇOS DE COMUNICAÇÃO NO ÂMBITO DA ADMINISTRAÇÃO PÚBICA ESTADUAL, E DÁ OUTRAS PROVIDÊNCIAS. | B | Validado em fonte oficial | [Decreto_RJ_46550_2019_Original.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/02_Decretos/Decretos_Estaduais_RJ_2009_2023/2019/Decreto_RJ_46550_2019_Original.pdf) |
 | Decreto estadual nº 46.631, de 04/04/2019 | REGULAMENTA O ENVIO DE INFORMAÇÕES SOBRE CONTRATAÇÕES NA ÁREA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO PARA ANÁLISE TÉCNICA DA SUBSECRETARIA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DA SECRETARIA DE ESTADO DA CASA CIVI… | A | Validado em fonte oficial | [Decreto_RJ_46631_2019_Original.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/02_Decretos/Decretos_Estaduais_RJ_2009_2023/2019/Decreto_RJ_46631_2019_Original.pdf) |
@@ -375,6 +411,7 @@ Os links levam ao arquivo dentro do repositório (caminho relativo a partir dest
 | Decreto estadual nº 48.855, de 18/12/2023 | ALTERA O DECRETO Nº 47.680, DE 12 DE JULHO DE 2021, E REVOGA OS DISPOSITIVOS QUE MENCIONA. | A | Validado em fonte oficial | [Decreto_RJ_48855_2023_Original.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/02_Decretos/Decretos_Estaduais_RJ_2009_2023/2023/Decreto_RJ_48855_2023_Original.pdf) |
 | Decreto estadual nº 48.865, de 26/12/2023 | REGULAMENTA AS LICITAÇÕES PELO CRITÉRIO DE JULGAMENTO POR TÉCNICA E PREÇO, NO ÂMBITO DA ADMINISTRAÇÃO PÚBLICA ESTADUAL DIRETA, AUTÁRQUICA E FUNDACIONAL. | A | Validado em fonte oficial | [Decreto_RJ_48865_2023_Original.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/02_Decretos/Decretos_Estaduais_RJ_2009_2023/2023/Decreto_RJ_48865_2023_Original.pdf) |
 | Decreto estadual nº 48.876, de 28/12/2023 | DÁ NOVA REDAÇÃO AO §2º DO ART. 1º E AO INCISO I DO ART. 5º DO DECRETO N.º 3.147, DE 28 DE ABRIL DE 1980, QUE REGULAMENTA O CAPÍTULO IV DO TÍTULO V DO CÓDIGO DE ADMINISTRAÇÃO FINANCEIRA E CONTABILIDADE PÚBLICA, APROVADO P… | A | Validado em fonte oficial | [Decreto_RJ_48876_2023_Original.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/02_Decretos/Decretos_Estaduais_RJ_2009_2023/2023/Decreto_RJ_48876_2023_Original.pdf) |
+| Lei nº 5.414, de 19/03/2009 | DISPÕE SOBRE AS ATRIBUIÇÕES E O FUNCIONAMENTO DAS ASSESSORIAS JURÍDICAS DAS SECRETARIAS DE ESTADO DO RIO DE JANEIRO. | E | Integralmente validado | [Lei_RJ_5414_2009_Original.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/01_Leis/Lei_RJ_5414_2009_Original.pdf) |
 | Lei nº 5.427, de 01/04/2009 | ESTABELECE NORMAS SOBRE ATOS E PROCESSOS ADMINISTRATIVOS NO ÂMBITO DO ESTADO DO RIO DE JANEIRO E DÁ OUTRAS PROVIDÊNCIAS. | E | Integralmente validado | [Lei_RJ_5427_2009_Original.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/01_Leis/Lei_RJ_5427_2009_Original.pdf) |
 | Lei nº 5.476, de 15/06/2009 | OBRIGA OS FORNECEDORES DE SERVIÇOS A DISPONIBILIZAREM NAS FATURAS SEUS ENDEREÇOS COMPLETOS, E DÁ OUTRAS PROVIDÊNCIAS. | B | Integralmente validado | [Lei_RJ_5476_2009_Original.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/01_Leis/Lei_RJ_5476_2009_Original.pdf) |
 | Lei nº 6.450, de 15/05/2013 | DISPÕE SOBRE O CUSTEIO DE PRESTAÇÃO DE SERVIÇOS DE NATUREZA JURÍDICA COM O FIM QUE SE ESPECIFICA, E DÁ OUTRAS PROVIDÊNCIAS. | E | Integralmente validado | [Lei_RJ_6450_2013_Original.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/01_Leis/Lei_RJ_6450_2013_Original.pdf) |
@@ -434,6 +471,8 @@ Os links levam ao arquivo dentro do repositório (caminho relativo a partir dest
 | Minuta-padrão PGE-RJ: Pregão eletrônico - contratação de serviços para utilização do SIGA | Modelo padronizado: Pregão eletrônico - contratação de serviços para utilização do SIGA | A; B | Parcialmente validado | [MinutaPadrao_PGE_RJ_PREGAO_ELETRONICO_CONTRAT_SERVICOS_SIGA_MAR_2021.doc](../../01_Normas_Licitacao/02_Estadual_RJ/06_Outros_Normativos/Minutas_Padrao_PGE_Lei_8666/MinutaPadrao_PGE_RJ_PREGAO_ELETRONICO_CONTRAT_SERVICOS_SIGA_MAR_2021.doc) |
 | Minuta-padrão PGE-RJ: Tomada de preços – Serviços | Modelo padronizado: Tomada de preços – Serviços | A | Parcialmente validado | [MinutaPadrao_PGE_RJ_TOMADA_DE_PRECOS_SERVICOS_JAN_22.doc](../../01_Normas_Licitacao/02_Estadual_RJ/06_Outros_Normativos/Minutas_Padrao_PGE_Lei_8666/MinutaPadrao_PGE_RJ_TOMADA_DE_PRECOS_SERVICOS_JAN_22.doc) |
 | Minuta-padrão PGE-RJ: Concorrência – Obras | Modelo padronizado: Concorrência – Obras | A | Parcialmente validado | [MinutaPadrao_PGE_RJ_CONCORRENCIA_OBRAS_JAN_22.doc](../../01_Normas_Licitacao/02_Estadual_RJ/06_Outros_Normativos/Minutas_Padrao_PGE_Lei_8666/MinutaPadrao_PGE_RJ_CONCORRENCIA_OBRAS_JAN_22.doc) |
+| Resolução CGE nº 70, de 23/12/2020 | DISPÕE SOBRE O PLANO ANUAL DE ATIVIDADES DA AUDITORIA INTERNA - PLANAT E DO RELATÓRIO ANUAL DE ATIVIDADES RANAT DAS UNIDADES DE CONTROLE INTERNO DOS ÓRGÃOS E ENTIDADES DO PODER EXECUTIVO ESTADUAL, E DÁ OUTRAS PROVIDÊNCIA… | E | Integralmente validado | [Resolucao_CGE_RJ_70_2020_Original.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/04_Resolucoes/Resolucao_CGE_RJ_70_2020_Original.pdf) |
+| Resolução CGE nº 87, de 26/05/2021 | Regimento interno do FACI-RJ [resumo do levantamento; ementa oficial não extraída automaticamente] | E | Integralmente validado | [Resolucao_CGE_RJ_87_2021_Original.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/04_Resolucoes/Resolucao_CGE_RJ_87_2021_Original.pdf) |
 | Resolução CGE nº 118, de 12/01/2022 | DEFINE OS PROCEDIMENTOS PARA O REGISTRO DAS SANÇÕES APLICADAS PELOS ÓRGÃOS E ENTIDADES DO PODER EXECUTIVO DO ESTADO QUE TRATA A LEI Nº 12.846, DE 1º DE AGOSTO DE 2013. | E | Integralmente validado | [Resolucao_CGE_RJ_118_2022_Original.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/04_Resolucoes/Resolucao_CGE_RJ_118_2022_Original.pdf) |
 | Resolução CGE nº 149, de 04/07/2022 | DEFINE OS PROCEDIMENTOS PARA O REGISTRO DAS SANÇÕES APLICADAS PELOS ÓRGÃOS E ENTIDADES DO PODER EXECUTIVO DO ESTADO QUE TRATA A LEI Nº 12.846, DE 1º DE AGOSTO DE 2013 E REVOGA A RESOLUÇÃO CGE Nº 118, DE 12 DE JANEIRO DE … | E | Integralmente validado | [Resolucao_CGE_RJ_149_2022_Original.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/04_Resolucoes/Resolucao_CGE_RJ_149_2022_Original.pdf) |
 | Resolução Conjunta PGE/SEPLAG nº 187, de 14/12/2021 | ESTABELECE A LISTA DE VERIFICAÇÃO (CHECKLIST) E A DECLARAÇÃO DE CONFORMIDADE COM A MINUTA-PADRÃO COMO REQUISITOS OBRIGATÓRIOS DE INSTRUÇÃO DA FASE PREPARATÓRIA DAS CONTRATAÇÕES E DÁ OUTRAS PROVIDÊNCIAS. | A | Parcialmente validado | [Resolucao_Conjunta_PGE_SEPLAG_RJ_187_2021_Original.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/04_Resolucoes/Resolucao_Conjunta_PGE_SEPLAG_RJ_187_2021_Original.pdf) |
@@ -445,8 +484,10 @@ Os links levam ao arquivo dentro do repositório (caminho relativo a partir dest
 | Resolução PGE nº 2.429, de 07/01/2008 | APROVA MINUTA-PADRÃO DE CLÁUSULA – PADRÃO DE PRAZO DE VIGÊNCIA DOS CONTRATOS ADMINISTRATIVOS. (P-03/08) | B | Parcialmente validado | [Resolucao_PGE_RJ_2429_2008_PortalPGE.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/04_Resolucoes/PGE_Minutas_Padrao/Resolucao_PGE_RJ_2429_2008_PortalPGE.pdf) |
 | Resolução PGE nº 2.522, de 08/09/2008 | APROVA A MINUTA PADRÃO DE DE CLÁUSULA REAPRESENTAÇÃO – DE FATURA POR CULPA DA CONTRATADA. (P- 08/08) | B | Parcialmente validado | [Resolucao_PGE_RJ_2522_2008_PortalPGE.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/04_Resolucoes/PGE_Minutas_Padrao/Resolucao_PGE_RJ_2522_2008_PortalPGE.pdf) |
 | Resolução PGE nº 2.569, de 14/01/2008 | APROVA MINUTA-PADRÃO DE EDITAL DE PREGÃO ELETRÔNICO PARA CONTRATAÇÃO DE SERVIÇOS COMUNS. (P- 01 / 09 ) | A; B | Parcialmente validado | [Resolucao_PGE_RJ_2569_2008_PortalPGE.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/04_Resolucoes/PGE_Minutas_Padrao/Resolucao_PGE_RJ_2569_2008_PortalPGE.pdf) |
+| Resolução PGE nº 2.570, de 14/01/2009 | APROVA MINUTA-PADRÃO DE EDITAL DE PREGÃO ELETRÔNICO PARA CONTRATAÇÃO DE BENS COMUNS. (P02/09). | A | Parcialmente validado | [Resolucao_PGE_RJ_2570_2009_Original.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/04_Resolucoes/Resolucao_PGE_RJ_2570_2009_Original.pdf) |
 | Resolução PGE nº 2.599, de 30/03/2009 | [ementa não extraída automaticamente; ver documento] | A | Parcialmente validado | [Resolucao_PGE_RJ_2599_2009_PortalPGE.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/04_Resolucoes/PGE_Minutas_Padrao/Resolucao_PGE_RJ_2599_2009_PortalPGE.pdf) |
 | Resolução PGE nº 2.664, de 18/08/2009 | [ementa não extraída automaticamente; ver documento] | A | Parcialmente validado | [Resolucao_PGE_RJ_2664_2009_PortalPGE.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/04_Resolucoes/PGE_Minutas_Padrao/Resolucao_PGE_RJ_2664_2009_PortalPGE.pdf) |
+| Resolução PGE nº 2.722, de 16/11/2009 | APROVA MINUTA-PADRÃO DE CONTRATO DE LOCAÇÃO DE IMÓVEL PELA ADMINISTRAÇÃO PÚBLICA ESTADUAL. (P06/2009). | B | Integralmente validado | [Resolucao_PGE_RJ_2722_2009_Original.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/04_Resolucoes/Resolucao_PGE_RJ_2722_2009_Original.pdf) |
 | Resolução PGE nº 2.795, de 27/04/2010 | APROVA MINUTA-PADRÃO DE EDITAL DE CONCORRÊNCIA PARA A CONTRATAÇÃO DE SERVIÇOS PELA ADMINISTRAÇÃO PÚBLICA ESTADUAL. (P-01/10) | A; B | Parcialmente validado | [Resolucao_PGE_RJ_2795_2010_PortalPGE.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/04_Resolucoes/PGE_Minutas_Padrao/Resolucao_PGE_RJ_2795_2010_PortalPGE.pdf) |
 | Resolução PGE nº 2.796, de 27/04/2010 | APROVA MINUTA-PADRÃO DE EDITAL DE CONCORRÊNCIA PARA COMPRAS PELA ADMINISTRAÇÃO PÚBLICA ESTADUAL. (P-02/10) | A | Parcialmente validado | [Resolucao_PGE_RJ_2796_2010_PortalPGE.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/04_Resolucoes/PGE_Minutas_Padrao/Resolucao_PGE_RJ_2796_2010_PortalPGE.pdf) |
 | Resolução PGE nº 2.797, de 27/04/2010 | [ementa não extraída automaticamente; ver documento] | A | Parcialmente validado | [Resolucao_PGE_RJ_2797_2010_PortalPGE.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/04_Resolucoes/PGE_Minutas_Padrao/Resolucao_PGE_RJ_2797_2010_PortalPGE.pdf) |
@@ -529,10 +570,15 @@ Os links levam ao arquivo dentro do repositório (caminho relativo a partir dest
 | Resolução PGE nº 4.348, de 30/01/2019 | REVOGA AS RESOLUÇÕES PGE N°S 2.569 E 2.570, DE 14 DE JANEIRO DE 2009 | A | Parcialmente validado | [Resolucao_PGE_RJ_4348_2019_PortalPGE.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/04_Resolucoes/PGE_Minutas_Padrao/Resolucao_PGE_RJ_4348_2019_PortalPGE.pdf) |
 | Resolução PGE nº 4.447, de 09/09/2019 | ALTERA DISPOSITIVOS DAS MINUTASPADRÃO DE EDITAIS DE LICITAÇÃO E DE CONTRATOS RELATIVOS ÀS CONDIÇÕES DE PARTICIPAÇÃO, APLICAÇÃO DE SANÇÕES E PENALIDADES E ITEM DA O K RESOLUÇÃO PGE N° 3603/2014, NA FORMA QUE MENCIONA | A; B | Parcialmente validado | [Resolucao_PGE_RJ_4447_2019_PortalPGE.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/04_Resolucoes/PGE_Minutas_Padrao/Resolucao_PGE_RJ_4447_2019_PortalPGE.pdf) |
 | Resolução PGE nº 4345, de 30/01/2019 | ALTERA DISPOSIÇÕES DAS MINUTAS-PADRÃO DE EDITAIS DE LICITAÇÃO E DE CONTRATOS RELATIVOS À PARTICIPAÇÃO DE CONSÓRCIOS, PREÇO OFERTADO PELA LICITANTE, GARANTIA E ACEITAÇÃO DO OBJETO DO CONTRATO, NA FORMA QUE MENCIONA. | A | Integralmente validado | [Resolucao_PGE_RJ_4345_2019_Original.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/04_Resolucoes/Resolucao_PGE_RJ_4345_2019_Original.pdf) |
+| Resolução PGE nº 4459, de 02/09/2019 | Consulta pública de cláusula-padrão sobre prazo de pedido de reajuste nas minutas-padrão [resumo do levantamento; ementa oficial não extraída automaticamente] | A; B | Integralmente validado | [Resolucao_PGE_RJ_4459_2019_Original.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/04_Resolucoes/Resolucao_PGE_RJ_4459_2019_Original.pdf) |
 | Resolução PGE nº 4.506, de 31/01/2020 | [ementa não extraída automaticamente; ver documento] | A | Parcialmente validado | [Resolucao_PGE_RJ_4506_2020_PortalPGE.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/04_Resolucoes/PGE_Minutas_Padrao/Resolucao_PGE_RJ_4506_2020_PortalPGE.pdf) |
+| Resolução PGE nº 4496, de 14/01/2020 | Consulta pública de cláusulas-padrão (Lei 6.019/1974 e Simples Nacional) nas minutas-padrão [resumo do levantamento; ementa oficial não extraída automaticamente] | A; B | Integralmente validado | [Resolucao_PGE_RJ_4496_2020_Original.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/04_Resolucoes/Resolucao_PGE_RJ_4496_2020_Original.pdf) |
 | Resolução PGE nº 4.686, de 23/03/2021 | ALTERA AS MINUTAS-PADRÃO DE EDITAIS DE LICITAÇÃO DE PREGÃO ELETRÔNICO E PRESENCIAL, NA FORMA QUE MENCIONA. Art. 2º - A carta de fiança bancária deverá conter, no mínimo, os seguintes requisitos: I - valor suficiente para… | A; B | Parcialmente validado | [Resolucao_PGE_RJ_4686_2021_PortalPGE.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/04_Resolucoes/PGE_Minutas_Padrao/Resolucao_PGE_RJ_4686_2021_PortalPGE.pdf) |
 | Resolução PGE nº 4.814, de 15/02/2022 | ALTERA DISPOSIÇÕES DAS MINUTAS-PADRÃO DE EDITAIS DE LICITAÇÃO NAS MODALIDADES CONCORRÊNCIA E TOMADA DE PREÇOS RELATIVAS AO REGIME DE EXECUÇÃO, NA FORMA QUE MENCIONA. DE 10.02.2022 PROCESSO Nº SEI-330026/000064/2022 - Con… | A; B | Parcialmente validado | [Resolucao_PGE_RJ_4814_2022_PortalPGE.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/04_Resolucoes/PGE_Minutas_Padrao/Resolucao_PGE_RJ_4814_2022_PortalPGE.pdf) |
+| Resolução SECCG nº 57, de 27/08/2019 | DEFINE OS PROCEDIMENTOS A SEREM OBSERVADOS PELOS ÓRGÃOS E ENTIDADES DO SISGETRANSP , PARTICIPANTES E ADERENTES DE ATAS DE REGISTRO DE PREÇOS REFERENTES A FORNECIMENTO DE COMBUSTÍVEIS REALIZADAS PELO ÓRGÃO CENTRAL, DO SIS… | A | Parcialmente validado | [Resolucao_SECCG_RJ_57_2019_Original.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/04_Resolucoes/Resolucao_SECCG_RJ_57_2019_Original.pdf) |
 | Resolução SECCG nº 61, de 16/09/2019 | DISCIPLINA A GESTÃO DO CADASTRO DE FORNECEDORES NO ÂMBITO DO PODER EXECUTIVO DO ESTADO DO RIO DE JANEIRO. | A; D | Parcialmente validado | [Resolucao_SECCG_RJ_61_2019_Original.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/04_Resolucoes/Resolucao_SECCG_RJ_61_2019_Original.pdf) |
+| Resolução SEFAZ nº 377, de 11/02/2011 | ESTABELECE NORMAS INTERNAS RELATIVAS À ATUAÇÃO DAS COMISSÕES DE ACOMPANHAMENTO E FISCALIZAÇÃO DE CONTRATOS E INSTRUMENTOS CONGÊNERES FIRMADOS PELA SEFAZ. | B | Integralmente validado | [Resolucao_SEFAZ_RJ_377_2011_Original.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/04_Resolucoes/Resolucao_SEFAZ_RJ_377_2011_Original.pdf) |
+| Resolução SEFAZ nº 401, de 24/06/2022 | ESTABELECE NORMAS INTERNAS RELATIVAS À ATUAÇÃO E RESPONSABILIZAÇÃO DOS GESTORES E FISCAIS DAS CONTRATAÇÕES FIRMADAS NO ÂMBITO DA SECRETARIA DE FAZENDA DO ESTADO DO RIO DE JANEIRO. | B; E | Parcialmente validado | [Resolucao_SEFAZ_RJ_401_2022_Original.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/04_Resolucoes/Resolucao_SEFAZ_RJ_401_2022_Original.pdf) |
 | Resolução SEPLAG nº 429, de 11/01/2011 | REGULAMENTA A UTILIZAÇÃO DA MODALIDADE LICITATÓRIA DE PREGÃO, NA FORMA ELETRÔNICA, NO ÂMBITO DO PODER EXECUTIVO DO ESTADO DO RIO DE JANEIRO, REVOGA A RESOLUÇÃO SEPLAG Nº 7, DE 01 DE FEVEREIRO DE 2007, E DÁ OUTRAS PROVIDÊ… | A | Integralmente validado | [Resolucao_SEPLAG_RJ_429_2011_Original.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/04_Resolucoes/Resolucao_SEPLAG_RJ_429_2011_Original.pdf) |
 | Resolução SEPLAG nº 843, de 28/12/2012 | DISCIPLINA O ACORDO DE NIVEL DE SERVIÇO RELATIVO AOS SERVIÇOS CONTRATADOS PELOS ÓRGÃOS E ENTIDADES DO PODER EXECUTIVO DO ESTADO DO RIO DE JANEIRO, COM BASE NO ARTIGO 4º DO DECRETO 41.203/2008, E DÁ OUTRAS PROVIDÊNCIAS. | B | Integralmente validado | [Resolucao_SEPLAG_RJ_843_2012_Original.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/04_Resolucoes/Resolucao_SEPLAG_RJ_843_2012_Original.pdf) |
 | Resolução SEPLAG nº 1.174, de 08/08/2014 | DISCIPLINA A RENOVAÇÃO DO CERTIFICADO DE PREGOEIRO CONCEDIDO AOS INTEGRANTES DA REDE DE PREGOEIROS DO GOVERNO DO ESTADO DO RIO DE JANEIRO - REDPREG. | A | Integralmente validado | [Resolucao_SEPLAG_RJ_1174_2014_Original.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/04_Resolucoes/Resolucao_SEPLAG_RJ_1174_2014_Original.pdf) |
