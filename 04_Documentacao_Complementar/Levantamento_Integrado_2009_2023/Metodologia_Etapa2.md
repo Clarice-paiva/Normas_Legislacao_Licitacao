@@ -1,0 +1,66 @@
+# Metodologia da Etapa 2 – Levantamento documental histórico integrado (2009–2023)
+
+## 1. Escopo
+
+- **Período:** normas vigentes ou aplicáveis em algum momento entre 01/01/2009 e 31/12/2023, inclusive normas anteriores a 2009 ainda em vigor no período. Nenhum documento publicado após 31/12/2023 integra o corpus; atos posteriores aparecem apenas como informação sobre revogação ou alteração.
+- **Esferas:** federal (normas nacionais e normas próprias da Administração federal) e estadual (Rio de Janeiro).
+- **Eixos temáticos:**
+  - A – Planejamento, licitações e contratações;
+  - B – Formalização e execução contratual;
+  - C – Execução orçamentária e financeira (empenho, liquidação, pagamento, restos a pagar, encerramento do exercício, programação financeira, suprimento de fundos etc.);
+  - D – Sistemas (SIAFI, SIAFEM, SIAFE-Rio, SIGA, SIASG, Comprasnet/Compras.gov.br, SICAF);
+  - E – Governança, controle e responsabilização.
+- **Fora desta etapa:** Banco Mundial (pastas preservadas sem alteração).
+
+## 2. Natureza dos documentos
+
+| Categoria | Exemplos | Como aparece no índice |
+|---|---|---|
+| Norma jurídica | Leis, leis complementares, decretos-leis, medidas provisórias, decretos | "Norma jurídica (...)" |
+| Ato administrativo normativo | Instruções normativas, portarias normativas, resoluções, orientações normativas | "Ato administrativo normativo" |
+| Documento de orientação operacional | Manuais, cadernos, modelos | Nenhum incorporado nesta etapa (ver pendências) |
+
+O âmbito de aplicação é registrado em cada linha. Normas infralegais federais (instruções normativas e portarias do SISG/SEGES) aparecem como "Federal; aplicação ao Estado do RJ não presumida": a etapa não presume que vinculem o Estado sem documento que o indique.
+
+## 3. Fontes e métodos de acesso
+
+| Fonte | Uso | Método |
+|---|---|---|
+| DOERJ – Imprensa Oficial do RJ (ioerj.com.br) | Decretos, leis e resoluções estaduais (texto original publicado) | Lista de edições do dia em `do_seleciona_edicao.php?data=<AAAAMMDD em base64>`; na página da edição, `var pd="GUID"`; o PDF integral fica em `mostra_edicao.php?k=pd[0:12]+"P"+pd[12:]`. Cada matéria termina com o marcador `Id: <número>`, igual ao número da matéria na busca. |
+| DOERJ – busca textual (`busca_do.php`) | Varredura temática | POST com `textobusca` entre aspas (expressão exata), `busca[jornal]=12` (Parte I), ano e mês. Limite de 100 resultados por consulta; não aceita número de ato; o link "Ver Texto" do resultado não funciona (HTTP 404). |
+| Portal da Legislação – Planalto | Leis, LC, MP e decretos federais | Download da página HTML oficial; PDF documental gerado a partir dela. |
+| Portal de Compras – gov.br/compras (seção Legislação) | Instruções normativas, portarias, orientações normativas e resoluções do SISG/SEGES | Leitura integral do catálogo (vigentes e revogadas), download de cada página, seleção documentada. |
+| REDELOG/SEPLAG-RJ | Relação oficial de normas estaduais de logística; páginas do DOERJ disponibilizadas | Leitura das páginas de legislação; PDFs vinculados usados apenas quando a edição integral não foi localizada. |
+
+## 4. Procedimento
+
+1. **Verificação do acervo anterior:** contagem de arquivos e conferência do manifesto SHA-256 (todos os 96 PDFs conferem).
+2. **Reavaliação das 433 normas excluídas** à luz do escopo ampliado (eixo C e normas anteriores a 2009 vigentes no período) – ver `Reavaliacao_Normas_Excluidas.csv`.
+3. **Localização dos atos estaduais** pelo cabeçalho do ato nas edições da Parte I a partir da data provável; recorte das páginas do cabeçalho até o primeiro marcador `Id:` posterior (fim da matéria). O PDF da edição integral tem seu hash registrado.
+4. **Varredura temática no DOERJ** por 48 expressões exatas, ano a ano (desdobrada por mês quando o ano tem 100 ou mais resultados).
+5. **Normas federais:** leitura integral do catálogo de legislação do Portal de Compras (332 atos até 2023) e lista curada de 71 páginas do Planalto (leis, decretos, compilados).
+6. **Seleção** com justificativa individual para cada exclusão (`Normas_Excluidas_Etapa2.csv`).
+7. **Classificação temática** (assunto principal e secundários) por regras de palavras-chave aplicadas à ementa, revisável; o eixo e a área do acervo foram atribuídos na seleção.
+8. **Índice consolidado** (CSV, XLSX e Markdown), registro de buscas e manifesto de integridade.
+
+## 5. Critérios de validação
+
+| Categoria | Quando se aplica |
+|---|---|
+| Integralmente validado | Texto integral do ato no DOERJ (do cabeçalho ao marcador `Id:`), sem anexos referidos ou com anexos presentes |
+| Parcialmente validado | Anexos referidos não conferidos; apenas republicação localizada; texto obtido de página oficial em HTML sem conferência com o diário oficial |
+| Fonte secundária pendente de validação oficial | Nenhum documento incorporado nesta categoria |
+| Norma identificada mas documento integral não localizado | Ver `Normas_Nao_Localizadas.csv` |
+| Documento inacessível | Fontes bloqueadas ou indisponíveis (SEFAZ-RJ, TCE-RJ, ALERJ, DOU) |
+| Descartado com justificativa | `Normas_Excluidas_Etapa2.csv` e `Reavaliacao_Normas_Excluidas.csv` |
+
+## 6. Padrão de nomes dos novos arquivos
+
+- Estaduais: `Decreto_RJ_<número>_<ano>_<Original|Republicacao|Retificacao>.pdf`, `Lei_RJ_<número>_<ano>_Original.pdf`, `Resolucao_<órgão>_RJ_<número>_<ano>_<versão>.pdf` (mesmo padrão da etapa anterior).
+- Federais: `Federal_<espécie>_<órgão>_<número>_<ano>[_Compilado]_CopiaHTML.pdf`. O sufixo `CopiaHTML` indica que o PDF foi gerado a partir da página oficial; o cabeçalho de cada página do PDF informa a URL e a data de acesso.
+
+Os arquivos preexistentes mantêm seus nomes.
+
+## 7. Scripts
+
+Os scripts usados estão em `scripts/` (Python 3 e Node.js com Playwright). Eles podem ser executados novamente para refazer as consultas e conferir os resultados.
