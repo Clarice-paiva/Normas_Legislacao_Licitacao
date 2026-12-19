@@ -722,6 +722,23 @@ def wcsv(path, data, cols):
 _ESP = {"IN": "Instrução Normativa", "Orientacao Normativa": "Orientação Normativa", "Resolucao": "Resolução"}
 for _r in rows:
     _r["Espécie normativa"] = _ESP.get(_r["Espécie normativa"], _r["Espécie normativa"])
+# ---------------------------------------------------------------- 5B. Referência da publicação original no DOU (Lote 4B)
+# Pesquisa feita em 19/12/2026 na busca alternativa da Imprensa Nacional (pesquisa.in.gov.br), pelo navegador do computador da pesquisadora.
+DOUREF = json.load(open(f"{W}/dou/dou_ref.json"))
+for r in rows:
+    x = DOUREF.get(r["ID do documento"])
+    if not x:
+        continue
+    ant = r["Data de publicação"]
+    r["Data de publicação"] = f"DOU de {x['data']}"
+    obs = (f"Lote 4B: publicação original localizada no Diário Oficial da União, {x['secao']}, {x['data']}, p. {x['pagina']} "
+           f"(pesquisa.in.gov.br, acesso em 19/12/2026; visualizador oficial: {x['url']}). O PDF da página do DOU não foi incorporado ao acervo.")
+    _m = re.search(r"(\d{1,2})\.(\d{1,2})\.(\d{4})", ant or "")
+    if _m and f"{int(_m.group(1)):02d}/{int(_m.group(2)):02d}/{_m.group(3)}" != x["data"]:
+        obs += f" Atenção: a fonte anterior informa {ant}, diferente da data localizada (a página encontrada pode ser de republicação ou de edição extra)."
+    r["Observações"] = (r["Observações"] + " " if r["Observações"] else "") + obs
+    r["Status de validação"] = r["Status de validação"].replace("não conferido com o DOU original", "texto não conferido com a página do DOU") + "; publicação no DOU localizada (data e página na busca oficial)"
+
 rows.sort(key=lambda r: (r["Esfera"], r["Área do acervo"], r["Espécie normativa"], r["Ano"], r["Número"]))
 wcsv(f"{OUT}/Indice_Documental_Consolidado.csv", rows, COLS)
 wcsv(f"{OUT}/Reavaliacao_Normas_Excluidas.csv", reav, list(reav[0].keys()))

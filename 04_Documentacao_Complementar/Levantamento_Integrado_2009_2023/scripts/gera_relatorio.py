@@ -131,7 +131,7 @@ pv = [x for x in idx if status_cat(x) == "Parcialmente validado"]
 pc = C.Counter()
 for x in pv:
     s = x["Status de validação"]
-    pc["Atos federais (texto de página oficial em HTML, não conferido com o DOU)" if x["Esfera"] == "Federal" else
+    pc[("Atos federais (texto de página oficial em HTML; publicação no DOU localizada, texto não conferido com a página do DOU)" if "DOU localizada" in x["Status de validação"] else "Atos federais (texto de página oficial em HTML, não conferido com o DOU)") if x["Esfera"] == "Federal" else
        "PGE-RJ: arquivos do portal (resoluções e minutas-padrão), publicação no DOERJ não conferida" if "portal oficial da PGE" in s or "arquivo original do portal" in s else
        "PGE-RJ: enunciados e orientações (página do DOERJ conferida pelo número; texto não conferido manualmente)" if "enunciado/orientação" in s else
        "Estaduais do DOERJ com anexos referidos e não conferidos individualmente" if "anexos" in s.lower() else
@@ -153,10 +153,10 @@ w("")
 
 w("## 15. Lacunas\n")
 w("""- **SEFAZ-RJ:** o portal (www.fazenda.rj.gov.br) devolve página antibot neste ambiente. As resoluções da SEFAZ de cota, programação financeira, pagamentos e encerramento foram obtidas pelo DOERJ, mas manuais e normas operacionais do SIAFE-Rio publicados só no portal da SEFAZ não foram consultados.
-- **Tesouro Nacional:** o Manual SIAFI (conteudo.tesouro.gov.br) foi liberado no ambiente, mas o site respondeu HTTP 503 nas tentativas de 19/12/2026 (madrugada e nova tentativa às 12h UTC); o MCASP não foi localizado nas páginas acessíveis do gov.br e do Tesouro Transparente.
+- **Tesouro Nacional:** o Manual SIAFI (conteudo.tesouro.gov.br) respondeu HTTP 503 em todas as tentativas de 19/12/2026, inclusive pelo navegador do computador da pesquisadora (13h UTC), o que indica indisponibilidade do próprio site; o MCASP não foi localizado nas páginas acessíveis do gov.br e do Tesouro Transparente.
 - **TCE-RJ:** conexão recusada; deliberações e atos normativos não pesquisados.
 - **ALERJ:** a base de legislação (contlei.nsf) voltou a responder em 19/12/2026, de forma instável (falhas intermitentes de conexão). No Lote 4A foram incorporadas 7 leis em cópia derivada do HTML (Leis 287/1979, 4.103/2003, 5.006/2007, 6.045/2011, 6.072/2011, 7.719/2017 e 8.231/2018). O texto da ALERJ pode trazer redação atualizada e a publicação original no DOERJ dessas leis não foi conferida. A busca temática na base foi limitada a 10 expressões; algumas consultas genéricas ("LICITAÇÃO", "PREGÃO") voltaram vazias, possivelmente por instabilidade, e não há garantia de que todas as leis estaduais pertinentes tenham sido identificadas.
-- **DOU (in.gov.br):** redirecionamento; os atos federais foram obtidos no Planalto e no gov.br, sem conferência com o DOU.
+- **DOU:** a busca do in.gov.br estava em manutenção e não abre a partir do servidor. No Lote 4B, a busca alternativa da Imprensa Nacional (pesquisa.in.gov.br) foi consultada pelo navegador do computador da pesquisadora para os 237 atos federais com data a partir de 1990: a publicação original (data, seção e página) foi localizada para 75 documentos do índice e registrada nas observações. A busca não devolveu o cabeçalho dos demais (o índice textual da busca alternativa é incompleto, sobretudo antes de 2017), e 4 resultados de outros órgãos com o mesmo número foram descartados. Os PDFs das páginas do DOU não foram incorporados: o download no computador da pesquisadora foi bloqueado pelas regras de segurança do ambiente e depende de autorização expressa. O texto dos atos continua sendo o da página HTML oficial (Planalto ou gov.br).
 - **CGE-RJ:** depois da liberação, www.cge.rj.gov.br redireciona ao portal já consultado (só atos de ouvidoria, transparência e LGPD) e o SISGED exige login; atos da CGE foram obtidos pelo DOERJ.
 - **DOERJ:** a busca textual devolve no máximo 100 resultados por consulta (desdobrada por mês quando necessário) e não aceita números; portarias e despachos não foram extraídos na varredura temática (volume e baixa pertinência normativa); a Parte I digital só existe desde 03/03/2008.
 - **PGE-RJ:** manuais (carregados em 12/2024, sem data de edição demonstrada) e pareceres referenciais (versões de 2025/2026) não foram incorporados; checklists não foram listados na página.
@@ -173,16 +173,17 @@ w("")
 
 w("## 17. Cobertura alcançada\n")
 td = C.Counter(x["Decisão"] for x in tri)
-w(f"""- **Federal:** todo o catálogo de legislação do gov.br/compras na data de acesso (332 atos lidos) e 71 atos do Planalto selecionados a partir das remissões das leis gerais e das normas de execução. Não houve busca sistemática no DOU.
+w(f"""- **Federal:** todo o catálogo de legislação do gov.br/compras na data de acesso (332 atos lidos) e 71 atos do Planalto selecionados a partir das remissões das leis gerais e das normas de execução. No DOU, houve busca dirigida da publicação original dos atos do índice (Lote 4B), não varredura temática.
 - **RJ, por número:** todas as normas citadas nas fontes anteriores e nas 433 exclusões.
 - **RJ, varredura temática do DOERJ (Lote 2):** 48 de 48 expressões consultadas, ano a ano de 2009 a 2023. Foram extraídas e triadas {len(tri)} matérias dos tipos Resolução, Resolução Conjunta, Decreto, Deliberação, Lei, Lei Complementar e Ordem de Serviço: {td.get('Incluída', 0)} incluídas, {td.get('Já no acervo', 0)} já estavam no acervo, {td.get('Corrigida', 0)} corrigida, {td.get('Descartada', 0)} descartadas com justificativa e {td.get('Não avaliada', 0)} não avaliadas (marcador de fim da matéria não encontrado).
 - **RJ, fontes complementares (Lote 3):** portal da PGE-RJ (minutas-padrão, resoluções correspondentes, enunciados, orientações administrativas, resoluções internas), listas do REDELOG/SEPLAG e Compêndio, páginas acessíveis da CGE-RJ e do SIGA.
 - **RJ, base de leis da ALERJ (Lote 4A):** 10 expressões consultadas e 7 leis incorporadas (ver seção 15).
+- **Federal, DOU (Lote 4B):** 237 atos pesquisados na busca alternativa da Imprensa Nacional; publicação original localizada para 75 documentos (data, seção e página), sem incorporação dos PDFs.
 - Por esses limites, não é possível afirmar exaustividade.
 """)
 
 w("## 18. Pendências\n")
-w("""1. **Acesso:** SEFAZ-RJ (antibot), TCE-RJ e DOU continuam bloqueando o acesso automatizado (nova tentativa em 19/12/2026, 12h UTC); o SISGED da CGE-RJ exige login; o Manual SIAFI (Tesouro) continua respondendo HTTP 503. A base da ALERJ responde de forma instável: ampliar a busca temática de leis estaduais e conferir no DOERJ a publicação original das 7 leis obtidas na ALERJ.
+w("""1. **Acesso:** SEFAZ-RJ (antibot) e TCE-RJ continuam bloqueando o acesso automatizado (nova tentativa em 19/12/2026, 12h UTC). DOU: falta localizar a publicação dos atos federais que a busca alternativa não devolveu e, se autorizado, incorporar os PDFs das páginas do DOU (download pelo navegador da pesquisadora bloqueado pelas regras do ambiente); o SISGED da CGE-RJ exige login; o Manual SIAFI (Tesouro) continua respondendo HTTP 503. A base da ALERJ responde de forma instável: ampliar a busca temática de leis estaduais e conferir no DOERJ a publicação original das 7 leis obtidas na ALERJ.
 2. Confirmar a vigência em 31/12/2023 dos Decretos 46.991/2020 e 47.051/2020 (pendência herdada).
 3. Situação de vigência dos atos federais em que a página não indica revogação (ver coluna \"Situação no período\").
 4. Conferir manualmente o texto integral dos enunciados da PGE-RJ e os anexos dos atos marcados como \"Parcialmente validado\".
