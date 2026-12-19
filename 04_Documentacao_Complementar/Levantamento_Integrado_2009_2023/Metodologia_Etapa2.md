@@ -18,7 +18,7 @@
 |---|---|---|
 | Norma jurídica | Leis, leis complementares, decretos-leis, medidas provisórias, decretos | "Norma jurídica (...)" |
 | Ato administrativo normativo | Instruções normativas, portarias normativas, resoluções, orientações normativas | "Ato administrativo normativo" |
-| Documento de orientação operacional | Manuais, cadernos, modelos | Nenhum incorporado nesta etapa (ver pendências) |
+| Documento de orientação | Minutas-padrão, enunciados e orientações administrativas da PGE-RJ | "Documento de orientação (...)"; manuais e cadernos sem data de edição demonstrada no período não foram incorporados |
 
 O âmbito de aplicação é registrado em cada linha. Normas infralegais federais (instruções normativas e portarias do SISG/SEGES) aparecem como "Federal; aplicação ao Estado do RJ não presumida": a etapa não presume que vinculem o Estado sem documento que o indique.
 
@@ -31,6 +31,8 @@ O âmbito de aplicação é registrado em cada linha. Normas infralegais federai
 | Portal da Legislação – Planalto | Leis, LC, MP e decretos federais | Download da página HTML oficial; PDF documental gerado a partir dela. |
 | Portal de Compras – gov.br/compras (seção Legislação) | Instruções normativas, portarias, orientações normativas e resoluções do SISG/SEGES | Leitura integral do catálogo (vigentes e revogadas), download de cada página, seleção documentada. |
 | REDELOG/SEPLAG-RJ | Relação oficial de normas estaduais de logística; páginas do DOERJ disponibilizadas | Leitura das páginas de legislação; PDFs vinculados usados apenas quando a edição integral não foi localizada. |
+| Portal da PGE-RJ (pge.rj.gov.br) | Minutas-padrão (Lei 8.666/93), resoluções correspondentes, enunciados, orientações administrativas, lista de resoluções internas | As listas são carregadas por JavaScript: renderização com Chromium (Playwright). Arquivos em `/sites/default/files/`; pacotes .zip com nomes em cp437 decodificados como cp850. Enunciados, orientações e resoluções internas: a data e a página de publicação informadas pelo portal foram usadas para recortar a página da edição oficial do DOERJ. |
+| CGE-RJ, SIGA, Tesouro Nacional | Normas de controle interno e de sistemas | Páginas acessíveis lidas; hosts bloqueados registrados como pendência de acesso (ver relatório). |
 
 ## 4. Procedimento
 
@@ -41,7 +43,8 @@ O âmbito de aplicação é registrado em cada linha. Normas infralegais federai
 5. **Normas federais:** leitura integral do catálogo de legislação do Portal de Compras (332 atos até 2023) e lista curada de 71 páginas do Planalto (leis, decretos, compilados).
 6. **Seleção** com justificativa individual para cada exclusão (`Normas_Excluidas_Etapa2.csv`).
 7. **Classificação temática** (assunto principal e secundários) por regras de palavras-chave aplicadas à ementa, revisável; o eixo e a área do acervo foram atribuídos na seleção.
-8. **Índice consolidado** (CSV, XLSX e Markdown), registro de buscas e manifesto de integridade.
+8. **Lote 3 (fontes complementares):** portal da PGE-RJ (minutas-padrão e resoluções correspondentes; enunciados e orientações administrativas sobre licitações e contratos; resoluções internas), conferência das listas do REDELOG/SEPLAG e do Compêndio, páginas da CGE-RJ e do SIGA. Um enunciado publicado mais de uma vez (redações alteradas) tem um arquivo por publicação; enunciados publicados na mesma página ficam no mesmo arquivo.
+9. **Índice consolidado** (CSV, XLSX e Markdown), registro de buscas e manifesto de integridade.
 
 ## 5. Critérios de validação
 
@@ -57,6 +60,7 @@ O âmbito de aplicação é registrado em cada linha. Normas infralegais federai
 ## 6. Padrão de nomes dos novos arquivos
 
 - Estaduais: `Decreto_RJ_<número>_<ano>_<Original|Republicacao|Retificacao>.pdf`, `Lei_RJ_<número>_<ano>_Original.pdf`, `Resolucao_<órgão>_RJ_<número>_<ano>_<versão>.pdf` (mesmo padrão da etapa anterior).
+- PGE-RJ: `Resolucao_PGE_RJ_<número>_<ano>_PortalPGE.pdf` (arquivo do portal), `MinutaPadrao_PGE_RJ_<nome>.<doc|docx>` (formato original preservado), `PGE_RJ_<Enunciado|OA><número>[_...]_DOERJ_<AAAAMMDD>.pdf` (página do DOERJ com a publicação).
 - Federais: `Federal_<espécie>_<órgão>_<número>_<ano>[_Compilado]_CopiaHTML.pdf`. O sufixo `CopiaHTML` indica que o PDF foi gerado a partir da página oficial; o cabeçalho de cada página do PDF informa a URL e a data de acesso.
 
 Os arquivos preexistentes mantêm seus nomes.

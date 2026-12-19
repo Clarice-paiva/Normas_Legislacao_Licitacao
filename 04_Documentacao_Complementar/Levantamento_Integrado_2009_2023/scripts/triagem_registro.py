@@ -7,11 +7,12 @@ tri = {x["materia"]: x for x in json.load(open(f"{W}/triagem_lote2.json"))}
 B7 = json.load(open(f"{W}/rj_batch7_eixos.json"))
 B7K = set()
 B8E = json.load(open(f"{W}/rj_batch8_eixos.json"))
-for f in ("rj_batch7.tsv", "rj_batch7d.tsv", "rj_batch8.tsv"):
+B8E.update(json.load(open(f"{W}/rj_batch10_eixos.json")))
+for f in ("rj_batch7.tsv", "rj_batch7d.tsv", "rj_batch8.tsv", "rj_batch10.tsv"):
     for l in open(f"{W}/{f}"):
         c = l.split("\t")
         B7K.add((re.sub(r"\s", "", c[0]).upper(), c[1].replace(".", "")))
-        if f == "rj_batch8.tsv":
+        if f in ("rj_batch8.tsv", "rj_batch10.tsv"):
             B7.setdefault(c[1], B8E[c[5]])
 B7K.add(("DECRETO", "474887"))
 def in_b7(t):

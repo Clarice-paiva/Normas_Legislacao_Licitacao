@@ -208,18 +208,23 @@ EXEC = "02_Normas_Execucao_Orcamentaria_Financeira/02_Estadual_RJ"
 LIC = "01_Normas_Licitacao/02_Estadual_RJ"
 res = []
 for f in ["rj_reinc_result.json", "rj_pre2009_result.json", "rj_batch3_result.json", "rj_batch4_result.json",
-          "rj_batch5_result.json", "rj_batch6_result.json", "rj_batch7_all_result.json", "rj_batch8_all_result.json", "rj_batch9_result.json"]:
+          "rj_batch5_result.json", "rj_batch6_result.json", "rj_batch7_all_result.json", "rj_batch8_all_result.json", "rj_batch9_result.json", "rj_batch10_all_result.json"]:
     if os.path.exists(f"{W}/{f}"):
         for r in json.load(open(f"{W}/{f}")):
             r["_lote"] = f
             res.append(r)
 B7 = json.load(open(f"{W}/rj_batch7_eixos.json"))  # Lote 2: eixo atribuído na triagem manual
 B8 = json.load(open(f"{W}/rj_batch8_eixos.json"))  # Lote 2 (2ª extração): eixo por arquivo
-B8.update(json.load(open(f"{W}/rj_batch9_eixos.json")))  # Lote 3: resoluções listadas no portal da PGE-RJ, recortadas do DOERJ
+B8.update(json.load(open(f"{W}/rj_batch9_eixos.json")))
+B8.update(json.load(open(f"{W}/rj_batch10_eixos.json")))  # Lote 2 (3ª extração)  # Lote 3: resoluções listadas no portal da PGE-RJ, recortadas do DOERJ
 SETORIAL = {"Resolucao_SEFAZ_RJ_377_2011_Original.pdf": "Setorial (contratos e instrumentos congêneres firmados pela SEFAZ-RJ)",
             "Resolucao_SEFAZ_RJ_401_2022_Original.pdf": "Setorial (contratações da SEFAZ-RJ)",
             "Resolucao_PGE_RJ_4128_2017_Original.pdf": "Setorial (contratações da PGE-RJ)",
             "Resolucao_PGE_RJ_4279_2018_Original.pdf": "Setorial (contratações da PGE-RJ)",
+            "Resolucao_SEFAZ_RJ_791_2014_Original.pdf": "Setorial (contratos e instrumentos congêneres firmados pela SEFAZ-RJ)",
+            "Resolucao_SECC_RJ_28_2021_Original.pdf": "Setorial (contratos da Secretaria de Estado da Casa Civil)",
+            "Resolucao_SECC_RJ_70_2022_Original.pdf": "Setorial (contratos da Secretaria de Estado da Casa Civil)",
+            "Resolucao_PGE_RJ_4379_2019_Original.pdf": "Setorial (Secretaria de Controle Interno da PGE-RJ)",
             "Resolucao_SECCG_RJ_57_2019_Original.pdf": "Órgãos e entidades integrantes do SISGETRANSP (participantes e aderentes de atas de registro de preços)"}
 reinc_desc = {l.split("\t")[0]: l.rstrip("\n").split("\t")[3] for l in open(f"{W}/rj_reinc.tsv")}
 seen = set()
@@ -246,7 +251,7 @@ for r in res:
     em = ""
     if hdr:
         seg = txt[hdr.end(): hdr.end() + 1500]
-        m = re.search(r"((?:DISPÕE|ESTABELECE|ALTERA|REGULAMENTA|INSTITUI|DISCIPLINA|AUTORIZA|OBRIGA|FIXA|APROVA|FACULTA|DEFINE|DIVULGA)[^a-z]{10,600}?PROVID[ÊE]NCIAS\.?|(?:DISPÕE|ESTABELECE|ALTERA|REGULAMENTA|INSTITUI|DISCIPLINA|AUTORIZA|OBRIGA|FIXA|APROVA|FACULTA|DEFINE)[^a-z]{10,500}?\.(?=\s+(?:O|A|OS|AS)\s+[A-ZÁÉ]{3}|\s+[A-ZÁÉ][a-zá-ú]|\s+CONSIDERANDO|\s*$))", seg)
+        m = re.search(r"((?:DÁ NOVA REDAÇÃO|DISPÕE|ESTABELECE|ALTERA|REGULAMENTA|INSTITUI|DISCIPLINA|AUTORIZA|OBRIGA|FIXA|APROVA|FACULTA|DEFINE|DIVULGA)[^a-z]{10,600}?PROVID[ÊE]NCIAS\.?|(?:DISPÕE|ESTABELECE|ALTERA|REGULAMENTA|INSTITUI|DISCIPLINA|AUTORIZA|OBRIGA|FIXA|APROVA|FACULTA|DEFINE)[^a-z]{10,500}?\.(?=\s+(?:O|A|OS|AS)\s+[A-ZÁÉ]{3}|\s+[A-ZÁÉ][a-zá-ú]|\s+CONSIDERANDO|\s*$))", seg)
         em = re.sub(r"(\w)- (\w)", r"\1\2", m.group(1)).strip() if m else ""
     if not em:
         em = reinc_desc.get(num, r.get("descricao", "")) + " [resumo do levantamento; ementa oficial não extraída automaticamente]"
@@ -256,7 +261,7 @@ for r in res:
     desc = (reinc_desc.get(num) or r.get("descricao") or "").lower()
     # classificação
     lote3 = r.get("_lote") == "rj_batch9_result.json"
-    lote2 = r.get("_lote") in ("rj_batch7_all_result.json", "rj_batch8_all_result.json")
+    lote2 = r.get("_lote") in ("rj_batch7_all_result.json", "rj_batch8_all_result.json", "rj_batch10_all_result.json")
     if lote2 or lote3:
         eixo = B7[num] if r["_lote"] == "rj_batch7_all_result.json" else B8[base]
         area = EXEC if eixo.startswith("C") else LIC
@@ -296,8 +301,8 @@ for r in res:
     origem = ("Reincorporado da lista de excluídas da etapa anterior" if num in reinc_desc or num in ("41.203", "41.368") else "Novo nesta etapa")
     eix = [e for e in eixo.split(";")]
     kind_t = {"DECRETO": "Decreto", "LEI": "Lei"}.get(kind, esp.title().replace("Seplag", "SEPLAG").replace("Seccg", "SECCG").replace("Cge", "CGE").replace("Pge/Seplag", "PGE/SEPLAG").replace("Sefaz", "SEFAZ").replace("Pge", "PGE"))
-    orgao = {"DECRETO": "Governador do Estado do Rio de Janeiro", "LEI": "Assembleia Legislativa / Governador do Estado do Rio de Janeiro"}.get(kind, kind.replace("RESOLUÇÃO", "").replace("CONJUNTA", "").strip() + " (RJ)")
-    did = ("RJ-" + {"DECRETO": "DEC", "LEI": "LEI"}.get(kind, "RES-" + kind.split()[-1].replace("/", "-")) + f"-{num.replace('.', '')}-{ano}")
+    orgao = {"DECRETO": "Governador do Estado do Rio de Janeiro", "LEI": "Assembleia Legislativa / Governador do Estado do Rio de Janeiro", "LEI COMPLEMENTAR": "Assembleia Legislativa / Governador do Estado do Rio de Janeiro"}.get(kind, kind.replace("RESOLUÇÃO", "").replace("CONJUNTA", "").strip() + " (RJ)")
+    did = ("RJ-" + {"DECRETO": "DEC", "LEI": "LEI", "LEI COMPLEMENTAR": "LCP"}.get(kind, "RES-" + kind.split()[-1].replace("/", "-")) + f"-{num.replace('.', '')}-{ano}")
     ap, asec = temas(em + " " + (reinc_desc.get(num) or r.get("descricao") or ""))
     garbled = len(re.findall(r"\b\w\b", em)) > 6
     add(**{"Assunto principal": ap, "Assuntos secundários": asec,
