@@ -732,12 +732,35 @@ for r in rows:
     ant = r["Data de publicação"]
     r["Data de publicação"] = f"DOU de {x['data']}"
     obs = (f"Lote 4B: publicação original localizada no Diário Oficial da União, {x['secao']}, {x['data']}, p. {x['pagina']} "
-           f"(pesquisa.in.gov.br, acesso em 19/12/2026; visualizador oficial: {x['url']}). O PDF da página do DOU não foi incorporado ao acervo.")
+           f"(pesquisa.in.gov.br, acesso em 19/12/2026; visualizador oficial: {x['url']}). As páginas oficiais do DOU estão no acervo como documento próprio ({r['ID do documento']}-DOU).")
     _m = re.search(r"(\d{1,2})\.(\d{1,2})\.(\d{4})", ant or "")
     if _m and f"{int(_m.group(1)):02d}/{int(_m.group(2)):02d}/{_m.group(3)}" != x["data"]:
         obs += f" Atenção: a fonte anterior informa {ant}, diferente da data localizada (a página encontrada pode ser de republicação ou de edição extra)."
     r["Observações"] = (r["Observações"] + " " if r["Observações"] else "") + obs
     r["Status de validação"] = r["Status de validação"].replace("não conferido com o DOU original", "texto não conferido com a página do DOU") + "; publicação no DOU localizada (data e página na busca oficial)"
+
+# Recortes das páginas oficiais do DOU (PDFs do servlet INPDFViewer, obtidos pelo navegador da pesquisadora e salvos em zip; CRC conferido)
+RECORTES = json.load(open(f"{W}/dou/recortes.json"))
+_novos = []
+for r in rows:
+    v = RECORTES.get(r["ID do documento"])
+    if not v:
+        continue
+    x = DOUREF[r["ID do documento"]]
+    pg = v["paginas"]; pgs = f"{pg[0]}" if len(pg) == 1 else f"{pg[0]}-{pg[-1]}"
+    n = dict(r)
+    n.update({"ID do documento": r["ID do documento"] + "-DOU", "Data de publicação": f"DOU de {x['data']}",
+              "Tipo de versão": "Publicação original no DOU (páginas oficiais)",
+              "Fonte oficial": f"Diário Oficial da União, {x['secao']}, {x['data']}, p. {pgs} (Imprensa Nacional, pesquisa.in.gov.br)",
+              "Link oficial": x["url"], "Data de acesso": "19/12/2026", "Caminho no repositório": rel(v["arquivo"]), "Link no GitHub": gh(v["arquivo"]),
+              "Hash SHA-256": sha(v["arquivo"]), "Origem no levantamento": "Novo nesta etapa", "Anexos": "Não conferidos individualmente",
+              "Status de validação": "Parcialmente validado - páginas oficiais do DOU; intervalo de páginas definido automaticamente (do cabeçalho do ato ao cabeçalho do ato seguinte), sem conferência manual",
+              "Observações": (f"Lote 4B. PDFs das páginas {pgs} obtidos no visualizador oficial da Imprensa Nacional (servlet INPDFViewer) pelo navegador do computador da pesquisadora, com autorização dela, e unidos sem alteração do conteúdo das páginas. "
+                              f"SHA-256 de cada página: " + "; ".join(f"{k}: {h}" for k, h in v["paginas_sha256"].items()) + ". "
+                              + ("" if v.get("fim_localizado") else "Fim do ato não identificado nas páginas obtidas. ")
+                              + f"Texto em HTML do mesmo ato no documento {r['ID do documento']}.")})
+    _novos.append(n)
+rows.extend(_novos)
 
 rows.sort(key=lambda r: (r["Esfera"], r["Área do acervo"], r["Espécie normativa"], r["Ano"], r["Número"]))
 wcsv(f"{OUT}/Indice_Documental_Consolidado.csv", rows, COLS)

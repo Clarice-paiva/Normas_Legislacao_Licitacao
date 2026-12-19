@@ -8,7 +8,7 @@ Verificação executada em 19/12/2026 pelo script `scripts/make_docs.py` (result
 | Arquivos já rastreados pelo Git alterados, movidos ou apagados nesta etapa | README.md (README.md é a única alteração prevista) |
 | Cinco leis federais preexistentes | Presentes e inalteradas |
 | Pastas do Banco Mundial (`03_Banco_Mundial/`) | Sem nenhuma alteração |
-| Arquivos novos desta etapa (PDF, DOC, DOCX) | 644, todos listados no índice e no `MANIFESTO_SHA256_Etapa2.txt` (não indexados: 0) |
+| Arquivos novos desta etapa (PDF, DOC, DOCX) | 719, todos listados no índice e no `MANIFESTO_SHA256_Etapa2.txt` (não indexados: 0) |
 | Caminhos do índice que não existem no repositório | 0 |
 | Arquivos vazios | 0 |
 | PDFs indexados que não começam com o cabeçalho `%PDF-` | 0 |

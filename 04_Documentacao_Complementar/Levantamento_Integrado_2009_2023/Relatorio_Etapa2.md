@@ -6,74 +6,74 @@ Documentos relacionados: [Metodologia](Metodologia_Etapa2.md) · [Controle de pr
 
 ## 1. Total geral
 
-- **745 documentos** indexados, correspondentes a **728 normas ou documentos distintos** (a diferença são republicações, retificações, novas redações e textos compilados guardados como arquivos próprios).
-- Formatos: 696 PDF, 28 DOC e 21 DOCX (as minutas-padrão da PGE-RJ foram mantidas no formato editável original).
-- 101 documentos vêm das etapas anteriores e 644 foram incorporados nesta etapa.
+- **820 documentos** indexados, correspondentes a **728 normas ou documentos distintos** (a diferença são republicações, retificações, novas redações e textos compilados guardados como arquivos próprios).
+- Formatos: 771 PDF, 28 DOC e 21 DOCX (as minutas-padrão da PGE-RJ foram mantidas no formato editável original).
+- 101 documentos vêm das etapas anteriores e 719 foram incorporados nesta etapa.
 
 ## 2. Por esfera
 
 | Esfera | Documentos | Normas ou documentos distintos |
 |---|---:|---:|
-| Federal | 244 | 239 |
+| Federal | 319 | 239 |
 | Estadual (RJ) | 501 | 489 |
 
 ## 3. Por espécie normativa
 
 | Espécie | Federal | Estadual (RJ) |
 |---|---:|---:|
-| Decreto | 42 | 184 |
+| Decreto | 56 | 184 |
+| Instrução Normativa | 137 | — |
 | Resolução PGE | — | 111 |
-| Instrução Normativa | 101 | — |
+| Portaria | 65 | — |
 | Resolução SEFAZ | — | 54 |
-| Portaria | 53 | — |
+| Lei | 31 | 19 |
 | Minuta-padrão (PGE-RJ) | — | 49 |
-| Lei | 25 | 19 |
 | Enunciado / Orientação Administrativa (PGE-RJ) | — | 35 |
 | Resolução SEPLAG | — | 23 |
 | Resolução conjunta | — | 16 |
-| Orientação Normativa | 7 | — |
-| Lei Complementar | 5 | 1 |
-| Portaria Normativa | 5 | — |
+| Orientação Normativa | 9 | — |
+| Lei Complementar | 6 | 1 |
+| Portaria Normativa | 6 | — |
+| Medida Provisória | 6 | — |
 | Resolução CGE | — | 4 |
 | Resolução SECCG | — | 3 |
-| Medida Provisória | 3 | — |
 | Resolução Secc | — | 2 |
-| Resolução | 1 | — |
 | Decreto-Lei | 1 | — |
+| Resolução | 1 | — |
 | Portaria Interministerial | 1 | — |
 
-Natureza: 280 normas jurídicas, 380 atos administrativos normativos e 85 documentos de orientação (minutas-padrão, enunciados e orientações administrativas da PGE-RJ).
+Natureza: 304 normas jurídicas, 431 atos administrativos normativos e 85 documentos de orientação (minutas-padrão, enunciados e orientações administrativas da PGE-RJ).
 
 ## 4. Por eixo temático (um documento pode estar em mais de um eixo)
 
 | Eixo | Federal | RJ | Total |
 |---|---:|---:|---:|
-| A – Planejamento, licitações e contratações | 162 | 253 | 415 |
-| B – Formalização e execução contratual | 49 | 116 | 165 |
-| C – Execução orçamentária e financeira | 34 | 156 | 190 |
-| D – Sistemas (SIAFI, SIAFEM/SIAFE-Rio, SIGA, SIASG, Compras.gov.br) | 36 | 18 | 54 |
-| E – Governança, controle e responsabilização | 30 | 33 | 63 |
+| A – Planejamento, licitações e contratações | 211 | 253 | 464 |
+| B – Formalização e execução contratual | 61 | 116 | 177 |
+| C – Execução orçamentária e financeira | 43 | 156 | 199 |
+| D – Sistemas (SIAFI, SIAFEM/SIAFE-Rio, SIGA, SIASG, Compras.gov.br) | 50 | 18 | 68 |
+| E – Governança, controle e responsabilização | 37 | 33 | 70 |
 
 ## 5. Por ano do ato
 
 | Ano | Documentos |
 |---|---:|
-| 2009 | 41 |
+| 2009 | 43 |
 | 2010 | 39 |
 | 2011 | 46 |
 | 2012 | 37 |
 | 2013 | 42 |
 | 2014 | 34 |
 | 2015 | 35 |
-| 2016 | 45 |
-| 2017 | 46 |
-| 2018 | 49 |
-| 2019 | 55 |
-| 2020 | 76 |
-| 2021 | 35 |
-| 2022 | 45 |
-| 2023 | 58 |
-| Anteriores a 2009 (vigentes ou aplicáveis no período) | 60 |
+| 2016 | 49 |
+| 2017 | 48 |
+| 2018 | 65 |
+| 2019 | 65 |
+| 2020 | 100 |
+| 2021 | 38 |
+| 2022 | 49 |
+| 2023 | 64 |
+| Anteriores a 2009 (vigentes ou aplicáveis no período) | 64 |
 | Ano não confirmado | 2 |
 
 Atos com ano posterior a 2023 no corpus: 0. Publicações posteriores a 31/12/2023 aparecem apenas como informação de revogação, alteração ou nova redação.
@@ -85,6 +85,7 @@ Atos com ano posterior a 2023 no corpus: 0. Publicações posteriores a 31/12/20
 | Publicação original | 333 |
 | Texto publicado no portal | 160 |
 | Arquivo disponibilizado no portal da PGE-RJ | 91 |
+| Publicação original no DOU (páginas oficiais) | 75 |
 | Página oficial do Planalto (pode conter texto atualizado com redações tachadas) | 55 |
 | Versão do modelo disponibilizada no portal da PGE-RJ (arquivo editável original) | 49 |
 | Página oficial do Planalto | 12 |
@@ -102,16 +103,72 @@ Nenhuma versão histórica foi reconstruída. Para os atos federais, o PDF é c�
 
 ## 7. Downloads realizados nesta etapa
 
-644 arquivos novos indexados:
+719 arquivos novos indexados:
 
 - Recortes de edições do DOERJ (portal IOERJ): 255
 - Portal de Compras gov.br: 168
 - Portal da PGE-RJ: 140
 - Portal da Legislação (Planalto): 71
+- Diário Oficial da União, Seção 1, edição: 9
 - Base de legislação estadual da ALERJ (páginas HTML): 7
 - Páginas do DOERJ disponibilizadas pelo REDELOG/SEPLAG: 3
+- Diário Oficial da União, Seção 1, 28/09/: 3
+- Diário Oficial da União, Seção 1, 09/07/: 2
+- Diário Oficial da União, Seção 1, 19/06/: 2
+- Diário Oficial da União, Seção 1, 24/09/: 2
+- Diário Oficial da União, Seção 1, 30/12/: 2
+- Diário Oficial da União, Seção 1, 09/03/: 2
+- Diário Oficial da União, Seção 1, 09/08/: 2
+- Diário Oficial da União, Seção 1, 26/05/: 2
+- Diário Oficial da União, Seção 1, 02/04/: 2
+- Diário Oficial da União, Seção 1, 06/03/: 2
+- Diário Oficial da União, Seção 1, 12/12/: 1
+- Diário Oficial da União, Seção 1, 08/12/: 1
+- Diário Oficial da União, Seção 1, 13/05/: 1
+- Diário Oficial da União, Seção 1, 13/08/: 1
+- Diário Oficial da União, Seção 1, 01/10/: 1
+- Diário Oficial da União, Seção 1, 07/05/: 1
+- Diário Oficial da União, Seção 1, 28/04/: 1
+- Diário Oficial da União, Seção 1, 06/09/: 1
+- Diário Oficial da União, Seção 1, 31/08/: 1
+- Diário Oficial da União, Seção 1, 23/09/: 1
+- Diário Oficial da União, Seção 1, 06/11/: 1
+- Diário Oficial da União, Seção 1, 26/01/: 1
+- Diário Oficial da União, Seção 1, 31/10/: 1
+- Diário Oficial da União, Seção 1, 20/05/: 1
+- Diário Oficial da União, Seção 1, 17/09/: 1
+- Diário Oficial da União, Seção 1, 23/02/: 1
+- Diário Oficial da União, Seção 1, 27/11/: 1
+- Diário Oficial da União, Seção 1, 27/04/: 1
+- Diário Oficial da União, Seção 1, 06/07/: 1
+- Diário Oficial da União, Seção 1, 23/11/: 1
+- Diário Oficial da União, Seção 1, 21/10/: 1
+- Diário Oficial da União, Seção 1, 21/11/: 1
+- Diário Oficial da União, Seção 1, 30/05/: 1
+- Diário Oficial da União, Seção 1, 11/02/: 1
+- Diário Oficial da União, Seção 1, 29/10/: 1
+- Diário Oficial da União, Seção 1, 26/02/: 1
+- Diário Oficial da União, Seção 1, 22/04/: 1
+- Diário Oficial da União, Seção 1, 09/06/: 1
+- Diário Oficial da União, Seção 1, 01/07/: 1
+- Diário Oficial da União, Seção 1, 03/07/: 1
+- Diário Oficial da União, Seção 1, 30/07/: 1
+- Diário Oficial da União, Seção 1, 06/08/: 1
+- Diário Oficial da União, Seção 1, 05/10/: 1
+- Diário Oficial da União, Seção 1, 07/02/: 1
+- Diário Oficial da União, Seção 1, 12/08/: 1
+- Diário Oficial da União, Seção 1, 14/10/: 1
+- Diário Oficial da União, Seção 1, 11/05/: 1
+- Diário Oficial da União, Seção 1, 08/06/: 1
+- Diário Oficial da União, Seção 1, 22/12/: 1
+- Diário Oficial da União, Seção 1, 27/09/: 1
+- Diário Oficial da União, Seção 1, 28/12/: 1
+- Diário Oficial da União, Seção 1, 23/04/: 1
+- Diário Oficial da União, Seção 1, 15/08/: 1
+- Diário Oficial da União, Seção 1, 27/08/: 1
+- Diário Oficial da União, Seção 1, 31/01/: 1
 
-O manifesto SHA-256 dos arquivos novos está em `MANIFESTO_SHA256_Etapa2.txt` (644 arquivos).
+O manifesto SHA-256 dos arquivos novos está em `MANIFESTO_SHA256_Etapa2.txt` (719 arquivos).
 
 ## 8. Reaproveitados
 
@@ -119,7 +176,7 @@ O manifesto SHA-256 dos arquivos novos está em `MANIFESTO_SHA256_Etapa2.txt` (6
 
 ## 9. Novos
 
-604 documentos sem relação com a lista anterior: 239 federais e 365 estaduais.
+679 documentos sem relação com a lista anterior: 314 federais e 365 estaduais.
 
 ## 10. Reincorporados
 
@@ -131,9 +188,9 @@ Das 433 normas excluídas na etapa anterior, **47 foram reincorporadas** e 386 m
 
 ## 12. Parcialmente validados
 
-508 documentos:
+583 documentos:
 
-- Atos federais (texto de página oficial em HTML, não conferido com o DOU): 165;
+- Atos federais (texto de página oficial em HTML, não conferido com o DOU): 240;
 - PGE-RJ: arquivos do portal (resoluções e minutas-padrão), publicação no DOERJ não conferida: 140;
 - Estaduais do DOERJ com anexos referidos e não conferidos individualmente: 80;
 - Atos federais (texto de página oficial em HTML; publicação no DOU localizada, texto não conferido com a página do DOU): 74;
@@ -175,7 +232,7 @@ Nenhum documento de fonte secundária não oficial foi incorporado (o site leise
 - **Tesouro Nacional:** o Manual SIAFI (conteudo.tesouro.gov.br) respondeu HTTP 503 em todas as tentativas de 19/12/2026, inclusive pelo navegador do computador da pesquisadora (13h UTC), o que indica indisponibilidade do próprio site; o MCASP não foi localizado nas páginas acessíveis do gov.br e do Tesouro Transparente.
 - **TCE-RJ:** conexão recusada; deliberações e atos normativos não pesquisados.
 - **ALERJ:** a base de legislação (contlei.nsf) voltou a responder em 19/12/2026, de forma instável (falhas intermitentes de conexão). No Lote 4A foram incorporadas 7 leis em cópia derivada do HTML (Leis 287/1979, 4.103/2003, 5.006/2007, 6.045/2011, 6.072/2011, 7.719/2017 e 8.231/2018). O texto da ALERJ pode trazer redação atualizada e a publicação original no DOERJ dessas leis não foi conferida. A busca temática na base foi limitada a 10 expressões; algumas consultas genéricas ("LICITAÇÃO", "PREGÃO") voltaram vazias, possivelmente por instabilidade, e não há garantia de que todas as leis estaduais pertinentes tenham sido identificadas.
-- **DOU:** a busca do in.gov.br estava em manutenção e não abre a partir do servidor. No Lote 4B, a busca alternativa da Imprensa Nacional (pesquisa.in.gov.br) foi consultada pelo navegador do computador da pesquisadora para os 237 atos federais com data a partir de 1990: a publicação original (data, seção e página) foi localizada para 75 documentos do índice e registrada nas observações. A busca não devolveu o cabeçalho dos demais (o índice textual da busca alternativa é incompleto, sobretudo antes de 2017), e 4 resultados de outros órgãos com o mesmo número foram descartados. Os PDFs das páginas do DOU não foram incorporados: o download no computador da pesquisadora foi bloqueado pelas regras de segurança do ambiente e depende de autorização expressa. O texto dos atos continua sendo o da página HTML oficial (Planalto ou gov.br).
+- **DOU:** a busca do in.gov.br estava em manutenção e não abre a partir do servidor. No Lote 4B, a busca alternativa da Imprensa Nacional (pesquisa.in.gov.br) foi consultada pelo navegador do computador da pesquisadora para os 237 atos federais com data a partir de 1990: a publicação original (data, seção e página) foi localizada para 75 documentos do índice e registrada nas observações. A busca não devolveu o cabeçalho dos demais (o índice textual da busca alternativa é incompleto, sobretudo antes de 2017), e 4 resultados de outros órgãos com o mesmo número foram descartados. Com autorização da pesquisadora, os PDFs oficiais das páginas foram obtidos e estão no acervo como 75 documentos próprios (sufixo `_DOU_Original`), ao lado da cópia em HTML. O intervalo de páginas de cada ato foi definido automaticamente, do cabeçalho do ato ao cabeçalho do ato seguinte, e não foi conferido manualmente. Para os demais atos federais, o texto continua sendo só o da página HTML oficial (Planalto ou gov.br).
 - **CGE-RJ:** depois da liberação, www.cge.rj.gov.br redireciona ao portal já consultado (só atos de ouvidoria, transparência e LGPD) e o SISGED exige login; atos da CGE foram obtidos pelo DOERJ.
 - **DOERJ:** a busca textual devolve no máximo 100 resultados por consulta (desdobrada por mês quando necessário) e não aceita números; portarias e despachos não foram extraídos na varredura temática (volume e baixa pertinência normativa); a Parte I digital só existe desde 03/03/2008.
 - **PGE-RJ:** manuais (carregados em 12/2024, sem data de edição demonstrada) e pareceres referenciais (versões de 2025/2026) não foram incorporados; checklists não foram listados na página.
@@ -183,7 +240,7 @@ Nenhum documento de fonte secundária não oficial foi incorporado (o site leise
 
 ## 16. Fontes consultadas
 
-São 8.262 registros em `Registro_de_Buscas_Etapa2.csv`, com IDs `E2-…`. O registro da etapa anterior (6.661 linhas) foi preservado e não foi duplicado. Registros por fonte:
+São 8.263 registros em `Registro_de_Buscas_Etapa2.csv`, com IDs `E2-…`. O registro da etapa anterior (6.661 linhas) foi preservado e não foi duplicado. Registros por fonte:
 
 | Fonte | Registros |
 |---|---:|
@@ -229,6 +286,7 @@ São 8.262 registros em `Registro_de_Buscas_Etapa2.csv`, com IDs `E2-…`. O reg
 | Imprensa Nacional - DOU (www.in.gov.br) | 1 |
 | TCE-RJ (www.tcerj.tc.br) | 1 |
 | Imprensa Nacional - busca do DOU em www.in.gov.br | 1 |
+| Imprensa Nacional - visualizador do DOU (pesquisa.in.gov.br/imprensa/servlet/INPDFViewer), pelo navegador do computador da pesquisadora | 1 |
 | SEFAZ-RJ | 1 |
 | TCE-RJ | 1 |
 | ALERJ - base de legislação estadual | 1 |
@@ -241,12 +299,12 @@ São 8.262 registros em `Registro_de_Buscas_Etapa2.csv`, com IDs `E2-…`. O reg
 - **RJ, varredura temática do DOERJ (Lote 2):** 48 de 48 expressões consultadas, ano a ano de 2009 a 2023. Foram extraídas e triadas 19.689 matérias dos tipos Resolução, Resolução Conjunta, Decreto, Deliberação, Lei, Lei Complementar e Ordem de Serviço: 157 incluídas, 110 já estavam no acervo, 1 corrigida, 19.343 descartadas com justificativa e 78 não avaliadas (marcador de fim da matéria não encontrado).
 - **RJ, fontes complementares (Lote 3):** portal da PGE-RJ (minutas-padrão, resoluções correspondentes, enunciados, orientações administrativas, resoluções internas), listas do REDELOG/SEPLAG e Compêndio, páginas acessíveis da CGE-RJ e do SIGA.
 - **RJ, base de leis da ALERJ (Lote 4A):** 10 expressões consultadas e 7 leis incorporadas (ver seção 15).
-- **Federal, DOU (Lote 4B):** 237 atos pesquisados na busca alternativa da Imprensa Nacional; publicação original localizada para 75 documentos (data, seção e página), sem incorporação dos PDFs.
+- **Federal, DOU (Lote 4B):** 237 atos pesquisados na busca alternativa da Imprensa Nacional; publicação original localizada para 75 documentos (data, seção e página) e páginas oficiais do DOU incorporadas para esses 75.
 - Por esses limites, não é possível afirmar exaustividade.
 
 ## 18. Pendências
 
-1. **Acesso:** SEFAZ-RJ (antibot) e TCE-RJ continuam bloqueando o acesso automatizado (nova tentativa em 19/12/2026, 12h UTC). DOU: falta localizar a publicação dos atos federais que a busca alternativa não devolveu e, se autorizado, incorporar os PDFs das páginas do DOU (download pelo navegador da pesquisadora bloqueado pelas regras do ambiente); o SISGED da CGE-RJ exige login; o Manual SIAFI (Tesouro) continua respondendo HTTP 503. A base da ALERJ responde de forma instável: ampliar a busca temática de leis estaduais e conferir no DOERJ a publicação original das 7 leis obtidas na ALERJ.
+1. **Acesso:** SEFAZ-RJ (antibot) e TCE-RJ continuam bloqueando o acesso automatizado (nova tentativa em 19/12/2026, 12h UTC). DOU: falta localizar a publicação dos atos federais que a busca alternativa não devolveu e conferir manualmente o intervalo de páginas dos 75 recortes do DOU; o SISGED da CGE-RJ exige login; o Manual SIAFI (Tesouro) continua respondendo HTTP 503. A base da ALERJ responde de forma instável: ampliar a busca temática de leis estaduais e conferir no DOERJ a publicação original das 7 leis obtidas na ALERJ.
 2. Confirmar a vigência em 31/12/2023 dos Decretos 46.991/2020 e 47.051/2020 (pendência herdada).
 3. Situação de vigência dos atos federais em que a página não indica revogação (ver coluna "Situação no período").
 4. Conferir manualmente o texto integral dos enunciados da PGE-RJ e os anexos dos atos marcados como "Parcialmente validado".
