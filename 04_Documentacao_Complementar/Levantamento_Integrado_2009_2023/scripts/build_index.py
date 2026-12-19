@@ -519,6 +519,8 @@ for x in PGE["excluidos"]:
     excl.append({"Esfera": "Estadual (RJ)", "Ato": (x.get("tipo", "") + " " + (x.get("num") or "") + " " + x["arquivo"].split("/")[-1]).strip()[:200], "Ano": str(x.get("ano") or ""),
                  "Fonte": x.get("url") or "Portal da PGE-RJ (minutas-padrão)", "Justificativa da exclusão": x["justificativa"], "Data de acesso": x.get("acesso", "")})
 
+excl.extend(json.load(open(f"{W}/lote3_exclusoes.json")))  # conferência das listas do REDELOG e do Compêndio (Lote 3)
+
 # ---------------------------------------------------------------- 5. Não localizados (identificados) e reavaliação
 NL = [("Lei estadual nº 287, de 04/12/1979 (Código de Administração Financeira e Contabilidade Pública do RJ)", "Norma identificada mas documento integral não localizado",
        "Anterior à Parte I digital do DOERJ (portal IOERJ: desde 03/03/2008); base de legislação da ALERJ indisponível (HTTP 503); o REDELOG remete a reprodução não oficial."),
