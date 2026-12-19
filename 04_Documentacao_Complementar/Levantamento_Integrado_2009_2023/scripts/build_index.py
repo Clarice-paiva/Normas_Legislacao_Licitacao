@@ -523,7 +523,69 @@ for x in PGE["excluidos"]:
     excl.append({"Esfera": "Estadual (RJ)", "Ato": (x.get("tipo", "") + " " + (x.get("num") or "") + " " + x["arquivo"].split("/")[-1]).strip()[:200], "Ano": str(x.get("ano") or ""),
                  "Fonte": x.get("url") or "Portal da PGE-RJ (minutas-padrão)", "Justificativa da exclusão": x["justificativa"], "Data de acesso": x.get("acesso", "")})
 
-excl.extend(json.load(open(f"{W}/lote3_exclusoes.json")))  # conferência das listas do REDELOG e do Compêndio (Lote 3)
+excl.extend(json.load(open(f"{W}/lote3_exclusoes.json")))
+
+# ---------------------------------------------------------------- 4B. PGE-RJ: Enunciados e Orientações Administrativas (Lote 3)
+# Referências de publicação (data/página) tomadas do portal da PGE-RJ; páginas recortadas das edições oficiais do DOERJ.
+ORI = {x["kind"][0] + x["num"]: x for x in json.load(open("/home/user/dl/l4/pge_orient.json"))}
+EIXO_OR = {"E18": "A", "E20": "A", "E22": "A;B", "E23": "A", "E26": "A", "E27": "A", "E29": "B", "E30": "B", "E31": "A", "E32": "B",
+           "E33": "A", "E34": "B", "E35": "A", "E36": "A", "E39": "A", "E40": "B", "E41": "B", "E42": "B", "E45": "A", "E46": "B",
+           "E50": "B", "E14": "B", "E09": "B", "E08": "B;C", "E07": "A", "O01": "A;B", "O02": "A", "O03": "A;E", "O04": "E",
+           "O07": "B", "O08": "A", "O09": "E", "O13": "A", "O16": "A"}
+def _tit(k):
+    x = ORI[k]
+    t = re.sub(r"^(?:Enunciado|Orienta\S+ Administrativa)\s*(?:PGE\s*)?n\S*\s*\d+\s*[-–:]*\s*(?:PGE(?:RJ)?\s*:)?\s*", "", x["titulo"]).strip(" -–:")
+    return t or (x["texto"][:160] + ("…" if len(x["texto"]) > 160 else ""))
+for r in json.load(open(f"{W}/pge_orient_result.json")):
+    if r.get("erro") or not os.path.exists(r["saida"]):
+        continue
+    ks = [t + n for t, n in r["itens"]]
+    dmy_ = f"{r['data'][6:]}/{r['data'][4:6]}/{r['data'][:4]}"
+    ano = r["data"][:4]
+    base = os.path.basename(r["saida"])
+    dest_dir = f"{REPO}/{LIC}/06_Outros_Normativos/Enunciados_Orientacoes_PGE"
+    os.makedirs(dest_dir, exist_ok=True)
+    dest = f"{dest_dir}/{base}"
+    if not os.path.exists(dest):
+        shutil.copy2(r["saida"], dest)
+    nomes = [("Enunciado" if k[0] == "E" else "Orientação Administrativa") + f" PGE nº {k[1:]}" for k in ks]
+    eix = sorted({e for k in ks for e in EIXO_OR[k].split(";")})
+    revog = r["rotulo"].startswith("revogação")
+    esp = "Enunciado PGE" if all(k[0] == "E" for k in ks) else ("Orientação Administrativa PGE" if all(k[0] == "O" for k in ks) else "Enunciado e Orientação Administrativa PGE")
+    hist = "; ".join(f"{k}: " + " | ".join(ORI[k]["pubs"]) for k in ks)
+    pos = any(re.search(r"/20(2[4-9])", " ".join(ORI[k]["pubs"])) for k in ks)
+    did = "RJ-ORIENT-PGE-" + "-".join(ks) + f"-{r['data']}"
+    add(**{"ID da norma": "RJ-ORIENT-PGE-" + "-".join(ks), "ID do documento": did,
+           "Título": ("Resolução PGE que revoga o " if revog else "") + " e ".join(nomes) + f" — DOERJ de {dmy_}",
+           "Esfera": "Estadual (RJ)", "Espécie normativa": "Resolução PGE (revogação de enunciado)" if revog else esp,
+           "Número": ", ".join(k[1:] for k in ks), "Ano": ano, "Data de assinatura": "", "Data de publicação": dmy_,
+           "Órgão emissor": "Procuradoria Geral do Estado do Rio de Janeiro (PGE-RJ)",
+           "Ementa": " / ".join(f"{n}: {_tit(k)}" for n, k in zip(nomes, ks)) + f" ({r['rotulo']})",
+           "Eixo temático (A-E)": "; ".join(EIXO_NOME[e] for e in eix), "Etapas do ciclo": "; ".join(ETAPAS[e] for e in eix),
+           "Âmbito de aplicação": "Órgãos jurídicos e Administração Pública estadual (orientação da PGE-RJ no Sistema Jurídico estadual; Lei estadual 5.414/2009)",
+           "Natureza do documento": "Documento de orientação (enunciado ou orientação administrativa da PGE-RJ)",
+           "Início da vigência": "Não conferido", "Fim da vigência": ("Revogado nesta publicação" if revog else "Não conferido"),
+           "Situação no período 2009-2023": ("Enunciado revogado no período" if revog else "Versão publicada nesta data; histórico de publicações conforme o portal da PGE-RJ (ver observações)"),
+           "Tipo de versão": {"publicação": "Publicação original", "alteração na redação": "Nova redação publicada no DOERJ"}.get(r["rotulo"], r["rotulo"][:1].upper() + r["rotulo"][1:]),
+           "Fonte oficial": f"Diário Oficial do Estado do Rio de Janeiro (DOERJ/IOERJ), {r['edicao']}, {dmy_}, p. {r['paginas']}",
+           "Link oficial": r["edicao_url"], "Data de acesso": ACESSO, "Caminho no repositório": rel(dest), "Link no GitHub": gh(dest),
+           "Anexos": "Não se aplica",
+           "Status de validação": "Parcialmente validado - página(s) da edição oficial do DOERJ conferidas pelo número do enunciado/orientação; integralidade do texto não conferida manualmente",
+           "Hash SHA-256": sha(dest), "Origem no levantamento": "Novo nesta etapa", "Área do acervo": "Licitações e contratos",
+           "Observações": (f"Lote 3 (PGE-RJ, Orientações interpretativas). Referência de publicação obtida em https://pge.rj.gov.br/entendimento/" + ("enunciados" if ks[0][0] == "E" else "orientacoes-administrativas")
+                           + f"; página indicada: {r['pagina_indicada'] or 'não indicada (localizada na edição)'}; recorte: p. {r['paginas']} (PDF integral da edição: SHA-256 {r['pdf_edicao_sha256']}). Histórico informado pelo portal: {hist}."
+                           + (" Há publicação posterior a 31/12/2023 (fora do recorte; não incorporada)." if pos else ""))})
+excl.append({"Esfera": "Estadual (RJ)", "Ato": "Enunciados PGE nº 21 e nº 25 (revogados em 2014 e 2017)", "Ano": "2014; 2017", "Fonte": "https://pge.rj.gov.br/entendimento/enunciados e DOERJ de 08/08/2014 p. 23 e 20/07/2017 p. 41",
+             "Justificativa da exclusão": "Texto e tema dos enunciados não disponíveis no portal nem nas resoluções de revogação (PGE 3.612/2014 e 4.108/2017); pertinência aos eixos não demonstrada", "Data de acesso": ACESSO})
+for k, j in (("E01", "pessoal"), ("E02", "pessoal"), ("E04", "direito de certidão"), ("E05", "estatais: acordos coletivos"), ("E06", "pessoal"), ("E03", "controle de constitucionalidade"),
+             ("E12", "pessoal"), ("E13", "bens públicos (permissão de uso)"), ("E15", "pessoal"), ("E16", "concurso público"), ("E24", "bens públicos (doação)"), ("E28", "pessoal (contrato temporário)"),
+             ("E37", "pessoal"), ("E38", "parcerias com o terceiro setor"), ("E43", "processo disciplinar"), ("E44", "pessoal"), ("E47", "processo legislativo"), ("E48", "processo legislativo"), ("E49", "processo legislativo"),
+             ("E51", "publicado em 2024"), ("E52", "publicado em 2026"), ("E53", "publicado em 2026"), ("E54", "publicado em 2026"), ("E55", "publicado em 2026"),
+             ("O05", "intervenção federal na segurança pública"), ("O06", "termos de ajustamento de conduta"), ("O11", "sindicância (revogada)"), ("O14", "concurso público"), ("O15", "pessoal"),
+             ("O17", "mediação (CASC)"), ("O18", "publicada em 2024"), ("O19", "publicada em 2024"), ("O20", "publicada em 2025"), ("O21", "publicada em 2026")):
+    excl.append({"Esfera": "Estadual (RJ)", "Ato": ("Enunciado PGE nº " if k[0] == "E" else "Orientação Administrativa PGE nº ") + k[1:], "Ano": "",
+                 "Fonte": "https://pge.rj.gov.br/entendimento/" + ("enunciados" if k[0] == "E" else "orientacoes-administrativas"),
+                 "Justificativa da exclusão": ("Fora do recorte temporal: " + j) if j.startswith("publicad") else f"Tema fora dos eixos A-E ({j})", "Data de acesso": ACESSO})  # conferência das listas do REDELOG e do Compêndio (Lote 3)
 
 # ---------------------------------------------------------------- 5. Não localizados (identificados) e reavaliação
 NL = [("Lei estadual nº 287, de 04/12/1979 (Código de Administração Financeira e Contabilidade Pública do RJ)", "Norma identificada mas documento integral não localizado",
@@ -536,6 +598,10 @@ NL = [("Lei estadual nº 287, de 04/12/1979 (Código de Administração Financei
       ("Decreto estadual nº 40.788, de 01/06/2007", "Norma identificada mas documento integral não localizado", "Busca nas edições de 01 a 06/06/2007: nenhuma edição da Parte I disponível."),
       ("Decreto estadual nº 40.944, de 18/09/2007", "Norma identificada mas documento integral não localizado", "Busca nas edições de 18 a 23/09/2007: nenhuma edição da Parte I disponível."),
       ("Decreto estadual nº 41.135, de 21/01/2008", "Norma identificada mas documento integral não localizado", "Busca nas edições de 21 a 26/01/2008: apenas a Parte I DPGE disponível. Alterado pelo Decreto 43.643/2012."),
+      ("Enunciado PGE-RJ nº 10 (dispensa com fundamento no art. 24, XIII, da Lei 8.666/93), publicado em 18/11/2004", "Norma identificada mas documento integral não localizado", "Publicação anterior à Parte I digital do DOERJ (03/03/2008); sem nova redação até 2023 (a nova publicação de 17/05/2024 está fora do recorte). Referência: portal da PGE-RJ, Enunciados."),
+      ("Enunciado PGE-RJ nº 11 (informática e licitação), publicado em 18/11/2004", "Norma identificada mas documento integral não localizado", "Idem (2004)."),
+      ("Enunciado PGE-RJ nº 17 (contratação direta com fundamento no art. 24, I e II, da Lei 8.666/93), publicado em 06/02/2007", "Norma identificada mas documento integral não localizado", "Idem (2007)."),
+      ("Enunciado PGE-RJ nº 19 (competência para assinatura dos editais de licitação), publicado em 13/12/2007", "Norma identificada mas documento integral não localizado", "Idem (2007)."),
       ("Anexo I do Decreto estadual nº 47.285/2020 (Central de Compras)", "Documento inacessível / não localizado", "Matéria 2271047 (edição extra de 18/09/2020) termina no art. 21 sem anexo; buscas por \"Central de Compras\" (09/2020 a 03/2021) sem anexo publicado separadamente."),
       ]
 for nome, cat, motivo in NL:

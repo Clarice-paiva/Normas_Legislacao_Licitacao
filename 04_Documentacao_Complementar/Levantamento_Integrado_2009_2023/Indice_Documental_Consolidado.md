@@ -2,8 +2,8 @@
 
 Gerado em 19/12/2026 a partir de `Indice_Documental_Consolidado.csv` (mesmo conteúdo da planilha `.xlsx`). Esta versão em Markdown traz os quadros-resumo e uma lista de consulta rápida; os campos completos (vigência, alterações, fonte, hash etc.) estão no CSV e no XLSX.
 
-- Documentos (arquivos) indexados: **646**
-- Normas distintas: **634**
+- Documentos (arquivos) indexados: **682**
+- Normas distintas: **665**
 
 ## Quadros-resumo
 
@@ -11,14 +11,14 @@ Gerado em 19/12/2026 a partir de `Indice_Documental_Consolidado.csv` (mesmo cont
 
 | Categoria | Documentos |
 |---|---:|
-| Estadual (RJ) | 402 |
+| Estadual (RJ) | 438 |
 | Federal | 244 |
 
 ### Por área do acervo
 
 | Categoria | Documentos |
 |---|---:|
-| Licitações e contratos | 498 |
+| Licitações e contratos | 534 |
 | Execução orçamentária e financeira | 148 |
 
 ### Por espécie normativa
@@ -32,8 +32,10 @@ Gerado em 19/12/2026 a partir de `Indice_Documental_Consolidado.csv` (mesmo cont
 | Minuta-padrão (PGE-RJ) | 49 |
 | Lei | 36 |
 | Resolução SEFAZ | 29 |
+| Enunciado PGE | 26 |
 | Resolução SEPLAG | 18 |
 | Resolução Conjunta SEFAZ/SEPLAG | 14 |
+| Orientação Administrativa PGE | 8 |
 | Orientação Normativa | 7 |
 | Lei Complementar | 5 |
 | Portaria Normativa | 5 |
@@ -41,10 +43,12 @@ Gerado em 19/12/2026 a partir de `Indice_Documental_Consolidado.csv` (mesmo cont
 | Medida Provisória | 3 |
 | Resolução SECCG | 3 |
 | Decreto-Lei | 1 |
+| Enunciado e Orientação Administrativa PGE | 1 |
 | Portaria Interministerial | 1 |
 | Resolução | 1 |
 | Resolução Conjunta PGE/SEPLAG | 1 |
 | Resolução Conjunta SEPLAG/SEFAZ | 1 |
+| Resolução PGE (revogação de enunciado) | 1 |
 
 ### Por natureza do documento
 
@@ -54,6 +58,7 @@ Gerado em 19/12/2026 a partir de `Indice_Documental_Consolidado.csv` (mesmo cont
 | Norma jurídica (decreto) | 120 |
 | Norma jurídica (decreto regulamentar) | 96 |
 | Documento de orientação (minuta-padrão) | 49 |
+| Documento de orientação (enunciado ou orientação administrativa da PGE-RJ) | 36 |
 | Norma jurídica (lei) | 36 |
 | Norma jurídica (lei complementar) | 5 |
 | Norma jurídica (medida provisória) | 3 |
@@ -63,17 +68,17 @@ Gerado em 19/12/2026 a partir de `Indice_Documental_Consolidado.csv` (mesmo cont
 
 | Categoria | Documentos |
 |---|---:|
-| A - Planejamento, licitações e contratações | 376 |
-| C - Execução orçamentária e financeira | 149 |
-| B - Formalização e execução contratual | 143 |
-| E - Governança, controle e responsabilização | 48 |
+| A - Planejamento, licitações e contratações | 398 |
+| B - Formalização e execução contratual | 159 |
+| C - Execução orçamentária e financeira | 150 |
+| E - Governança, controle e responsabilização | 51 |
 | D - Sistemas | 47 |
 
 ### Por origem no levantamento
 
 | Categoria | Documentos |
 |---|---:|
-| Novo nesta etapa | 505 |
+| Novo nesta etapa | 541 |
 | Etapa anterior (reaproveitado) | 101 |
 | Reincorporado da lista de excluídas da etapa anterior | 40 |
 
@@ -81,7 +86,7 @@ Gerado em 19/12/2026 a partir de `Indice_Documental_Consolidado.csv` (mesmo cont
 
 | Categoria | Documentos |
 |---|---:|
-| Parcialmente validado | 452 |
+| Parcialmente validado | 488 |
 | Integralmente validado | 94 |
 | Validado em fonte oficial | 94 |
 | Reaproveitado da etapa anterior | 5 |
@@ -91,38 +96,41 @@ Gerado em 19/12/2026 a partir de `Indice_Documental_Consolidado.csv` (mesmo cont
 
 | Categoria | Documentos |
 |---|---:|
-| Publicação original | 253 |
+| Publicação original | 277 |
 | Texto publicado no portal | 160 |
 | Arquivo disponibilizado no portal da PGE-RJ | 91 |
 | Página oficial do Planalto (pode conter texto atualizado com redações tachadas) | 55 |
 | Versão do modelo disponibilizada no portal da PGE-RJ (arquivo editável original) | 49 |
 | Página oficial do Planalto | 12 |
+| Nova redação publicada no DOERJ | 10 |
 | Texto atualizado pelo portal | 8 |
 | Arquivo preexistente no repositório (origem não documentada nesta etapa) | 5 |
 | Retificação | 5 |
 | Republicação | 4 |
 | Texto compilado (Planalto) | 4 |
+| Publicação / alteração na redação | 1 |
+| Revogação (Resolução PGE nº 2.747/2010) | 1 |
 
 ### Por ano do ato
 
 | Ano | Documentos |
 |---|---:|
-| 2020 | 72 |
+| 2020 | 75 |
 | 2023 | 55 |
-| 2019 | 49 |
-| 2022 | 42 |
-| 2017 | 39 |
-| 2009 | 38 |
-| 2011 | 38 |
-| 2013 | 37 |
-| 2016 | 36 |
-| 2018 | 35 |
-| 2012 | 32 |
-| 2021 | 32 |
-| 2015 | 31 |
+| 2019 | 50 |
+| 2017 | 44 |
+| 2018 | 44 |
+| 2022 | 43 |
+| 2009 | 41 |
+| 2016 | 41 |
+| 2011 | 39 |
+| 2013 | 39 |
+| 2012 | 33 |
+| 2015 | 33 |
+| 2021 | 33 |
 | 2014 | 29 |
-| 2010 | 23 |
-| 2008 | 8 |
+| 2010 | 24 |
+| 2008 | 9 |
 | 2005 | 7 |
 | 2001 | 6 |
 | 2000 | 5 |
@@ -305,7 +313,7 @@ Os links levam ao arquivo dentro do repositório (caminho relativo a partir dest
 | PORTARIA INTERMINISTERIAL Nº 441, DE 20 DE NOVEMBRO DE 2014 | [Trecho inicial do texto; a página não traz ementa destacada] OS MINISTROS DE ESTADO DO PLANEJAMENTO, ORÇAMENTO E GESTÃO E DA FAZENDA , no uso das atribuições que lhes confere o parágrafo único do art. 2º do Decreto nº 5… | C | Parcialmente validado | [Federal_Portaria_Interministerial_441_2014_CopiaHTML.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/01_Federal/05_Portarias/Federal_Portaria_Interministerial_441_2014_CopiaHTML.pdf) |
 | PORTARIA NORMATIVA MF Nº 1.344, DE 31 DE OUTUBRO DE 2023 - Revoga a Portaria MF n.º 95, de 19 de abril de 2002 | Fixa limites financeiros para as despesas processadas por suprimento de fundos. | C | Parcialmente validado | [Federal_Portaria_Normativa_MF_1344_2023_CopiaHTML.pdf](../../02_Normas_Execucao_Orcamentaria_Financeira/01_Federal/05_Portarias/Federal_Portaria_Normativa_MF_1344_2023_CopiaHTML.pdf) |
 
-### Licitações e contratos — Estadual (RJ) (287)
+### Licitações e contratos — Estadual (RJ) (323)
 
 | Norma | Ementa (resumida) | Eixo | Status | Arquivo |
 |---|---|---|---|---|
@@ -411,6 +419,33 @@ Os links levam ao arquivo dentro do repositório (caminho relativo a partir dest
 | Decreto estadual nº 48.855, de 18/12/2023 | ALTERA O DECRETO Nº 47.680, DE 12 DE JULHO DE 2021, E REVOGA OS DISPOSITIVOS QUE MENCIONA. | A | Validado em fonte oficial | [Decreto_RJ_48855_2023_Original.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/02_Decretos/Decretos_Estaduais_RJ_2009_2023/2023/Decreto_RJ_48855_2023_Original.pdf) |
 | Decreto estadual nº 48.865, de 26/12/2023 | REGULAMENTA AS LICITAÇÕES PELO CRITÉRIO DE JULGAMENTO POR TÉCNICA E PREÇO, NO ÂMBITO DA ADMINISTRAÇÃO PÚBLICA ESTADUAL DIRETA, AUTÁRQUICA E FUNDACIONAL. | A | Validado em fonte oficial | [Decreto_RJ_48865_2023_Original.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/02_Decretos/Decretos_Estaduais_RJ_2009_2023/2023/Decreto_RJ_48865_2023_Original.pdf) |
 | Decreto estadual nº 48.876, de 28/12/2023 | DÁ NOVA REDAÇÃO AO §2º DO ART. 1º E AO INCISO I DO ART. 5º DO DECRETO N.º 3.147, DE 28 DE ABRIL DE 1980, QUE REGULAMENTA O CAPÍTULO IV DO TÍTULO V DO CÓDIGO DE ADMINISTRAÇÃO FINANCEIRA E CONTABILIDADE PÚBLICA, APROVADO P… | A | Validado em fonte oficial | [Decreto_RJ_48876_2023_Original.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/02_Decretos/Decretos_Estaduais_RJ_2009_2023/2023/Decreto_RJ_48876_2023_Original.pdf) |
+| Enunciado PGE nº 18 — DOERJ de 25/04/2008 | Enunciado PGE nº 18: Contratação direta: requisitos (Lei nº 8.666/93) (alteração na redação) | A | Parcialmente validado | [PGE_RJ_Enunciado18_DOERJ_20080425.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/06_Outros_Normativos/Enunciados_Orientacoes_PGE/PGE_RJ_Enunciado18_DOERJ_20080425.pdf) |
+| Enunciado PGE nº 20 — DOERJ de 07/05/2009 | Enunciado PGE nº 20: Contratação emergencial e dispensa de licitação (Lei nº 8.666/93) (publicação) | A | Parcialmente validado | [PGE_RJ_Enunciado20_DOERJ_20090507.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/06_Outros_Normativos/Enunciados_Orientacoes_PGE/PGE_RJ_Enunciado20_DOERJ_20090507.pdf) |
+| Enunciado PGE nº 22 — DOERJ de 03/08/2009 | Enunciado PGE nº 22: Locação de bens imóveis (Lei nº 8.666/93 e Lei nº 14.133/21) (publicação) | A; B | Parcialmente validado | [PGE_RJ_Enunciado22_DOERJ_20090803.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/06_Outros_Normativos/Enunciados_Orientacoes_PGE/PGE_RJ_Enunciado22_DOERJ_20090803.pdf) |
+| Enunciado PGE nº 23 — DOERJ de 30/09/2009 | Enunciado PGE nº 23: Inexigibilidade de licitação: singularidade do objeto (Lei nº 8.666/93) (publicação) | A | Parcialmente validado | [PGE_RJ_Enunciado23_DOERJ_20090930.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/06_Outros_Normativos/Enunciados_Orientacoes_PGE/PGE_RJ_Enunciado23_DOERJ_20090930.pdf) |
+| Enunciado PGE nº 26 — DOERJ de 18/10/2011 | Enunciado PGE nº 26: Inexigibilidade de licitação: justificativa do preço (Lei nº 8.666/93) (publicação) | A | Parcialmente validado | [PGE_RJ_Enunciado26_DOERJ_20111018.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/06_Outros_Normativos/Enunciados_Orientacoes_PGE/PGE_RJ_Enunciado26_DOERJ_20111018.pdf) |
+| Enunciado PGE nº 27 — DOERJ de 13/08/2012 | Enunciado PGE nº 27: Sistema de Registro de Preços (Lei nº 8.666/93) (publicação) | A | Parcialmente validado | [PGE_RJ_Enunciado27_DOERJ_20120813.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/06_Outros_Normativos/Enunciados_Orientacoes_PGE/PGE_RJ_Enunciado27_DOERJ_20120813.pdf) |
+| Enunciado PGE nº 29 — DOERJ de 09/10/2013 | Enunciado PGE nº 29: Habilitação do contratado quando da celebração de termo aditivo (Lei nº 8.666/93) (publicação) | B | Parcialmente validado | [PGE_RJ_Enunciado29_DOERJ_20131009.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/06_Outros_Normativos/Enunciados_Orientacoes_PGE/PGE_RJ_Enunciado29_DOERJ_20131009.pdf) |
+| Enunciado PGE nº 30 — DOERJ de 25/10/2013 | Enunciado PGE nº 30: Contratos com prestadoras de serviços públicos (Lei nº 8.666/93) (publicação) | B | Parcialmente validado | [PGE_RJ_Enunciado30_DOERJ_20131025.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/06_Outros_Normativos/Enunciados_Orientacoes_PGE/PGE_RJ_Enunciado30_DOERJ_20131025.pdf) |
+| Enunciado PGE nº 31 — DOERJ de 29/01/2015 | Enunciado PGE nº 31: Credenciamento (Lei nº 8.666/93) (publicação) | A | Parcialmente validado | [PGE_RJ_Enunciado31_DOERJ_20150129.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/06_Outros_Normativos/Enunciados_Orientacoes_PGE/PGE_RJ_Enunciado31_DOERJ_20150129.pdf) |
+| Enunciado PGE nº 32 — DOERJ de 28/10/2015 | Enunciado PGE nº 32: Prorrogação excepcional prevista no art. 57, § 4º, da Lei nº 8.666/93 (Lei nº 8.666/93) (publicação) | B | Parcialmente validado | [PGE_RJ_Enunciado32_DOERJ_20151028.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/06_Outros_Normativos/Enunciados_Orientacoes_PGE/PGE_RJ_Enunciado32_DOERJ_20151028.pdf) |
+| Enunciado PGE nº 09 — DOERJ de 11/05/2016 | Enunciado PGE nº 09: Prestação de serviços contínuos: requisitos para prorrogação do contrato (Lei nº 8.666/93) (alteração na redação) | B | Parcialmente validado | [PGE_RJ_Enunciado09_DOERJ_20160511.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/06_Outros_Normativos/Enunciados_Orientacoes_PGE/PGE_RJ_Enunciado09_DOERJ_20160511.pdf) |
+| Enunciado PGE nº 14 — DOERJ de 12/05/2016 | Enunciado PGE nº 14: Reajuste de preços nos contratos (Lei nº 8.666/93) (alteração na redação) | B | Parcialmente validado | [PGE_RJ_Enunciado14_DOERJ_20160512.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/06_Outros_Normativos/Enunciados_Orientacoes_PGE/PGE_RJ_Enunciado14_DOERJ_20160512.pdf) |
+| Enunciado PGE nº 22 — DOERJ de 16/05/2016 | Enunciado PGE nº 22: Locação de bens imóveis (Lei nº 8.666/93 e Lei nº 14.133/21) (alteração na redação) | A; B | Parcialmente validado | [PGE_RJ_Enunciado22_DOERJ_20160516.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/06_Outros_Normativos/Enunciados_Orientacoes_PGE/PGE_RJ_Enunciado22_DOERJ_20160516.pdf) |
+| Enunciado PGE nº 33 e Enunciado PGE nº 35 — DOERJ de 11/11/2016 | Enunciado PGE nº 33: Microempresas, empresas de pequeno porte, empresários individuais e cooperativas nas contratações públicas (Lei nº 8.666/93) / Enunciado PGE nº 35: Audiência Pública nas licitações (Lei nº 8.666/93) … | A | Parcialmente validado | [PGE_RJ_Enunciado33_Enunciado35_DOERJ_20161111.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/06_Outros_Normativos/Enunciados_Orientacoes_PGE/PGE_RJ_Enunciado33_Enunciado35_DOERJ_20161111.pdf) |
+| Enunciado PGE nº 34 — DOERJ de 04/05/2016 | Enunciado PGE nº 34: Acordo de Níveis de Serviço (Lei nº 8.666/93) (publicação) | B | Parcialmente validado | [PGE_RJ_Enunciado34_DOERJ_20160504.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/06_Outros_Normativos/Enunciados_Orientacoes_PGE/PGE_RJ_Enunciado34_DOERJ_20160504.pdf) |
+| Enunciado PGE nº 23 — DOERJ de 25/08/2017 | Enunciado PGE nº 23: Inexigibilidade de licitação: singularidade do objeto (Lei nº 8.666/93) (alteração na redação) | A | Parcialmente validado | [PGE_RJ_Enunciado23_DOERJ_20170825.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/06_Outros_Normativos/Enunciados_Orientacoes_PGE/PGE_RJ_Enunciado23_DOERJ_20170825.pdf) |
+| Enunciado PGE nº 27 — DOERJ de 22/12/2017 | Enunciado PGE nº 27: Sistema de Registro de Preços (Lei nº 8.666/93) (alteração na redação) | A | Parcialmente validado | [PGE_RJ_Enunciado27_DOERJ_20171222.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/06_Outros_Normativos/Enunciados_Orientacoes_PGE/PGE_RJ_Enunciado27_DOERJ_20171222.pdf) |
+| Enunciado PGE nº 36 — DOERJ de 09/06/2017 | Enunciado PGE nº 36: Pregão para serviços comuns de engenharia (Lei nº 8.666/93) (publicação) | A | Parcialmente validado | [PGE_RJ_Enunciado36_DOERJ_20170609.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/06_Outros_Normativos/Enunciados_Orientacoes_PGE/PGE_RJ_Enunciado36_DOERJ_20170609.pdf) |
+| Enunciado PGE nº 08 — DOERJ de 17/01/2018 | Enunciado PGE nº 08: Termo de Ajuste de Contas (Lei nº 8.666/93) (alteração na redação) | B; C | Parcialmente validado | [PGE_RJ_Enunciado08_DOERJ_20180117.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/06_Outros_Normativos/Enunciados_Orientacoes_PGE/PGE_RJ_Enunciado08_DOERJ_20180117.pdf) |
+| Enunciado PGE nº 30 — DOERJ de 10/08/2018 | Enunciado PGE nº 30: Contratos com prestadoras de serviços públicos (Lei nº 8.666/93) (alteração na redação) | B | Parcialmente validado | [PGE_RJ_Enunciado30_DOERJ_20180810.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/06_Outros_Normativos/Enunciados_Orientacoes_PGE/PGE_RJ_Enunciado30_DOERJ_20180810.pdf) |
+| Enunciado PGE nº 39 — DOERJ de 11/01/2018 | Enunciado PGE nº 39: Qualificação técnica do licitante (Lei nº 8.666/93) (publicação) | A | Parcialmente validado | [PGE_RJ_Enunciado39_DOERJ_20180111.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/06_Outros_Normativos/Enunciados_Orientacoes_PGE/PGE_RJ_Enunciado39_DOERJ_20180111.pdf) |
+| Enunciado PGE nº 40 e Enunciado PGE nº 41 e Enunciado PGE nº 42 — DOERJ de 30/07/2018 | Enunciado PGE nº 40: Alteração Contratual: Acréscimo (Lei nº 8.666/93) / Enunciado PGE nº 41: Alteração Contratual: Supressão (Lei nº 8.666/93) / Enunciado PGE nº 42: Alteração Contratual: Custos Unitários (Lei nº 8.666/… | B | Parcialmente validado | [PGE_RJ_Enunciado40_Enunciado41_Enunciado42_DOERJ_20180730.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/06_Outros_Normativos/Enunciados_Orientacoes_PGE/PGE_RJ_Enunciado40_Enunciado41_Enunciado42_DOERJ_20180730.pdf) |
+| Enunciado PGE nº 42 — DOERJ de 14/03/2019 | Enunciado PGE nº 42: Alteração Contratual: Custos Unitários (Lei nº 8.666/93) (alteração na redação) | B | Parcialmente validado | [PGE_RJ_Enunciado42_DOERJ_20190314.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/06_Outros_Normativos/Enunciados_Orientacoes_PGE/PGE_RJ_Enunciado42_DOERJ_20190314.pdf) |
+| Enunciado PGE nº 27 — DOERJ de 04/02/2020 | Enunciado PGE nº 27: Sistema de Registro de Preços (Lei nº 8.666/93) (alteração na redação) | A | Parcialmente validado | [PGE_RJ_Enunciado27_DOERJ_20200204.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/06_Outros_Normativos/Enunciados_Orientacoes_PGE/PGE_RJ_Enunciado27_DOERJ_20200204.pdf) |
+| Enunciado PGE nº 45 — DOERJ de 06/08/2020 | Enunciado PGE nº 45: Recomendação de divisão do objeto a ser contratado (Lei nº 8.666/93) (publicação) | A | Parcialmente validado | [PGE_RJ_Enunciado45_DOERJ_20200806.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/06_Outros_Normativos/Enunciados_Orientacoes_PGE/PGE_RJ_Enunciado45_DOERJ_20200806.pdf) |
+| Enunciado PGE nº 50 — DOERJ de 11/03/2022 | Enunciado PGE nº 50: Regime de execução contratual por empreitada por preço global: custo unitário e detalhamento dos itens (Lei nº 8.666/93) (publicação) | B | Parcialmente validado | [PGE_RJ_Enunciado50_DOERJ_20220311.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/06_Outros_Normativos/Enunciados_Orientacoes_PGE/PGE_RJ_Enunciado50_DOERJ_20220311.pdf) |
+| Enunciado PGE nº 46 e Orientação Administrativa PGE nº 16 — DOERJ de 24/06/2021 | Enunciado PGE nº 46: Das prorrogações dos contratos para aluguel de equipamentos e utilização de programas de informática (Lei nº 8.666/93) / Orientação Administrativa PGE nº 16: (Lei nº 8.666/93) (publicação) | A; B | Parcialmente validado | [PGE_RJ_Enunciado46_OA16_DOERJ_20210624.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/06_Outros_Normativos/Enunciados_Orientacoes_PGE/PGE_RJ_Enunciado46_OA16_DOERJ_20210624.pdf) |
 | Lei nº 5.414, de 19/03/2009 | DISPÕE SOBRE AS ATRIBUIÇÕES E O FUNCIONAMENTO DAS ASSESSORIAS JURÍDICAS DAS SECRETARIAS DE ESTADO DO RIO DE JANEIRO. | E | Integralmente validado | [Lei_RJ_5414_2009_Original.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/01_Leis/Lei_RJ_5414_2009_Original.pdf) |
 | Lei nº 5.427, de 01/04/2009 | ESTABELECE NORMAS SOBRE ATOS E PROCESSOS ADMINISTRATIVOS NO ÂMBITO DO ESTADO DO RIO DE JANEIRO E DÁ OUTRAS PROVIDÊNCIAS. | E | Integralmente validado | [Lei_RJ_5427_2009_Original.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/01_Leis/Lei_RJ_5427_2009_Original.pdf) |
 | Lei nº 5.476, de 15/06/2009 | OBRIGA OS FORNECEDORES DE SERVIÇOS A DISPONIBILIZAREM NAS FATURAS SEUS ENDEREÇOS COMPLETOS, E DÁ OUTRAS PROVIDÊNCIAS. | B | Integralmente validado | [Lei_RJ_5476_2009_Original.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/01_Leis/Lei_RJ_5476_2009_Original.pdf) |
@@ -471,6 +506,14 @@ Os links levam ao arquivo dentro do repositório (caminho relativo a partir dest
 | Minuta-padrão PGE-RJ: Pregão eletrônico - contratação de serviços para utilização do SIGA | Modelo padronizado: Pregão eletrônico - contratação de serviços para utilização do SIGA | A; B | Parcialmente validado | [MinutaPadrao_PGE_RJ_PREGAO_ELETRONICO_CONTRAT_SERVICOS_SIGA_MAR_2021.doc](../../01_Normas_Licitacao/02_Estadual_RJ/06_Outros_Normativos/Minutas_Padrao_PGE_Lei_8666/MinutaPadrao_PGE_RJ_PREGAO_ELETRONICO_CONTRAT_SERVICOS_SIGA_MAR_2021.doc) |
 | Minuta-padrão PGE-RJ: Tomada de preços – Serviços | Modelo padronizado: Tomada de preços – Serviços | A | Parcialmente validado | [MinutaPadrao_PGE_RJ_TOMADA_DE_PRECOS_SERVICOS_JAN_22.doc](../../01_Normas_Licitacao/02_Estadual_RJ/06_Outros_Normativos/Minutas_Padrao_PGE_Lei_8666/MinutaPadrao_PGE_RJ_TOMADA_DE_PRECOS_SERVICOS_JAN_22.doc) |
 | Minuta-padrão PGE-RJ: Concorrência – Obras | Modelo padronizado: Concorrência – Obras | A | Parcialmente validado | [MinutaPadrao_PGE_RJ_CONCORRENCIA_OBRAS_JAN_22.doc](../../01_Normas_Licitacao/02_Estadual_RJ/06_Outros_Normativos/Minutas_Padrao_PGE_Lei_8666/MinutaPadrao_PGE_RJ_CONCORRENCIA_OBRAS_JAN_22.doc) |
+| Orientação Administrativa PGE nº 01 — DOERJ de 15/05/2017 | Orientação Administrativa PGE nº 01: Quando a Administração Pública celebrar contrato, termo de parceria, contrato de gestão ou qualquer outro ajuste de natureza contratual ou convenial, com fundaç… (publicação) | A; B | Parcialmente validado | [PGE_RJ_OA01_DOERJ_20170515.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/06_Outros_Normativos/Enunciados_Orientacoes_PGE/PGE_RJ_OA01_DOERJ_20170515.pdf) |
+| Orientação Administrativa PGE nº 02 — DOERJ de 09/11/2017 | Orientação Administrativa PGE nº 02: O Estatuto Jurídico das Empresas Estatais, estabelecido pela Lei nº 13.303, de 2016, fixou novo regime de governança corporativa e de licitações e contratações … (publicação) | A | Parcialmente validado | [PGE_RJ_OA02_DOERJ_20171109.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/06_Outros_Normativos/Enunciados_Orientacoes_PGE/PGE_RJ_OA02_DOERJ_20171109.pdf) |
+| Orientação Administrativa PGE nº 03 — DOERJ de 08/01/2018 | Orientação Administrativa PGE nº 03: Tendo em vista o disposto no art. 4º, III e §1º da Lei nº 5.414/2009, nos casos de necessidade de alteração substancial das minutas-padrão editadas pela Procura… (publicação) | A; E | Parcialmente validado | [PGE_RJ_OA03_DOERJ_20180108.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/06_Outros_Normativos/Enunciados_Orientacoes_PGE/PGE_RJ_OA03_DOERJ_20180108.pdf) |
+| Orientação Administrativa PGE nº 04 — DOERJ de 08/08/2018 | Orientação Administrativa PGE nº 04: I. Devem ser objeto de prévio exame jurídico, com Parecer conclusivo do Órgão Jurídico Local ou Setorial, as matérias que possam ter impacto sobre o Regime de R… (publicação) | E | Parcialmente validado | [PGE_RJ_OA04_DOERJ_20180808.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/06_Outros_Normativos/Enunciados_Orientacoes_PGE/PGE_RJ_OA04_DOERJ_20180808.pdf) |
+| Orientação Administrativa PGE nº 07 — DOERJ de 18/12/2018 | Orientação Administrativa PGE nº 07: 1 – A Administração Pública, direta e indireta, nas contratações de prestação de serviço com mão de obra residente, deve observar o tratamento isonômico a ser d… (publicação) | B | Parcialmente validado | [PGE_RJ_OA07_DOERJ_20181218.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/06_Outros_Normativos/Enunciados_Orientacoes_PGE/PGE_RJ_OA07_DOERJ_20181218.pdf) |
+| Orientação Administrativa PGE nº 08 — DOERJ de 20/12/2018 | Orientação Administrativa PGE nº 08: (Lei nº 8.666/93 e Lei nº 14.133/21) (publicação) | A | Parcialmente validado | [PGE_RJ_OA08_DOERJ_20181220.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/06_Outros_Normativos/Enunciados_Orientacoes_PGE/PGE_RJ_OA08_DOERJ_20181220.pdf) |
+| Orientação Administrativa PGE nº 09 — DOERJ de 26/12/2018 | Orientação Administrativa PGE nº 09: 1. Presume-se a repercussão geral, para fins de incidência do disposto no art. 4º, inciso IV, da Lei estadual nº 5.414/2009, das questões relativas à interpreta… (publicação) | E | Parcialmente validado | [PGE_RJ_OA09_DOERJ_20181226.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/06_Outros_Normativos/Enunciados_Orientacoes_PGE/PGE_RJ_OA09_DOERJ_20181226.pdf) |
+| Orientação Administrativa PGE nº 13 — DOERJ de 21/07/2020 | Orientação Administrativa PGE nº 13: Estimativa do valor da contratação e pesquisa de mercado (Lei nº 8.666/1993) (publicação) | A | Parcialmente validado | [PGE_RJ_OA13_DOERJ_20200721.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/06_Outros_Normativos/Enunciados_Orientacoes_PGE/PGE_RJ_OA13_DOERJ_20200721.pdf) |
 | Resolução CGE nº 70, de 23/12/2020 | DISPÕE SOBRE O PLANO ANUAL DE ATIVIDADES DA AUDITORIA INTERNA - PLANAT E DO RELATÓRIO ANUAL DE ATIVIDADES RANAT DAS UNIDADES DE CONTROLE INTERNO DOS ÓRGÃOS E ENTIDADES DO PODER EXECUTIVO ESTADUAL, E DÁ OUTRAS PROVIDÊNCIA… | E | Integralmente validado | [Resolucao_CGE_RJ_70_2020_Original.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/04_Resolucoes/Resolucao_CGE_RJ_70_2020_Original.pdf) |
 | Resolução CGE nº 87, de 26/05/2021 | Regimento interno do FACI-RJ [resumo do levantamento; ementa oficial não extraída automaticamente] | E | Integralmente validado | [Resolucao_CGE_RJ_87_2021_Original.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/04_Resolucoes/Resolucao_CGE_RJ_87_2021_Original.pdf) |
 | Resolução CGE nº 118, de 12/01/2022 | DEFINE OS PROCEDIMENTOS PARA O REGISTRO DAS SANÇÕES APLICADAS PELOS ÓRGÃOS E ENTIDADES DO PODER EXECUTIVO DO ESTADO QUE TRATA A LEI Nº 12.846, DE 1º DE AGOSTO DE 2013. | E | Integralmente validado | [Resolucao_CGE_RJ_118_2022_Original.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/04_Resolucoes/Resolucao_CGE_RJ_118_2022_Original.pdf) |
@@ -575,6 +618,7 @@ Os links levam ao arquivo dentro do repositório (caminho relativo a partir dest
 | Resolução PGE nº 4496, de 14/01/2020 | Consulta pública de cláusulas-padrão (Lei 6.019/1974 e Simples Nacional) nas minutas-padrão [resumo do levantamento; ementa oficial não extraída automaticamente] | A; B | Integralmente validado | [Resolucao_PGE_RJ_4496_2020_Original.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/04_Resolucoes/Resolucao_PGE_RJ_4496_2020_Original.pdf) |
 | Resolução PGE nº 4.686, de 23/03/2021 | ALTERA AS MINUTAS-PADRÃO DE EDITAIS DE LICITAÇÃO DE PREGÃO ELETRÔNICO E PRESENCIAL, NA FORMA QUE MENCIONA. Art. 2º - A carta de fiança bancária deverá conter, no mínimo, os seguintes requisitos: I - valor suficiente para… | A; B | Parcialmente validado | [Resolucao_PGE_RJ_4686_2021_PortalPGE.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/04_Resolucoes/PGE_Minutas_Padrao/Resolucao_PGE_RJ_4686_2021_PortalPGE.pdf) |
 | Resolução PGE nº 4.814, de 15/02/2022 | ALTERA DISPOSIÇÕES DAS MINUTAS-PADRÃO DE EDITAIS DE LICITAÇÃO NAS MODALIDADES CONCORRÊNCIA E TOMADA DE PREÇOS RELATIVAS AO REGIME DE EXECUÇÃO, NA FORMA QUE MENCIONA. DE 10.02.2022 PROCESSO Nº SEI-330026/000064/2022 - Con… | A; B | Parcialmente validado | [Resolucao_PGE_RJ_4814_2022_PortalPGE.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/04_Resolucoes/PGE_Minutas_Padrao/Resolucao_PGE_RJ_4814_2022_PortalPGE.pdf) |
+| Resolução PGE que revoga o Enunciado PGE nº 07 — DOERJ de 15/01/2010 | Enunciado PGE nº 07: A contratação direta com fundamento no artigo 24, incisos VIII e XVI da Lei 8.666/93 somente pode ser efetivada com entidades integrantes da própria Administraç… (revogação (Resolução PGE nº 2.747/20… | A | Parcialmente validado | [PGE_RJ_Enunciado07_DOERJ_20100115.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/06_Outros_Normativos/Enunciados_Orientacoes_PGE/PGE_RJ_Enunciado07_DOERJ_20100115.pdf) |
 | Resolução SECCG nº 57, de 27/08/2019 | DEFINE OS PROCEDIMENTOS A SEREM OBSERVADOS PELOS ÓRGÃOS E ENTIDADES DO SISGETRANSP , PARTICIPANTES E ADERENTES DE ATAS DE REGISTRO DE PREÇOS REFERENTES A FORNECIMENTO DE COMBUSTÍVEIS REALIZADAS PELO ÓRGÃO CENTRAL, DO SIS… | A | Parcialmente validado | [Resolucao_SECCG_RJ_57_2019_Original.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/04_Resolucoes/Resolucao_SECCG_RJ_57_2019_Original.pdf) |
 | Resolução SECCG nº 61, de 16/09/2019 | DISCIPLINA A GESTÃO DO CADASTRO DE FORNECEDORES NO ÂMBITO DO PODER EXECUTIVO DO ESTADO DO RIO DE JANEIRO. | A; D | Parcialmente validado | [Resolucao_SECCG_RJ_61_2019_Original.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/04_Resolucoes/Resolucao_SECCG_RJ_61_2019_Original.pdf) |
 | Resolução SEFAZ nº 377, de 11/02/2011 | ESTABELECE NORMAS INTERNAS RELATIVAS À ATUAÇÃO DAS COMISSÕES DE ACOMPANHAMENTO E FISCALIZAÇÃO DE CONTRATOS E INSTRUMENTOS CONGÊNERES FIRMADOS PELA SEFAZ. | B | Integralmente validado | [Resolucao_SEFAZ_RJ_377_2011_Original.pdf](../../01_Normas_Licitacao/02_Estadual_RJ/04_Resolucoes/Resolucao_SEFAZ_RJ_377_2011_Original.pdf) |
